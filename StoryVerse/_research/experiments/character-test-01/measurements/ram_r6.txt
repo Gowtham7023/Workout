@@ -1,0 +1,3 @@
+﻿RAM_before MB: 2355
+RAM_mid MB: 3400
+RAM_after MB: 3635

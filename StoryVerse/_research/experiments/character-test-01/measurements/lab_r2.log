@@ -1,0 +1,132 @@
+﻿node : [Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+At line:1 char:397
++ ... system-ca"; node scripts\lab.mjs variants\lab_r2.json stills\lab_r2 * ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Tab 0, node_mo....Timer instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\walk_C2_f030.png 6785 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\walk_C2_f075.png 8466 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\talk_C2_f060.png 6949 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\talk_C2_f110.png 6162 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\faces_C2_f010.png 8979 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\faces_C2_f040.png 7299 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\faces_C2_f110.png 6184 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\object_C2_f020.png 6257 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\object_C2_f100.png 8300 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\object_C2_f160.png 6505 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\sit_C2_f060.png 6431 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\sit_C2_f200.png 5896 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\wide_C2_f060.png 7814 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\door_C2_f100.png 6042 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\run_C2_f040.png 10537 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\turn_C2_f060.png 7213 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\turn_C2_f125.png 6757 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+stills\lab_r2\turn_C2_f170.png 6897 ms
