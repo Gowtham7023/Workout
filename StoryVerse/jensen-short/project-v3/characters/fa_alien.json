@@ -1,0 +1,39 @@
+{
+ "id": "fa_alien",
+ "name": "Zorp from Kepler",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "sci-fi",
+ "profession": "alien tourist",
+ "body": "B15",
+ "head": "H13",
+ "height": 1.5,
+ "skin": "light_peach",
+ "hair": null,
+ "facialHair": null,
+ "hat": {
+  "id": "HT_antenna"
+ },
+ "glasses": {
+  "id": "GL_shield"
+ },
+ "outfit": {
+  "id": "O_jersey_trim_raglan",
+  "colours": {
+   "c1": "#2a4a6a",
+   "c2": "#e2b64a",
+   "c3": "#e6eef6",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_moonboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_camera"
+  }
+ ],
+ "expression": "amazed",
+ "seed": 194
+}

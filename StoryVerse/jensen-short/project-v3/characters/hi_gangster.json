@@ -1,0 +1,40 @@
+{
+ "id": "hi_gangster",
+ "name": "Big Sal (1920s)",
+ "story": "History",
+ "age": "adult",
+ "period": "1920s",
+ "profession": "mob boss",
+ "body": "B12",
+ "head": "H12",
+ "height": 1.82,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_slicked",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_fedora"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_suit_trim_pinstripe_bowtie",
+  "colours": {
+   "c1": "#3a3a44",
+   "c2": "#f2efe6",
+   "c3": "#a83a3a",
+   "c4": "#c9ccd4"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketsquare"
+  }
+ ],
+ "expression": "smug",
+ "seed": 179
+}

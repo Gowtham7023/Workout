@@ -1,0 +1,36 @@
+{
+ "id": "sp_conical",
+ "name": "Rice farmer Linh",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "farmer",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.6,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_lowbuns",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_conical"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_wrap_solid",
+  "colours": {
+   "c1": "#2f5a6a",
+   "c2": "#e8e2d0",
+   "c3": "#2e2a33",
+   "c4": "#f0a030"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [],
+ "expression": "hopeful",
+ "seed": 219
+}

@@ -1,0 +1,38 @@
+{
+ "id": "sc_new_kid",
+ "name": "New kid Sami",
+ "story": "School life",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H02",
+ "height": 1.28,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_cowlick",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_polo_solid",
+  "colours": {
+   "c1": "#5a7fb0",
+   "c2": "#f2efe6",
+   "c3": "#2f3a5a",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_backpack"
+  }
+ ],
+ "expression": "nervous",
+ "seed": 106
+}

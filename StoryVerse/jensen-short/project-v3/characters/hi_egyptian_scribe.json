@@ -1,0 +1,38 @@
+{
+ "id": "hi_egyptian_scribe",
+ "name": "Scribe Neferu",
+ "story": "History",
+ "age": "adult",
+ "period": "ancient",
+ "profession": "scribe",
+ "body": "B11",
+ "head": "H08",
+ "height": 1.64,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_egyptian",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_colorblock",
+  "colours": {
+   "c1": "#efe6d0",
+   "c2": "#2f6db0",
+   "c3": "#e2b64a",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [
+  {
+   "id": "AC_amulet"
+  }
+ ],
+ "expression": "focused",
+ "seed": 160
+}

@@ -1,0 +1,48 @@
+{
+ "id": "jb_builder",
+ "name": "Bricklayer Tomasz",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "builder",
+ "body": "B12",
+ "head": "H12",
+ "height": 1.86,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "chestnut"
+ },
+ "facialHair": {
+  "id": "FH_shortbeard",
+  "colour": "chestnut"
+ },
+ "hat": {
+  "id": "HT_hardhat"
+ },
+ "glasses": {
+  "id": "GL_safety"
+ },
+ "outfit": {
+  "id": "O_tee_trim_plaid",
+  "colours": {
+   "c1": "#7a5234",
+   "c2": "#e8d9b0",
+   "c3": "#3a3430",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_hivis"
+  },
+  {
+   "id": "AC_toolbelt"
+  }
+ ],
+ "expression": "grin",
+ "seed": 139
+}

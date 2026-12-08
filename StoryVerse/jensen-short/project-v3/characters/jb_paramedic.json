@@ -1,0 +1,35 @@
+{
+ "id": "jb_paramedic",
+ "name": "Paramedic Joy",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "paramedic",
+ "body": "B11",
+ "head": "H02",
+ "height": 1.62,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_dutchbraids",
+  "colour": "auburn"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_scrubs_solid"
+ },
+ "footwear": {
+  "id": "FW_hiking"
+ },
+ "accessories": [
+  {
+   "id": "AC_stethoscope"
+  },
+  {
+   "id": "AC_radio"
+  }
+ ],
+ "expression": "focused",
+ "seed": 134
+}

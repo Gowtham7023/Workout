@@ -1,0 +1,40 @@
+{
+ "id": "hi_soldier",
+ "name": "Private Okoro (1940s)",
+ "story": "History",
+ "age": "adult",
+ "period": "1940s",
+ "profession": "soldier",
+ "body": "B01",
+ "head": "H06",
+ "height": 1.78,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_army"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_military_open_camo_badge",
+  "colours": {
+   "c1": "#5a6a3a",
+   "c2": "#3e4a2a",
+   "c3": "#8a8a5a",
+   "c4": "#c9a24a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_dogtags"
+  }
+ ],
+ "expression": "scared",
+ "seed": 182
+}

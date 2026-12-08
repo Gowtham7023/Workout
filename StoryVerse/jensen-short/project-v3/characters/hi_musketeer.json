@@ -1,0 +1,46 @@
+{
+ "id": "hi_musketeer",
+ "name": "Musketeer Delaroche",
+ "story": "History",
+ "age": "adult",
+ "period": "17th-century",
+ "profession": "musketeer",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.82,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_cavalier",
+  "colour": "dark_brown"
+ },
+ "facialHair": {
+  "id": "FH_vandyke",
+  "colour": "dark_brown"
+ },
+ "hat": {
+  "id": "HT_cavalier"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_trim_colorblock_emblem",
+  "colours": {
+   "c1": "#7a2f3a",
+   "c2": "#e2b64a",
+   "c3": "#f2ead8",
+   "c4": "#2f4a2a"
+  }
+ },
+ "footwear": {
+  "id": "FW_ridingboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_swordbelt"
+  },
+  {
+   "id": "AC_jabot"
+  }
+ ],
+ "expression": "smirk",
+ "seed": 169
+}

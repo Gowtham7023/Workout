@@ -1,0 +1,39 @@
+{
+ "id": "sp_hijabi_student",
+ "name": "Student Yasmin",
+ "story": "Sports, hobbies and around the world",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.62,
+ "skin": "medium_brown",
+ "hair": null,
+ "facialHair": null,
+ "hat": {
+  "id": "HT_hijab"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_cardigan_open_stripes_badge",
+  "colours": {
+   "c1": "#5f9ed6",
+   "c2": "#f2efe6",
+   "c3": "#2f4a7c",
+   "c4": "#f28f4b"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_backpack"
+  }
+ ],
+ "expression": "curious",
+ "seed": 220
+}

@@ -1,0 +1,36 @@
+{
+ "id": "sp_andes",
+ "name": "Weaver Rosa",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "weaver",
+ "body": "B10",
+ "head": "H02",
+ "height": 1.56,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_braids",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_chullo"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_poncho_trim_stripes",
+  "colours": {
+   "c1": "#4a4e5a",
+   "c2": "#e0dcd2",
+   "c3": "#2f6db0",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_moccasins"
+ },
+ "accessories": [],
+ "expression": "proud",
+ "seed": 218
+}

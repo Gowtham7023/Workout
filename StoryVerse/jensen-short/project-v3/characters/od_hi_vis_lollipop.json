@@ -1,0 +1,45 @@
+{
+ "id": "od_hi_vis_lollipop",
+ "name": "Crossing guard Phyllis",
+ "story": "Comedy, kids and odd ones",
+ "age": "elder",
+ "period": "modern",
+ "profession": "crossing guard",
+ "body": "B10",
+ "head": "H02",
+ "height": 1.58,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_curlybob",
+  "colour": "white"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_peaked"
+ },
+ "glasses": {
+  "id": "GL_cateye"
+ },
+ "outfit": {
+  "id": "O_puffer_solid",
+  "colours": {
+   "c1": "#9c6644",
+   "c2": "#ede0d4",
+   "c3": "#7f5539",
+   "c4": "#b08968"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_hivis"
+  },
+  {
+   "id": "AC_whistle"
+  }
+ ],
+ "expression": "stern",
+ "seed": 230
+}

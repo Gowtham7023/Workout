@@ -1,0 +1,33 @@
+{
+ "id": "proto_wizard",
+ "name": "Old wizard (fantasy)",
+ "age": "elder",
+ "period": "fantasy",
+ "profession": "wizard",
+ "body": "B07",
+ "head": "H01",
+ "height": 1.72,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_long",
+  "colour": "white"
+ },
+ "hat": {
+  "id": "HT_wizard"
+ },
+ "facialHair": {
+  "id": "FH_fullbeard",
+  "colour": "white"
+ },
+ "outfit": {
+  "id": "O_tunic",
+  "colours": {
+   "c1": "#4b3a8c",
+   "c2": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "seed": 18
+}

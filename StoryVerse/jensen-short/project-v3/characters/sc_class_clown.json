@@ -1,0 +1,40 @@
+{
+ "id": "sc_class_clown",
+ "name": "Class clown Benny",
+ "story": "School life",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H11",
+ "height": 1.32,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "ginger"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_propeller"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_trim_stripes_pocket",
+  "colours": {
+   "c1": "#2f4a7c",
+   "c2": "#c8443c",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [
+  {
+   "id": "AC_gumbubble"
+  }
+ ],
+ "expression": "cheeky",
+ "seed": 101
+}

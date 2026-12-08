@@ -1,0 +1,40 @@
+{
+ "id": "sc_artist",
+ "name": "Art kid Noor",
+ "story": "School life",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B14",
+ "head": "H08",
+ "height": 1.68,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_sideshave",
+  "colour": "dyed_purple"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_beret"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_longtee_trim_plaid_emblem",
+  "colours": {
+   "c1": "#7a2f3a",
+   "c2": "#e8d9b0",
+   "c3": "#2f3a4a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [
+  {
+   "id": "AC_pinbadges"
+  }
+ ],
+ "expression": "dreamy",
+ "seed": 104
+}

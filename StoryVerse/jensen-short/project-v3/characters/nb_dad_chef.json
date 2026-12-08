@@ -1,0 +1,37 @@
+{
+ "id": "nb_dad_chef",
+ "name": "Dad who cooks",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "home cook",
+ "body": "B15",
+ "head": "H01",
+ "height": 1.76,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_curtains",
+  "colour": "dark_brown"
+ },
+ "facialHair": {
+  "id": "FH_circle",
+  "colour": "dark_brown"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_apron_trim_stripes_badge",
+  "colours": {
+   "c1": "#2f5a6a",
+   "c2": "#e8e2d0",
+   "c3": "#2e2a33",
+   "c4": "#f0a030"
+  }
+ },
+ "footwear": {
+  "id": "FW_slippers"
+ },
+ "accessories": [],
+ "expression": "delighted",
+ "seed": 116
+}

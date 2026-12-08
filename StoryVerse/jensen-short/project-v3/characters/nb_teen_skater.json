@@ -1,0 +1,40 @@
+{
+ "id": "nb_teen_skater",
+ "name": "Skater Rafa",
+ "story": "Family and neighbourhood",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B14",
+ "head": "H05",
+ "height": 1.72,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_surfer",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bucket"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_vstripes_badge",
+  "colours": {
+   "c1": "#f2cc8f",
+   "c2": "#3d405b",
+   "c3": "#e07a5f",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [
+  {
+   "id": "AC_earbuds"
+  }
+ ],
+ "expression": "smug",
+ "seed": 128
+}

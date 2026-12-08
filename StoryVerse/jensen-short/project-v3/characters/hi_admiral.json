@@ -1,0 +1,43 @@
+{
+ "id": "hi_admiral",
+ "name": "Admiral Thorne",
+ "story": "History",
+ "age": "elder",
+ "period": "napoleonic",
+ "profession": "admiral",
+ "body": "B03",
+ "head": "H04",
+ "height": 1.72,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_periwig",
+  "colour": "white"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bicorne"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_officer",
+  "colours": {
+   "c1": "#1f2a44",
+   "c2": "#c0353a",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_ridingboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_medal"
+  },
+  {
+   "id": "AC_swordbelt"
+  }
+ ],
+ "expression": "proud",
+ "seed": 173
+}

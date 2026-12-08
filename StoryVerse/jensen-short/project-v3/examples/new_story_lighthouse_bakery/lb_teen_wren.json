@@ -1,0 +1,30 @@
+{
+ "id": "lb_teen_wren",
+ "name": "Wren (sleepy apprentice)",
+ "story": "The Lighthouse Bakery",
+ "age": "teen",
+ "period": "modern",
+ "profession": "apprentice baker",
+ "personality": "shy, sleepy",
+ "body": "B04",
+ "head": "H02",
+ "height": 1.62,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_pixie",
+  "colour": "auburn"
+ },
+ "outfit": {
+  "id": "O_overalls_solid",
+  "colours": {
+   "c1": "#c96c9c",
+   "c2": "#f2efe6"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "sleepy",
+ "seed": 904
+}

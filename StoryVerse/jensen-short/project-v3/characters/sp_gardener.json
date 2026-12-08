@@ -1,0 +1,36 @@
+{
+ "id": "sp_gardener",
+ "name": "Allotment Agnes",
+ "story": "Sports, hobbies and around the world",
+ "age": "elder",
+ "period": "modern",
+ "profession": "gardener",
+ "body": "B10",
+ "head": "H02",
+ "height": 1.58,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_grannyset",
+  "colour": "light_grey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_sunhat"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_apron_dots",
+  "colours": {
+   "c1": "#4a4e5a",
+   "c2": "#e0dcd2",
+   "c3": "#2f6db0",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [],
+ "expression": "relieved",
+ "seed": 211
+}

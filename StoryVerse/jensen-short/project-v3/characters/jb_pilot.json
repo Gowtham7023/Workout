@@ -1,0 +1,42 @@
+{
+ "id": "jb_pilot",
+ "name": "Captain Sørensen",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "airline pilot",
+ "body": "B02",
+ "head": "H03",
+ "height": 1.86,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "ash_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_peaked"
+ },
+ "glasses": {
+  "id": "GL_aviator"
+ },
+ "outfit": {
+  "id": "O_doublebreast_trim_pinstripe",
+  "colours": {
+   "c1": "#1f2a44",
+   "c2": "#e2b64a",
+   "c3": "#f2efe6",
+   "c4": "#c9ccd4"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_ribbonbar"
+  }
+ ],
+ "expression": "proud",
+ "seed": 137
+}

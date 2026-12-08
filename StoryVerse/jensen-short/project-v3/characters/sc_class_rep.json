@@ -1,0 +1,40 @@
+{
+ "id": "sc_class_rep",
+ "name": "Class rep Amara",
+ "story": "School life",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.58,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_highpony",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_thinrect"
+ },
+ "outfit": {
+  "id": "O_blouse_trim_stripes",
+  "colours": {
+   "c1": "#2f4a7c",
+   "c2": "#f2efe6",
+   "c3": "#c8443c",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [
+  {
+   "id": "AC_nametag"
+  }
+ ],
+ "expression": "proud",
+ "seed": 100
+}

@@ -1,0 +1,43 @@
+{
+ "id": "sp_painter",
+ "name": "Painter Basile",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "painter",
+ "body": "B15",
+ "head": "H11",
+ "height": 1.7,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_floppy",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_dali",
+  "colour": "brown"
+ },
+ "hat": {
+  "id": "HT_beret"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_apron_trim_checker_badge",
+  "colours": {
+   "c1": "#6d597a",
+   "c2": "#eaac8b",
+   "c3": "#f2efe6",
+   "c4": "#e56b6f"
+  }
+ },
+ "footwear": {
+  "id": "FW_espadrilles"
+ },
+ "accessories": [
+  {
+   "id": "AC_pencilear"
+  }
+ ],
+ "expression": "dreamy",
+ "seed": 212
+}

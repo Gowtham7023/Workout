@@ -1,0 +1,43 @@
+{
+ "id": "jb_firefighter",
+ "name": "Firefighter Reyes",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "firefighter",
+ "body": "B09",
+ "head": "H06",
+ "height": 1.82,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "dark_brown"
+ },
+ "facialHair": {
+  "id": "FH_stubble",
+  "colour": "dark_brown"
+ },
+ "hat": {
+  "id": "HT_firefighter"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_puffer_trim_raglan",
+  "colours": {
+   "c1": "#457b9d",
+   "c2": "#f1faee",
+   "c3": "#1d3557",
+   "c4": "#e63946"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_hivis"
+  }
+ ],
+ "expression": "determined",
+ "seed": 132
+}

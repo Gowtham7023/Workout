@@ -1,0 +1,36 @@
+{
+ "id": "jb_astronaut",
+ "name": "Astronaut Mei",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "astronaut",
+ "body": "B09",
+ "head": "H09",
+ "height": 1.7,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_space"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_puffer_open_colorblock_badge",
+  "colours": {
+   "c1": "#e07a5f",
+   "c2": "#f4f1de",
+   "c3": "#3d405b",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_moonboots"
+ },
+ "accessories": [],
+ "expression": "amazed",
+ "seed": 138
+}

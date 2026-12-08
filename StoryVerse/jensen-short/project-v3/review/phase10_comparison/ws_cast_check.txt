@@ -1,0 +1,20 @@
+jen     ws_jensen        forward  halo 0 ok
+bro     ws_brother       forward  halo 0 ok
+uncle   ws_uncle         proud    halo 0 ok
+dad     ws_dad           upright  halo 0 ok
+mom     ws_mom           neutral  halo 0 ok
+j93     ws_jensen_1993   neutral  halo 0 ok
+head    ws_headmaster    upright  halo 0 ok
+roomie  ws_roomie        upright  halo 0 ok
+tough0  ws_tough0        proud    halo 0 ok
+tough1  ws_tough1        proud    halo 0 ok
+tough2  ws_tough2        upright  halo 0 ok
+tough3  ws_tough3        upright  halo 0 ok
+tough4  ws_tough4        proud    halo 0 ok
+girl0   ws_girl0         neutral  halo 0 ok
+girl1   ws_girl1         forward  halo 0 ok
+girl2   ws_girl2         neutral  halo 0 ok
+teen    ws_diner_teen    neutral  halo 0 ok
+p1      ws_pal1          neutral  halo 0 ok
+p2      ws_pal2          neutral  halo 0 ok
+19 characters, 0 with problems

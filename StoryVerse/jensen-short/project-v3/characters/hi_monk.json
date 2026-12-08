@@ -1,0 +1,34 @@
+{
+ "id": "hi_monk",
+ "name": "Brother Anselm",
+ "story": "History",
+ "age": "elder",
+ "period": "medieval",
+ "profession": "monk",
+ "body": "B15",
+ "head": "H01",
+ "height": 1.66,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_tonsure",
+  "colour": "light_grey"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_solid",
+  "colours": {
+   "c1": "#6b4a2e",
+   "c2": "#c9a26a",
+   "c3": "#e8d9b0",
+   "c4": "#3a2a20"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [],
+ "expression": "relieved",
+ "seed": 164
+}

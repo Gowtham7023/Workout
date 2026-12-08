@@ -1,0 +1,41 @@
+{
+ "id": "fa_superhero",
+ "name": "Captain Valiant",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "modern",
+ "profession": "superhero",
+ "body": "B09",
+ "head": "H06",
+ "height": 1.86,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_pompadour",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#2f4ab0",
+   "c2": "#c8243a",
+   "c3": "#f2efe6",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_ridingboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  },
+  {
+   "id": "AC_dominomask"
+  }
+ ],
+ "expression": "proud",
+ "seed": 196
+}

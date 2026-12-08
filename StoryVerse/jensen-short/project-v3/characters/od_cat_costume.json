@@ -1,0 +1,40 @@
+{
+ "id": "od_cat_costume",
+ "name": "Kitty kid Suki",
+ "story": "Comedy, kids and odd ones",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H11",
+ "height": 1.22,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_catears"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#6d597a",
+   "c2": "#eaac8b",
+   "c3": "#f2efe6",
+   "c4": "#e56b6f"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [
+  {
+   "id": "AC_facepaint"
+  }
+ ],
+ "expression": "cheeky",
+ "seed": 226
+}

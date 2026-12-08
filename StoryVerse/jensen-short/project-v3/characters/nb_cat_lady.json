@@ -1,0 +1,36 @@
+{
+ "id": "nb_cat_lady",
+ "name": "Mrs Wren and her cats",
+ "story": "Family and neighbourhood",
+ "age": "elder",
+ "period": "modern",
+ "profession": "retired",
+ "body": "B10",
+ "head": "H11",
+ "height": 1.56,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_curlers",
+  "colour": "grey"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_oversized"
+ },
+ "outfit": {
+  "id": "O_cardigan_solid",
+  "colours": {
+   "c1": "#b87a9a",
+   "c2": "#f2ead8",
+   "c3": "#6a4a5a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_bunny"
+ },
+ "accessories": [],
+ "expression": "dazed",
+ "seed": 127
+}

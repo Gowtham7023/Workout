@@ -1,0 +1,43 @@
+{
+ "id": "sp_disco",
+ "name": "Disco Duane",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "1970s",
+ "profession": "dancer",
+ "body": "B01",
+ "head": "H01",
+ "height": 1.8,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_perm",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_horseshoe",
+  "colour": "brown"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_tinted"
+ },
+ "outfit": {
+  "id": "O_shirt_vstripes_bowtie",
+  "colours": {
+   "c1": "#2a2a30",
+   "c2": "#e0498b",
+   "c3": "#f2efe6",
+   "c4": "#f2d24b"
+  }
+ },
+ "footwear": {
+  "id": "FW_platforms"
+ },
+ "accessories": [
+  {
+   "id": "AC_goldchain"
+  }
+ ],
+ "expression": "delighted",
+ "seed": 215
+}

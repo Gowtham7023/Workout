@@ -1,0 +1,43 @@
+{
+ "id": "jb_security",
+ "name": "Security guard Tunde",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "security guard",
+ "body": "B12",
+ "head": "H12",
+ "height": 1.92,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_shaved",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_sun"
+ },
+ "outfit": {
+  "id": "O_suit_plaid",
+  "colours": {
+   "c1": "#2a2a30",
+   "c2": "#e8e2d4",
+   "c3": "#3a3d4a",
+   "c4": "#c9ccd4"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_radio"
+  },
+  {
+   "id": "AC_earbuds"
+  }
+ ],
+ "expression": "stern",
+ "seed": 155
+}

@@ -1,0 +1,43 @@
+{
+ "id": "nb_shopkeeper",
+ "name": "Corner-shop Mr Haddad",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "shopkeeper",
+ "body": "B12",
+ "head": "H04",
+ "height": 1.8,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "salt_pepper"
+ },
+ "facialHair": {
+  "id": "FH_boxed",
+  "colour": "salt_pepper"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_square"
+ },
+ "outfit": {
+  "id": "O_apron_trim_plaid_badge",
+  "colours": {
+   "c1": "#2f5a6a",
+   "c2": "#e8e2d0",
+   "c3": "#2e2a33",
+   "c4": "#f0a030"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pencilear"
+  }
+ ],
+ "expression": "grin",
+ "seed": 125
+}

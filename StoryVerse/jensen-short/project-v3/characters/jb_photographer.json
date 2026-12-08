@@ -1,0 +1,43 @@
+{
+ "id": "jb_photographer",
+ "name": "Photographer Juno",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "photographer",
+ "body": "B11",
+ "head": "H14",
+ "height": 1.62,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_pixie",
+  "colour": "dyed_blue"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_beret"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#f2cc8f",
+   "c2": "#3d405b",
+   "c3": "#e07a5f",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_chelsea"
+ },
+ "accessories": [
+  {
+   "id": "AC_camera"
+  },
+  {
+   "id": "AC_bighoops"
+  }
+ ],
+ "expression": "curious",
+ "seed": 154
+}

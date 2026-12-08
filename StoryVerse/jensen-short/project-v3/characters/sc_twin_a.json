@@ -1,0 +1,38 @@
+{
+ "id": "sc_twin_a",
+ "name": "Twin Mia",
+ "story": "School life",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H14",
+ "height": 1.26,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_pigtails",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_pinafore_trim_dots_pocket",
+  "colours": {
+   "c1": "#2f5a4a",
+   "c2": "#e8e2d0",
+   "c3": "#c8443c",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_redshoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_starclips"
+  }
+ ],
+ "expression": "giggle",
+ "seed": 115
+}

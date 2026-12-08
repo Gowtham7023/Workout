@@ -1,0 +1,32 @@
+{
+ "id": "proto_inventor",
+ "name": "Victorian inventor",
+ "age": "adult",
+ "period": "1800s",
+ "profession": "inventor",
+ "body": "B02",
+ "head": "H03",
+ "height": 1.8,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_swept",
+  "colour": "auburn"
+ },
+ "hat": {
+  "id": "HT_tophat"
+ },
+ "facialHair": {
+  "id": "FH_sideburns",
+  "colour": "auburn"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_waistcoat"
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "seed": 12
+}

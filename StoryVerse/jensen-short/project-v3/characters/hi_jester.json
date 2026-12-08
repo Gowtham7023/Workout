@@ -1,0 +1,36 @@
+{
+ "id": "hi_jester",
+ "name": "Jester Pockets",
+ "story": "History",
+ "age": "adult",
+ "period": "medieval",
+ "profession": "jester",
+ "body": "B14",
+ "head": "H11",
+ "height": 1.7,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "ginger"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_jester"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_checker",
+  "colours": {
+   "c1": "#5a3b26",
+   "c2": "#d9c39a",
+   "c3": "#f2ead8",
+   "c4": "#8a1f2e"
+  }
+ },
+ "footwear": {
+  "id": "FW_elf"
+ },
+ "accessories": [],
+ "expression": "cheeky",
+ "seed": 165
+}

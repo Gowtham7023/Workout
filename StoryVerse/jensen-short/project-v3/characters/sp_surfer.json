@@ -1,0 +1,40 @@
+{
+ "id": "sp_surfer",
+ "name": "Surfer Keoni",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "surf teacher",
+ "body": "B09",
+ "head": "H05",
+ "height": 1.78,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_surfer",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_wraparound"
+ },
+ "outfit": {
+  "id": "O_tank_trim_stripes_emblem",
+  "colours": {
+   "c1": "#5c8a4f",
+   "c2": "#f2efe6",
+   "c3": "#2f3a2a",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_flipflops"
+ },
+ "accessories": [
+  {
+   "id": "AC_lei"
+  }
+ ],
+ "expression": "relieved",
+ "seed": 203
+}

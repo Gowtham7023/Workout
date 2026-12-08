@@ -1,0 +1,36 @@
+{
+ "id": "hi_chimney_sweep",
+ "name": "Sweep Alfie",
+ "story": "History",
+ "age": "child",
+ "period": "victorian",
+ "profession": "chimney sweep",
+ "body": "B04",
+ "head": "H05",
+ "height": 1.24,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_flatcap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_shirt_open_plaid_suspenders",
+  "colours": {
+   "c1": "#2f4a5a",
+   "c2": "#c9a24a",
+   "c3": "#ede3cc",
+   "c4": "#7a2f3a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [],
+ "expression": "cheeky",
+ "seed": 176
+}

@@ -1,0 +1,43 @@
+{
+ "id": "jb_plumber",
+ "name": "Plumber Luigi-No",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "plumber",
+ "body": "B15",
+ "head": "H04",
+ "height": 1.66,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_curlytop",
+  "colour": "soft_black"
+ },
+ "facialHair": {
+  "id": "FH_chevron",
+  "colour": "soft_black"
+ },
+ "hat": {
+  "id": "HT_cap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_overalls_trim_stripes_emblem",
+  "colours": {
+   "c1": "#5a6b3a",
+   "c2": "#d9c8a0",
+   "c3": "#3a3430",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_toolbelt"
+  }
+ ],
+ "expression": "sheepish",
+ "seed": 140
+}

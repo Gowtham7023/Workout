@@ -1,0 +1,42 @@
+{
+ "id": "jb_lifeguard",
+ "name": "Lifeguard Zola",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "lifeguard",
+ "body": "B09",
+ "head": "H05",
+ "height": 1.78,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_shortafro",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_visor"
+ },
+ "glasses": {
+  "id": "GL_sun"
+ },
+ "outfit": {
+  "id": "O_tank_solid",
+  "colours": {
+   "c1": "#5c8a4f",
+   "c2": "#f2efe6",
+   "c3": "#2f3a2a",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_flipflops"
+ },
+ "accessories": [
+  {
+   "id": "AC_whistle"
+  }
+ ],
+ "expression": "focused",
+ "seed": 152
+}

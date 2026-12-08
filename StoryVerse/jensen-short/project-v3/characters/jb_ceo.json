@@ -1,0 +1,41 @@
+{
+ "id": "jb_ceo",
+ "name": "CEO Hartley",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "CEO",
+ "body": "B05",
+ "head": "H15",
+ "height": 1.84,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_widowspeak",
+  "colour": "salt_pepper"
+ },
+ "facialHair": {
+  "id": "FH_vandyke",
+  "colour": "salt_pepper"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_suit_solid_tie",
+  "colours": {
+   "c1": "#3a3d4a",
+   "c2": "#f2efe6",
+   "c3": "#7a2f3a",
+   "c4": "#c9ccd4"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketsquare"
+  }
+ ],
+ "expression": "smug",
+ "seed": 146
+}

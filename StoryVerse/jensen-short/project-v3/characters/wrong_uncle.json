@@ -1,0 +1,31 @@
+{
+ "id": "wrong_uncle",
+ "name": "Uncle",
+ "story": "The Wrong School",
+ "age": "adult",
+ "body": "B01",
+ "head": "H06",
+ "height": 1.72,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_swept",
+  "colour": "soft_black"
+ },
+ "hat": {
+  "id": "HT_flatcap"
+ },
+ "facialHair": {
+  "id": "FH_stubble",
+  "colour": "soft_black"
+ },
+ "outfit": {
+  "id": "O_longcoat",
+  "colours": {
+   "c1": "#7a5a3a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "seed": 3
+}

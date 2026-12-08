@@ -1,0 +1,36 @@
+{
+ "id": "fa_devil",
+ "name": "Imp Scorchy",
+ "story": "Fantasy and sci-fi",
+ "age": "child",
+ "period": "fantasy",
+ "profession": "imp",
+ "body": "B04",
+ "head": "H11",
+ "height": 1.2,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_spiky",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_devilhorns"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#2a4a6a",
+   "c2": "#e2b64a",
+   "c3": "#e6eef6",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "cheeky",
+ "seed": 192
+}

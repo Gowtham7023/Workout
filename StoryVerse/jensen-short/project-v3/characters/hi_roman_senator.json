@@ -1,0 +1,36 @@
+{
+ "id": "hi_roman_senator",
+ "name": "Senator Livia",
+ "story": "History",
+ "age": "adult",
+ "period": "ancient",
+ "profession": "senator",
+ "body": "B06",
+ "head": "H08",
+ "height": 1.68,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_chignon",
+  "colour": "chestnut"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_laurel"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_solid",
+  "colours": {
+   "c1": "#efe8da",
+   "c2": "#8a1f2e",
+   "c3": "#f2ead8",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [],
+ "expression": "proud",
+ "seed": 159
+}

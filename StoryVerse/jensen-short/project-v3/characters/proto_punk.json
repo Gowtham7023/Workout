@@ -1,0 +1,27 @@
+{
+ "id": "proto_punk",
+ "name": "Punk",
+ "age": "teen",
+ "period": "1980s",
+ "body": "B02",
+ "head": "H03",
+ "height": 1.72,
+ "skin": "toon_white",
+ "hair": {
+  "id": "HR_crest",
+  "colour": "dyed_green"
+ },
+ "glasses": {
+  "id": "GL_sun"
+ },
+ "outfit": {
+  "id": "O_tshirt",
+  "colours": {
+   "c1": "#2e2a33"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "seed": 23
+}

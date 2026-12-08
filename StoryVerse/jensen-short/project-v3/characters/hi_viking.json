@@ -1,0 +1,40 @@
+{
+ "id": "hi_viking",
+ "name": "Viking Sigrun",
+ "story": "History",
+ "age": "adult",
+ "period": "medieval",
+ "profession": "raider",
+ "body": "B09",
+ "head": "H06",
+ "height": 1.8,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_vikingbraid",
+  "colour": "strawberry"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_viking"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_chestband",
+  "colours": {
+   "c1": "#2f4a5a",
+   "c2": "#c9a24a",
+   "c3": "#ede3cc",
+   "c4": "#7a2f3a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_swordbelt"
+  }
+ ],
+ "expression": "furious",
+ "seed": 161
+}

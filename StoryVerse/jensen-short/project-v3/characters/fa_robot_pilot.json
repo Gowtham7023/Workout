@@ -1,0 +1,36 @@
+{
+ "id": "fa_robot_pilot",
+ "name": "Space pilot Nova",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "sci-fi",
+ "profession": "starship pilot",
+ "body": "B09",
+ "head": "H12",
+ "height": 1.74,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_undercut",
+  "colour": "platinum"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_space"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_puffer_trim_stars_badge",
+  "colours": {
+   "c1": "#e8e8ee",
+   "c2": "#c8443c",
+   "c3": "#2f3a5a",
+   "c4": "#9fc8e8"
+  }
+ },
+ "footwear": {
+  "id": "FW_moonboots"
+ },
+ "accessories": [],
+ "expression": "determined",
+ "seed": 195
+}
