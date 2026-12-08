@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080, initial-scale=1.0" />
+<title>Viral 3D Shorts Motion Graphics</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #FAF8F2;
+    font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: #111827;
+  }
+
+  /* Signature warm cream + top-right golden glow + subtle dot grid */
+  #canvas {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    background:
+      radial-gradient(circle at 84% 16%, rgba(250, 204, 21, 0.34) 0%, rgba(250, 204, 21, 0.08) 34%, transparent 62%),
+      radial-gradient(circle at 12% 88%, rgba(253, 224, 71, 0.16) 0%, transparent 45%),
+      #FAF8F2;
+    overflow: hidden;
+  }
+  #grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(17, 24, 39, 0.055) 1.5px, transparent 1.5px);
+    background-size: 36px 36px;
+    pointer-events: none;
+  }
+
+  .scene {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 110px;
+  }
+  .scene.active { display: flex; }
+
+  .gold { color: #EAB308; }
+  .muted { color: #9CA3AF; }
+  .bg-gold { background: #FACC15; color: #111827; }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    border: 1.5px solid rgba(17, 24, 39, 0.08);
+    border-radius: 999px;
+    padding: 12px 26px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  }
+  .pill-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #EAB308;
+  }
+
+  .hero-title {
+    font-size: 108px;
+    font-weight: 900;
+    line-height: 1.03;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+  }
+  .section-title {
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+  }
+
+  .card {
+    background: #FFFFFF;
+    border-radius: 26px;
+    border: 1.5px solid rgba(17, 24, 39, 0.07);
+    box-shadow: 0 24px 60px rgba(17, 24, 39, 0.09);
+  }
+
+  /* MacOS Dark/Light Browser Frame */
+  .browser-frame {
+    background: #14161D;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 32px 80px rgba(17, 24, 39, 0.28);
+    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    flex-direction: column;
+  }
+  .browser-bar {
+    height: 46px;
+    background: #1E2029;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  .win-dot { width: 13px; height: 13px; border-radius: 50%; }
+  .dot-r { background: #FF5F56; }
+  .dot-y { background: #FFBD2E; }
+  .dot-g { background: #27C93F; }
+  .url-bar {
+    margin-left: 16px;
+    background: #111318;
+    color: #9CA3AF;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 8px;
+    flex: 1;
+    max-width: 460px;
+  }
+  .browser-body {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    background: #0F0F12;
+  }
+  .browser-body img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+
+  .check-badge {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #FACC15;
+    color: #111827;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 22px;
+    box-shadow: 0 8px 20px rgba(234, 179, 8, 0.4);
+  }
+
+  /* Progress bar at bottom */
+  #progress-wrap {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: rgba(17, 24, 39, 0.06);
+  }
+  #progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #EAB308, #FACC15);
+  }
+
+  /* Burned-in modern pill captions */
+  #caption-wrap {
+    position: absolute;
+    bottom: 42px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 1320px;
+    z-index: 50;
+    pointer-events: none;
+    text-align: center;
+  }
+  #caption-pill {
+    display: inline-block;
+    background: rgba(17, 24, 39, 0.88);
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.35;
+    padding: 14px 32px;
+    border-radius: 16px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(250, 204, 21, 0.35);
+  }
+</style>
+</head>
+<body>
+<div id="canvas">
+  <div id="grid-bg"></div>
+
+  <!-- SCENE 1: HOOK -->
+  <div id="scene-hook" class="scene" style="flex-direction:column; text-align:center; gap:44px;">
+    <div id="hook-pill" class="pill"><span class="pill-dot"></span> Google Antigravity Workflow</div>
+    <div class="hero-title" style="max-width:1480px;">
+      <div id="hook-l1">NO BLENDER.</div>
+      <div id="hook-l2" class="muted">NO PAID AI VIDEO.</div>
+      <div id="hook-l3">JUST <span class="gold">FREE CODE.</span></div>
+    </div>
+    <div id="hook-badges" style="display:flex; gap:28px; margin-top:10px;">
+      <div class="card" style="padding:22px 38px; font-size:26px; font-weight:800;">$0 GPU Needed</div>
+      <div class="card" style="padding:22px 38px; font-size:26px; font-weight:800;">0 Manual Keyframes</div>
+      <div class="card" style="padding:22px 38px; font-size:26px; font-weight:800; border-color:#FACC15;">Automated Visual QA</div>
+    </div>
+  </div>
+
+  <!-- SCENE 2: CORE PROMISE WORKFLOW -->
+  <div id="scene-promise" class="scene" style="flex-direction:column; gap:56px;">
+    <div style="text-align:center;">
+      <div class="pill" style="margin-bottom:22px;"><span class="pill-dot"></span> The Repeatable Studio Pipeline</div>
+      <div class="section-title">CODE <span class="gold">ANY VIRAL STYLE</span> IN 4 STEPS</div>
+    </div>
+    <div id="promise-cards" style="display:flex; align-items:center; gap:26px; width:100%; justify-content:center;">
+      <div class="card p-card" style="width:340px; padding:38px 30px; position:relative;">
+        <div class="check-badge" style="position:absolute; top:-16px; right:-16px;">01</div>
+        <div style="font-size:44px; margin-bottom:16px;">🎬</div>
+        <div style="font-size:28px; font-weight:900; margin-bottom:10px;">2–3 References</div>
+        <div style="font-size:20px; color:#4B5563; line-height:1.4;">Drop top-performing Shorts into your reference folder.</div>
+      </div>
+      <div class="p-arrow" style="font-size:42px; font-weight:900; color:#EAB308;">→</div>
+      <div class="card p-card" style="width:340px; padding:38px 30px; position:relative;">
+        <div class="check-badge" style="position:absolute; top:-16px; right:-16px;">02</div>
+        <div style="font-size:44px; margin-bottom:16px;">📄</div>
+        <div style="font-size:28px; font-weight:900; margin-bottom:10px;">Style Guide .md</div>
+        <div style="font-size:20px; color:#4B5563; line-height:1.4;">Reverse-engineer colors, pacing, and shot language.</div>
+      </div>
+      <div class="p-arrow" style="font-size:42px; font-weight:900; color:#EAB308;">→</div>
+      <div class="card p-card" style="width:340px; padding:38px 30px; position:relative;">
+        <div class="check-badge" style="position:absolute; top:-16px; right:-16px;">03</div>
+        <div style="font-size:44px; margin-bottom:16px;">🧊</div>
+        <div style="font-size:28px; font-weight:900; margin-bottom:10px;">3D Code Engine</div>
+        <div style="font-size:20px; color:#4B5563; line-height:1.4;">Antigravity builds Three.js &amp; motion scenes locally.</div>
+      </div>
+      <div class="p-arrow" style="font-size:42px; font-weight:900; color:#EAB308;">→</div>
+      <div class="card p-card" style="width:340px; padding:38px 30px; position:relative;">
+        <div class="check-badge" style="position:absolute; top:-16px; right:-16px;">✓</div>
+        <div style="font-size:44px; margin-bottom:16px;">🔍</div>
+        <div style="font-size:28px; font-weight:900; margin-bottom:10px;">Frame-by-Frame QA</div>
+        <div style="font-size:20px; color:#4B5563; line-height:1.4;">Agent inspects its own render and fixes bugs before export.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 3: 5 SKILLS SINUSOIDAL ROADMAP -->
+  <div id="scene-skills" class="scene" style="flex-direction:column; justify-content:space-between; padding:70px 90px;">
+    <div style="text-align:center;">
+      <div class="pill" style="margin-bottom:16px;"><span class="pill-dot"></span> Setup Once, Reuse Forever</div>
+      <div class="section-title">THE <span class="gold">5 ANTIGRAVITY</span> SKILLS</div>
+    </div>
+    <div style="position:relative; width:1740px; height:640px;">
+      <svg width="1740" height="640" viewBox="0 0 1740 640" style="position:absolute; inset:0;">
+        <path id="skill-wave-bg" d="M 120 320 C 300 110, 420 110, 510 320 C 600 530, 740 530, 870 320 C 1000 110, 1140 110, 1250 320 C 1360 530, 1500 530, 1620 320"
+              fill="none" stroke="rgba(17,24,39,0.1)" stroke-width="10" stroke-linecap="round"/>
+        <path id="skill-wave" d="M 120 320 C 300 110, 420 110, 510 320 C 600 530, 740 530, 870 320 C 1000 110, 1140 110, 1250 320 C 1360 530, 1500 530, 1620 320"
+              fill="none" stroke="#FACC15" stroke-width="10" stroke-linecap="round" stroke-dasharray="2200" stroke-dashoffset="2200"/>
+      </svg>
+      <!-- 5 Skill Cards -->
+      <div class="card skill-card" data-idx="0" style="position:absolute; left:20px; top:380px; width:300px; padding:24px;">
+        <div class="check-badge" style="margin-bottom:12px;">01</div>
+        <div style="font-size:24px; font-weight:900;">Three.js Skills</div>
+        <div style="font-size:17px; color:#4B5563; margin-top:6px;">Builds real 3D scenes, lighting rigs, shadows &amp; cameras.</div>
+      </div>
+      <div class="card skill-card" data-idx="1" style="position:absolute; left:360px; top:30px; width:300px; padding:24px;">
+        <div class="check-badge" style="margin-bottom:12px;">02</div>
+        <div style="font-size:24px; font-weight:900;">Watch</div>
+        <div style="font-size:17px; color:#4B5563; margin-top:6px;">Agent inspects reference videos frame by frame.</div>
+      </div>
+      <div class="card skill-card" data-idx="2" style="position:absolute; left:720px; top:380px; width:300px; padding:24px;">
+        <div class="check-badge" style="margin-bottom:12px;">03</div>
+        <div style="font-size:24px; font-weight:900;">REA Video</div>
+        <div style="font-size:17px; color:#4B5563; margin-top:6px;">Reverse-engineers hook timing, cuts &amp; composition.</div>
+      </div>
+      <div class="card skill-card" data-idx="3" style="position:absolute; left:1080px; top:30px; width:300px; padding:24px;">
+        <div class="check-badge" style="margin-bottom:12px;">04</div>
+        <div style="font-size:24px; font-weight:900;">Shot Director</div>
+        <div style="font-size:17px; color:#4B5563; margin-top:6px;">Adds real cinematography: dolly zooms, whip pans &amp; DOF.</div>
+      </div>
+      <div class="card skill-card" data-idx="4" style="position:absolute; left:1420px; top:380px; width:300px; padding:24px;">
+        <div class="check-badge" style="margin-bottom:12px;">05</div>
+        <div style="font-size:24px; font-weight:900;">Webapp Testing</div>
+        <div style="font-size:17px; color:#4B5563; margin-top:6px;">Checks rendered frames for glitches before exporting MP4.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 4: PART 1 - 3D STICKMAN (RICK'S CLIPS) -->
+  <div id="scene-part1_stickman" class="scene" style="flex-direction:column; gap:36px; align-items:flex-start;">
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+      <div>
+        <div class="pill" style="margin-bottom:14px;"><span class="pill-dot"></span> Part 1</div>
+        <div class="section-title">3D <span class="gold">STICKMAN</span> STYLE</div>
+      </div>
+      <div class="card" style="padding:18px 30px; font-size:22px; font-weight:800; border-color:#FACC15;">
+        Rule: Always Build a 10s Demo First
+      </div>
+    </div>
+    <div style="display:flex; gap:44px; width:100%; height:680px; align-items:stretch;">
+      <div class="browser-frame" style="flex:1.25;">
+        <div class="browser-bar">
+          <div class="win-dot dot-r"></div><div class="win-dot dot-y"></div><div class="win-dot dot-g"></div>
+          <div class="url-bar">youtube.com/@RicksClips3000/shorts</div>
+        </div>
+        <div class="browser-body">
+          <img id="img-ricks" src="assets/screenshots/ricksclips.png" alt="RicksClips" />
+        </div>
+      </div>
+      <div class="card" style="flex:0.85; padding:40px; display:flex; flex-direction:column; justify-content:space-between; background:#14161D; color:#F9FAFB;">
+        <div>
+          <div style="font-size:18px; font-weight:800; color:#FACC15; letter-spacing:0.08em; margin-bottom:16px;">REAS WORKFLOW</div>
+          <div style="font-size:32px; font-weight:800; margin-bottom:24px;">Antigravity Output</div>
+          <div style="display:flex; flex-direction:column; gap:18px; font-size:21px; color:#D1D5DB;">
+            <div style="background:#1E2029; padding:18px 22px; border-radius:14px; border-left:5px solid #FACC15;">1. <strong>style.md</strong> — locks palette, ink outlines &amp; pacing</div>
+            <div style="background:#1E2029; padding:18px 22px; border-radius:14px; border-left:5px solid #FACC15;">2. <strong>contact_sheet.jpg</strong> — key frame visual target</div>
+            <div style="background:#1E2029; padding:18px 22px; border-radius:14px; border-left:5px solid #FACC15;">3. <strong>preview.html</strong> — 10-second scrubber test</div>
+          </div>
+        </div>
+        <div style="background:rgba(250,204,21,0.14); border:1.5px solid #FACC15; color:#FDE047; padding:18px 24px; border-radius:14px; font-size:20px; font-weight:700;">
+          ✓ Camera bounce &amp; stickman rig verified before scaling
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 5: PART 2 - VOX MOTION GRAPHICS -->
+  <div id="scene-part2_vox" class="scene" style="flex-direction:column; gap:36px; align-items:flex-start;">
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+      <div>
+        <div class="pill" style="margin-bottom:14px;"><span class="pill-dot"></span> Part 2</div>
+        <div class="section-title">VOX <span class="gold">MOTION GRAPHICS</span></div>
+      </div>
+      <div class="card" style="padding:18px 30px; font-size:22px; font-weight:800;">
+        Beat-Synced SVG Charts &amp; Kinetic Text
+      </div>
+    </div>
+    <div style="display:flex; gap:44px; width:100%; height:680px; align-items:stretch;">
+      <div class="browser-frame" style="flex:1.25;">
+        <div class="browser-bar">
+          <div class="win-dot dot-r"></div><div class="win-dot dot-y"></div><div class="win-dot dot-g"></div>
+          <div class="url-bar">youtube.com/@Vox/videos</div>
+        </div>
+        <div class="browser-body">
+          <img id="img-vox" src="assets/screenshots/vox.png" alt="Vox" />
+        </div>
+      </div>
+      <div class="card" style="flex:0.85; padding:42px; display:flex; flex-direction:column; justify-content:space-between;">
+        <div style="font-size:28px; font-weight:900;">Auto-Generated Data Visuals</div>
+        <svg id="vox-chart" width="600" height="320" viewBox="0 0 600 320">
+          <line x1="40" y1="280" x2="560" y2="280" stroke="#E5E7EB" stroke-width="4"/>
+          <rect class="v-bar" x="70" y="180" width="80" height="100" rx="10" fill="#D1D5DB"/>
+          <rect class="v-bar" x="190" y="130" width="80" height="150" rx="10" fill="#9CA3AF"/>
+          <rect class="v-bar" x="310" y="80" width="80" height="200" rx="10" fill="#111827"/>
+          <rect class="v-bar" x="430" y="30" width="80" height="250" rx="10" fill="#FACC15"/>
+        </svg>
+        <div style="background:#FAF8F2; padding:20px 24px; border-radius:16px; font-size:21px; font-weight:700; color:#374151;">
+          Add beat markers in <span class="gold">style.md</span> so every graphic snaps right on the voiceover.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 6: PART 3 - PHOTOREAL 3D & CRITIQUE AGENT -->
+  <div id="scene-part3_photoreal" class="scene" style="flex-direction:column; gap:34px; align-items:flex-start;">
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+      <div>
+        <div class="pill" style="margin-bottom:14px;"><span class="pill-dot"></span> Part 3</div>
+        <div class="section-title">PHOTOREAL 3D <span class="gold">&amp; AUTO-QA</span></div>
+      </div>
+      <div class="card" style="padding:18px 30px; font-size:22px; font-weight:800; border-color:#FACC15;">
+        HDRI + PBR + Rigged GLB + Critique Agent
+      </div>
+    </div>
+    <div style="display:flex; gap:34px; width:100%; height:520px;">
+      <div class="browser-frame" style="flex:1;">
+        <div class="browser-bar">
+          <div class="win-dot dot-r"></div><div class="win-dot dot-y"></div><div class="win-dot dot-g"></div>
+          <div class="url-bar">youtube.com/@zackdfilms/shorts</div>
+        </div>
+        <div class="browser-body"><img src="assets/screenshots/zackdfilms.png" alt="Zack D Films" /></div>
+      </div>
+      <div class="browser-frame" style="flex:1;">
+        <div class="browser-bar">
+          <div class="win-dot dot-r"></div><div class="win-dot dot-y"></div><div class="win-dot dot-g"></div>
+          <div class="url-bar">youtube.com/@fern-tv/videos</div>
+        </div>
+        <div class="browser-body"><img src="assets/screenshots/fern.png" alt="Fern" /></div>
+      </div>
+    </div>
+    <div style="display:flex; gap:24px; width:100%;">
+      <div class="card" style="flex:1; padding:24px 30px; font-size:22px; font-weight:800;">🌐 Free Royalty-Free HDRIs &amp; PBR</div>
+      <div class="card" style="flex:1; padding:24px 30px; font-size:22px; font-weight:800;">🧍 Pre-Rigged Human GLB Models</div>
+      <div class="card" style="flex:1; padding:24px 30px; font-size:22px; font-weight:800; background:#14161D; color:#FACC15;">🛡️ Critique Agent: Auto-Fixes Clipping</div>
+    </div>
+  </div>
+
+  <!-- SCENE 7: PART 4 - ZELVA STUDIO CINEMATIC -->
+  <div id="scene-part4_zelva" class="scene" style="flex-direction:column; gap:36px; align-items:flex-start;">
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+      <div>
+        <div class="pill" style="margin-bottom:14px;"><span class="pill-dot"></span> Part 4</div>
+        <div class="section-title">CINEMATIC <span class="gold">STORY SHORTS</span></div>
+      </div>
+      <div class="card" style="padding:18px 30px; font-size:22px; font-weight:800;">
+        Antigravity Orchestration + Image/Video API
+      </div>
+    </div>
+    <div style="display:flex; gap:44px; width:100%; height:680px; align-items:stretch;">
+      <div class="browser-frame" style="flex:1.25;">
+        <div class="browser-bar">
+          <div class="win-dot dot-r"></div><div class="win-dot dot-y"></div><div class="win-dot dot-g"></div>
+          <div class="url-bar">youtube.com/@ZelvaStudio/shorts</div>
+        </div>
+        <div class="browser-body"><img src="assets/screenshots/zelvastudio.png" alt="Zelva Studio" /></div>
+      </div>
+      <div class="card" style="flex:0.85; padding:40px; display:flex; flex-direction:column; justify-content:center; gap:24px;">
+        <div style="font-size:28px; font-weight:900;">The Hybrid Pipeline</div>
+        <div style="background:#FAF8F2; padding:20px 24px; border-radius:16px; font-size:22px; font-weight:700;">1. Top 5 Reference Shorts + style.md</div>
+        <div style="text-align:center; font-size:28px; color:#EAB308; font-weight:900;">↓</div>
+        <div style="background:#FAF8F2; padding:20px 24px; border-radius:16px; font-size:22px; font-weight:700;">2. Antigravity Writes Shot List &amp; Prompts</div>
+        <div style="text-align:center; font-size:28px; color:#EAB308; font-weight:900;">↓</div>
+        <div style="background:#14161D; color:#FACC15; padding:22px 24px; border-radius:16px; font-size:22px; font-weight:800;">3. API Keyframes + Iterative Drift Fixes</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 8: OUTRO 4-STEP ACTION PLAN -->
+  <div id="scene-outro" class="scene" style="flex-direction:column; gap:44px;">
+    <div style="text-align:center;">
+      <div class="pill" style="margin-bottom:18px;"><span class="pill-dot"></span> Ready To Launch</div>
+      <div class="section-title">YOUR <span class="gold">4-STEP</span> ACTION PLAN</div>
+    </div>
+    <div class="card" style="width:1080px; padding:48px 56px; display:flex; flex-direction:column; gap:26px;">
+      <div class="outro-row" style="display:flex; align-items:center; gap:24px; font-size:30px; font-weight:800;">
+        <div class="check-badge">1</div> Install the 5 Antigravity Skills
+      </div>
+      <div class="outro-row" style="display:flex; align-items:center; gap:24px; font-size:30px; font-weight:800;">
+        <div class="check-badge">2</div> Grab 3 Reference Shorts in Your Target Style
+      </div>
+      <div class="outro-row" style="display:flex; align-items:center; gap:24px; font-size:30px; font-weight:800;">
+        <div class="check-badge">3</div> Generate style.md &amp; Test a 10s Demo First
+      </div>
+      <div class="outro-row" style="display:flex; align-items:center; gap:24px; font-size:30px; font-weight:800;">
+        <div class="check-badge">✓</div> Run Visual QA, Drop Your Voiceover &amp; Render MP4
+      </div>
+    </div>
+  </div>
+
+  <div id="caption-wrap"><div id="caption-pill"></div></div>
+  <div id="progress-wrap"><div id="progress-bar"></div></div>
+</div>
+
+<script>
+  let TIMELINE = null;
+  let CAPTIONS = [];
+  function clamp01(v) { return Math.max(0, Math.min(1, v)); }
+  function easeOutCubic(x) { return 1 - Math.pow(1 - clamp01(x), 3); }
+
+  window.setTimeline = function(tl, caps) { TIMELINE = tl; CAPTIONS = caps || []; };
+
+  window.renderAt = function(t) {
+    if (!TIMELINE) return;
+    const total = TIMELINE.scenes[TIMELINE.scenes.length - 1].end;
+    document.getElementById('progress-bar').style.width = ((t / total) * 100).toFixed(2) + '%';
+
+    const capEl = document.getElementById('caption-pill');
+    const activeCap = CAPTIONS.find(c => t >= c.s && t < c.e);
+    if (activeCap) {
+      capEl.style.display = 'inline-block';
+      capEl.textContent = activeCap.t;
+    } else {
+      capEl.style.display = 'none';
+    }
+
+    let activeScene = TIMELINE.scenes[TIMELINE.scenes.length - 1];
+    for (const s of TIMELINE.scenes) {
+      if (t >= s.start && t < s.end) { activeScene = s; break; }
+    }
+
+    document.querySelectorAll('.scene').forEach(el => el.classList.remove('active'));
+    const el = document.getElementById('scene-' + activeScene.id);
+    if (el) el.classList.add('active');
+
+    const localT = t - activeScene.start;
+    const dur = activeScene.end - activeScene.start;
+
+    if (activeScene.id === 'hook') {
+      const p1 = easeOutCubic(localT / 0.8);
+      const p2 = easeOutCubic((localT - 1.2) / 0.8);
+      const p3 = easeOutCubic((localT - 2.6) / 0.8);
+      const pb = easeOutCubic((localT - 4.2) / 0.9);
+      document.getElementById('hook-l1').style.opacity = p1;
+      document.getElementById('hook-l1').style.transform = `translateY(${(1-p1)*30}px)`;
+      document.getElementById('hook-l2').style.opacity = p2;
+      document.getElementById('hook-l2').style.transform = `translateY(${(1-p2)*30}px)`;
+      document.getElementById('hook-l3').style.opacity = p3;
+      document.getElementById('hook-l3').style.transform = `translateY(${(1-p3)*30}px)`;
+      document.getElementById('hook-badges').style.opacity = pb;
+      document.getElementById('hook-badges').style.transform = `scale(${0.92 + 0.08*pb})`;
+    }
+
+    if (activeScene.id === 'promise') {
+      const cards = document.querySelectorAll('.p-card');
+      cards.forEach((c, i) => {
+        const p = easeOutCubic((localT - i * 1.4) / 0.7);
+        c.style.opacity = p;
+        c.style.transform = `translateY(${(1-p)*40}px)`;
+      });
+    }
+
+    if (activeScene.id === 'skills') {
+      const waveP = clamp01((localT - 8) / 48);
+      document.getElementById('skill-wave').style.strokeDashoffset = 2200 * (1 - waveP);
+      const triggers = [12.5, 24.5, 34.0, 45.0, 55.5];
+      document.querySelectorAll('.skill-card').forEach((c, i) => {
+        const p = easeOutCubic((localT - triggers[i]) / 0.9);
+        c.style.opacity = p;
+        c.style.transform = `translateY(${(1-p)*35}px) scale(${0.94 + 0.06*p})`;
+      });
+    }
+
+    if (activeScene.id === 'part2_vox') {
+      const bars = document.querySelectorAll('.v-bar');
+      bars.forEach((b, i) => {
+        const p = easeOutCubic((localT - 1.5 - i * 0.6) / 1.0);
+        b.style.transformOrigin = 'bottom';
+        b.style.transform = `scaleY(${p})`;
+      });
+    }
+
+    if (activeScene.id === 'outro') {
+      document.querySelectorAll('.outro-row').forEach((r, i) => {
+        const p = easeOutCubic((localT - i * 2.2) / 0.7);
+        r.style.opacity = p;
+        r.style.transform = `translateX(${(1-p)*-30}px)`;
+      });
+    }
+  };
+</script>
+</body>
+</html>

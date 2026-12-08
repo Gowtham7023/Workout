@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    { "id": "hook", "start": 0, "end": 23 },
+    { "id": "promise", "start": 23, "end": 39.5 },
+    { "id": "skills", "start": 39.5, "end": 107 },
+    { "id": "part1_stickman", "start": 107, "end": 160 },
+    { "id": "part2_vox", "start": 160, "end": 194 },
+    { "id": "part3_photoreal", "start": 194, "end": 236 },
+    { "id": "part4_zelva", "start": 236, "end": 272 },
+    { "id": "outro", "start": 272, "end": 300.1 }
+  ]
+}

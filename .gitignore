@@ -1,0 +1,33 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build & tool caches
+.cache/
+cache/
+.remotion/
+dist/
+build/
+
+# Large rendered outputs & backups (exceed GitHub 100 MB file limit)
+out/
+_backups/
+checkpoints/
+StoryVerse/_research/experiments/lighting-test-01/integration/v1_accidental_edits_2026-12-02/
+StoryVerse/_research/phase3/validation-v1/baseline-v1.mp4
+StoryVerse/_research/phase3/validation-v1/video.mp4
+
+# Secrets & credentials
+.env
+.env.*
+client_secret*.json
+token.json
+*credentials*.json
+
+# OS files
+.DS_Store
+Thumbs.db

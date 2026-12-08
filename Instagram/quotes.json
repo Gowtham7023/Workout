@@ -1,0 +1,311 @@
+[
+  {
+    "id": "01_anime_luffy",
+    "topic": "Anime / Motivation",
+    "style": "anime_card",
+    "variant": "framed",
+    "image": "assets/luffy.png",
+    "handle": "@unvoxia",
+    "quote": "No matter how hard or impossible it is, never lose sight of your goal.",
+    "attribution": "— Monkey D. Luffy",
+    "caption": "\"No matter how hard or impossible it is, never lose sight of your goal.\"\n— Monkey D. Luffy (One Piece)\n\nLock in on the vision, even when the path looks steep. 🏴‍☠️🔥\n\n#UnvoxiaQuotes #AnimeQuotes #OnePiece #Luffy #Discipline #Motivation"
+  },
+  {
+    "id": "02_marvel_ironman",
+    "topic": "Marvel / Cinema / Life",
+    "style": "cinema_overlay",
+    "image": "assets/tony_stark_4k.jpg",
+    "imagePosition": "43% center",
+    "handle": "@unvoxia",
+    "highlight": "Part of the journey is the end.",
+    "quote": "Everything is going to work out exactly the way it's supposed to.",
+    "attribution": "~ Tony Stark (Iron Man)",
+    "caption": "Part of the journey is the end. Everything is going to work out exactly the way it's supposed to.\n— Tony Stark (Iron Man)\n\nTrust the chapter you're in, even when it feels heavy. ❤️⚡\n\n#UnvoxiaQuotes #MarvelQuotes #IronMan #TonyStark #Cinema #LifeQuotes"
+  },
+  {
+    "id": "03_wisdom_marcus_aurelius",
+    "topic": "Wisdom / Discipline",
+    "style": "dark_spotlight",
+    "image": "assets/03_wisdom_marcus_aurelius.jpg",
+    "handle": "@unvoxia",
+    "quote": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+    "attribution": "— Marcus Aurelius",
+    "caption": "\"You have power over your mind — not outside events. Realize this, and you will find strength.\"\n— Marcus Aurelius (Meditations)\n\nMaster your inner state before anything outside can shake you. 🏛️⚔️\n\n#UnvoxiaQuotes #MarcusAurelius #Stoicism #Wisdom #Discipline #Mindset"
+  },
+  {
+    "id": "04_motivation_nikola_tesla",
+    "topic": "Motivation / Mindset",
+    "style": "editorial_split",
+    "accentColor": "#1a1d24",
+    "image": "assets/04_motivation_nikola_tesla.jpg",
+    "handle": "@unvoxia",
+    "quote": "The present is theirs; the future, for which I really worked, is mine.",
+    "attribution": "— Nikola Tesla",
+    "caption": "\"The present is theirs; the future, for which I really worked, is mine.\"\n— Nikola Tesla\n\nKeep building in silence. Time always rewards the ones who refused to quit. ⚡🧠\n\n#UnvoxiaQuotes #NikolaTesla #Motivation #Mindset #Discipline #Visionary"
+  },
+  {
+    "id": "05_cinema_interstellar",
+    "topic": "Movies / Cinema / Motivation",
+    "style": "movie_dialogue",
+    "movieTitle": "INTERSTELLAR — COOPER",
+    "topImage": "assets/05_cinema_interstellar_top.jpg",
+    "bottomImage": "assets/05_cinema_interstellar_bottom.jpg",
+    "handle": "@unvoxia",
+    "topLine": "We used to look up at the sky and wonder at our place in the stars.",
+    "bottomLine": "Now we just look down and worry about our place in the dirt.",
+    "quote": "We used to look up at the sky and wonder at our place in the stars. Now we just look down and worry about our place in the dirt.",
+    "attribution": "— Joseph Cooper (Interstellar)",
+    "caption": "\"We used to look up at the sky and wonder at our place in the stars. Now we just look down and worry about our place in the dirt.\"\n— Joseph Cooper (Interstellar)\n\nNever shrink your vision down to the noise around you. Keep looking up. 🌌🚀\n\n#UnvoxiaQuotes #Interstellar #CinemaQuotes #MovieQuotes #Ambition #Mindset"
+  },
+  {
+    "id": "06_anime_itachi",
+    "topic": "Anime / Wisdom / Discipline",
+    "style": "cinema_overlay",
+    "image": "assets/06_anime_itachi.png",
+    "imagePosition": "center 20%",
+    "handle": "@unvoxia",
+    "highlight": "People's lives don't end when they die.",
+    "quote": "They end when they lose faith.",
+    "attribution": "— Itachi Uchiha",
+    "caption": "\"People's lives don't end when they die. They end when they lose faith.\"\n— Itachi Uchiha (Naruto)\n\nHold onto your conviction even when you walk the hardest path alone. 🐦‍⬛❤️‍🔥\n\n#UnvoxiaQuotes #ItachiUchiha #NarutoQuotes #AnimeQuotes #Discipline #Mindset"
+  },
+  {
+    "id": "07_wealth_steve_jobs",
+    "topic": "Money / Wealth / Mindset",
+    "style": "dark_spotlight",
+    "image": "assets/07_wealth_steve_jobs.jpg",
+    "handle": "@unvoxia",
+    "quote": "Your time is limited, so don't waste it living someone else's life.",
+    "attribution": "— Steve Jobs",
+    "caption": "\"Your time is limited, so don't waste it living someone else's life.\"\n— Steve Jobs\n\nBuild your own path. Protect your focus, own your craft, and never trade your vision for someone else's expectations. ⏳⚡\n\n#UnvoxiaQuotes #SteveJobs #Mindset #WealthMindset #Entrepreneurship #Motivation"
+  },
+  {
+    "id": "08_wisdom_seneca",
+    "topic": "Wisdom / Mindset",
+    "style": "cinema_overlay",
+    "image": "assets/08_wisdom_seneca.jpg",
+    "imagePosition": "center 18%",
+    "handle": "@unvoxia",
+    "highlight": "We suffer more often in imagination",
+    "quote": "than in reality.",
+    "attribution": "— Seneca",
+    "caption": "\"We suffer more often in imagination than in reality.\"\n— Seneca (Letters from a Stoic)\n\nMost of what weighs on you hasn't even happened. Quiet the noise, return to the present, and face only what is actually in front of you. 🏛️🧠\n\n#UnvoxiaQuotes #Seneca #Stoicism #Wisdom #Mindset #Discipline"
+  },
+  {
+    "id": "09_discipline_batman",
+    "topic": "Movies / Cinema / Discipline",
+    "style": "editorial_split",
+    "accentColor": "#14171f",
+    "cutout": true,
+    "image": "assets/09_discipline_batman.png",
+    "handle": "@unvoxia",
+    "quote": "It's not who I am underneath, but what I do that defines me.",
+    "attribution": "— Bruce Wayne (Batman)",
+    "caption": "\"It's not who I am underneath, but what I do that defines me.\"\n— Bruce Wayne (Batman Begins)\n\nIntentions stay invisible until your actions make them real. Show up, stay disciplined, and let the work speak for itself. 🦇🖤\n\n#UnvoxiaQuotes #Batman #BruceWayne #Discipline #CinemaQuotes #Motivation"
+  },
+  {
+    "id": "09_cinema_batman",
+    "topic": "Movies / Cinema / Discipline",
+    "style": "editorial_split",
+    "accentColor": "#141820",
+    "image": "assets/09_cinema_batman.png",
+    "handle": "@unvoxia",
+    "quote": "Sometimes people deserve more. Sometimes people deserve to have their faith rewarded.",
+    "attribution": "— Batman (The Dark Knight)",
+    "caption": "\"Sometimes the truth isn't good enough. Sometimes people deserve more. Sometimes people deserve to have their faith rewarded.\"\n— Batman (The Dark Knight)\n\nCarry the weight when it's heavy, keep your promise when no one sees, and earn the faith placed in you. 🦇⚡\n\n#UnvoxiaQuotes #Batman #TheDarkKnight #CinemaQuotes #Discipline #Mindset"
+  },
+  {
+    "id": "10_cinema_batman",
+    "topic": "Movies / Cinema / Motivation",
+    "style": "editorial_split",
+    "accentColor": "#141821",
+    "image": "assets/10_cinema_batman.jpg",
+    "handle": "@unvoxia",
+    "quote": "Why do we fall? So we can learn to pick ourselves up.",
+    "attribution": "— Batman Begins",
+    "caption": "\"Why do we fall? So we can learn to pick ourselves up.\"\n— Batman Begins\n\nEvery setback is training for resilience. Dust yourself off, lock back in, and rise stronger than before. 🦇⚔️\n\n#UnvoxiaQuotes #BatmanBegins #Batman #CinemaQuotes #Motivation #Resilience"
+  },
+  {
+    "id": "11_marvel_spiderman",
+    "topic": "Marvel / Motivation / Discipline",
+    "style": "editorial_split",
+    "accentColor": "#9e1218",
+    "image": "assets/11_marvel_spiderman.jpg",
+    "handle": "@unvoxia",
+    "quote": "Anyone can wear the mask. You can wear the mask. If you didn't know that before, I hope you do now.",
+    "attribution": "— Miles Morales",
+    "caption": "\"Anyone can wear the mask. You can wear the mask. If you didn't know that before, I hope you do now.\"\n— Miles Morales (Spider-Man: Into the Spider-Verse)\n\nYou don't need permission to step up. Take the leap, own your story, and become who you were meant to be. 🕷️🕸️🔥\n\n#UnvoxiaQuotes #SpiderMan #MilesMorales #MarvelQuotes #Motivation #Mindset"
+  },
+  {
+    "id": "12_anime_levi",
+    "topic": "Anime / Discipline / Mindset",
+    "style": "dark_spotlight",
+    "image": "assets/12_anime_levi.png",
+    "handle": "@unvoxia",
+    "quote": "The only thing we're allowed to do is to believe that we won't regret the choice we made.",
+    "attribution": "— Levi Ackerman",
+    "caption": "\"The only thing we're allowed to do is to believe that we won't regret the choice we made.\"\n— Levi Ackerman (Attack on Titan)\n\nNo one can guarantee how the path ends. Make the hardest call with conviction, commit fully, and refuse to look back. ⚔️🖤\n\n#UnvoxiaQuotes #LeviAckerman #AttackOnTitan #AnimeQuotes #Discipline #Mindset"
+  },
+  {
+    "id": "13_love_peace",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "The right love doesn't ask you to shrink or prove your worth. It feels like exhaling after years of holding your breath.",
+    "attribution": "",
+    "caption": "\"The right love doesn't ask you to shrink or prove your worth. It feels like exhaling after years of holding your breath.\"\n\nReal love brings calm, not constant questioning. May you find the kind of warmth where your soul can finally rest. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "14_together_calm",
+    "topic": "Together",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Some people feel like a quiet room after a long storm. You sit beside them, say nothing at all, and suddenly everything makes sense.",
+    "attribution": "",
+    "caption": "\"Some people feel like a quiet room after a long storm. You sit beside them, say nothing at all, and suddenly everything makes sense.\"\n\nThe rarest connection is the one where silence feels safe and presence is enough. Tag someone who feels like peace. 💛📖\n\n#UnvoxiaQuotes #Together #Soulmates #LoveQuotes #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "15_love_home",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "You are my favorite place to rest when the world gets loud.",
+    "attribution": "",
+    "caption": "\"You are my favorite place to rest when the world gets loud.\"\n\nThe best kind of love feels like coming home. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "16_together_magic",
+    "topic": "Together",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Even ordinary days feel like magic when I share them with you.",
+    "attribution": "",
+    "caption": "\"Even ordinary days feel like magic when I share them with you.\"\n\nIt was never about where we go, just who we are with. 💛📖\n\n#UnvoxiaQuotes #Together #LoveQuotes #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "17_peace_gentle",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "May you always be loved gently, without having to earn it.",
+    "attribution": "",
+    "caption": "\"May you always be loved gently, without having to earn it.\"\n\nYou deserve a softness that never asks you to prove yourself. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #SelfWorth #Heartfelt #HappyLife #BookQuotes"
+  },
+  {
+    "id": "18_poetry_quiet_love",
+    "topic": "Poetry / Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "She wore her scars like quiet stars,\nnot asking to be saved—\njust hoping someone soft enough\nwould stay and call her brave.",
+    "attribution": "",
+    "caption": "\"She wore her scars like quiet stars,\nnot asking to be saved—\njust hoping someone soft enough\nwould stay and call her brave.\"\n\nStrength and softness can live in the same heart. 💛📖\n\n#UnvoxiaQuotes #Poetry #LovePoetry #ShortPoem #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "19_poetry_rain_together",
+    "topic": "Poetry / Together",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "I do not need a grander sky,\nnor promises in gold—\njust your warm hand inside of mine\nuntil the years grow old.",
+    "attribution": "",
+    "caption": "\"I do not need a grander sky,\nnor promises in gold—\njust your warm hand inside of mine\nuntil the years grow old.\"\n\nThe simplest forever is always the sweetest. 💛📖\n\n#UnvoxiaQuotes #Poetry #Together #LoveQuotes #ShortPoem #BookQuotes"
+  },
+  {
+    "id": "20_healing_chapter",
+    "topic": "Breakup / Healing",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Outgrowing someone doesn't mean the love wasn't real. Sometimes two people are only meant to walk each other to the next chapter, then gently let go.",
+    "attribution": "",
+    "caption": "\"Outgrowing someone doesn't mean the love wasn't real. Sometimes two people are only meant to walk each other to the next chapter, then gently let go.\"\n\nLetting go can still be an act of gratitude. Honor what it taught you, keep the warmth, and make room for what comes next. 💛📖\n\n#UnvoxiaQuotes #BreakupQuotes #Healing #LettingGo #Heartfelt #HappyLife #BookQuotes"
+  },
+  {
+    "id": "21_happy_life_peace",
+    "topic": "Happy Life",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Joy rarely knocks with grand announcements. Most days, it arrives quietly—in warm morning light, unhurried laughter, and a heart finally at peace.",
+    "attribution": "",
+    "caption": "\"Joy rarely knocks with grand announcements. Most days, it arrives quietly—in warm morning light, unhurried laughter, and a heart finally at peace.\"\n\nMay you notice the soft, ordinary moments that make life feel full today. 💛📖\n\n#UnvoxiaQuotes #HappyLife #Joy #PeacefulMind #Heartfelt #BookQuotes #GratefulHeart"
+  },
+  {
+    "id": "23_love_enough",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "You know it's the right love when you stop rehearsing what to say. You just show up as you are, and somehow that's already enough.",
+    "attribution": "",
+    "caption": "\"You know it's the right love when you stop rehearsing what to say. You just show up as you are, and somehow that's already enough.\"\n\nThe best connections never ask you to perform. They let you put down the armor and simply be yourself. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "24_together_certainty",
+    "topic": "Together",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Years from now, it won't be the grand gestures we remember most. It will be the late-night laughter, the hands reaching out in the dark, and the quiet certainty that we never had to walk alone.",
+    "attribution": "",
+    "caption": "\"Years from now, it won't be the grand gestures we remember most. It will be the late-night laughter, the hands reaching out in the dark, and the quiet certainty that we never had to walk alone.\"\n\nThe softest love stories are written in ordinary moments shared side by side. Tag the person you want in every quiet chapter. 💛📖\n\n#UnvoxiaQuotes #Together #Soulmates #LoveQuotes #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "25_love_unspoken",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Real love hears what you never say aloud. It notices the weight behind your smile and quietly stays until your shoulders drop.",
+    "attribution": "",
+    "caption": "\"Real love hears what you never say aloud. It notices the weight behind your smile and quietly stays until your shoulders drop.\"\n\nBeing truly seen doesn't require big speeches—just someone who pays attention to the little shifts in your heart. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "26_love_habits",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "True love lives in the smallest habits: walking a little slower so they can keep up, and never letting them feel alone in a crowded room.",
+    "attribution": "",
+    "caption": "\"True love lives in the smallest habits: walking a little slower so they can keep up, and never letting them feel alone in a crowded room.\"\n\nIt's never just the big promises—it's the quiet thoughtfulness woven into everyday life. Tag the one who always looks out for you. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "27_happy_life_home",
+    "topic": "Happy Life",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "A happy life is rarely measured in grand milestones. It lives in unguarded smiles, gentle evenings, and the quiet relief of finally feeling at home in your own skin.",
+    "attribution": "",
+    "caption": "\"A happy life is rarely measured in grand milestones. It lives in unguarded smiles, gentle evenings, and the quiet relief of finally feeling at home in your own skin.\"\n\nSlow down and let the simple moments count today. True happiness feels peaceful, not rushed. 💛📖\n\n#UnvoxiaQuotes #HappyLife #Heartfelt #PeacefulLiving #Gratitude #BookQuotes #Mindfulness"
+  },
+  {
+    "id": "28_healing_softness",
+    "topic": "Breakup / Healing",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Healing doesn't mean forgetting how deeply you cared. It means learning to hold your own heart with the same tenderness you once gave so freely.",
+    "attribution": "",
+    "caption": "\"Healing doesn't mean forgetting how deeply you cared. It means learning to hold your own heart with the same tenderness you once gave so freely.\"\n\nClosing a chapter doesn't erase your softness—it simply teaches you where it belongs next. Be gentle with yourself as you rebuild. 💛📖\n\n#UnvoxiaQuotes #BreakupQuotes #Healing #SelfLove #LettingGo #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "29_together_table",
+    "topic": "Together",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Two people don't stay together by never changing. They stay by learning every new version of each other's heart, and still choosing the same side of the table.",
+    "attribution": "",
+    "caption": "\"Two people don't stay together by never changing. They stay by learning every new version of each other's heart, and still choosing the same side of the table.\"\n\nGrowing together means leaving room for who your partner is becoming, too. Tag the person you'd choose in every season. 💛📖\n\n#UnvoxiaQuotes #Together #Soulmates #LoveQuotes #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "30_love_presence",
+    "topic": "Love",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Love is never about finding someone who has all the answers. It is finding the one person whose presence makes the questions feel smaller, and the future feel bright.",
+    "attribution": "",
+    "caption": "\"Love is never about finding someone who has all the answers. It is finding the one person whose presence makes the questions feel smaller, and the future feel bright.\"\n\nYou don't need someone to fix every heavy day—just someone steady enough to make tomorrow feel lighter. Tag the person who brings warmth to your world. 💛📖\n\n#UnvoxiaQuotes #LoveQuotes #Together #Soulmates #HappyLife #Heartfelt #BookQuotes"
+  },
+  {
+    "id": "31_happy_life_sundays",
+    "topic": "Happy Life",
+    "style": "highlighted_book_page",
+    "handle": "@unvoxia",
+    "quote": "Some of your happiest years won't look impressive from the outside. They will feel like slow Sundays, honest conversations, and a mind no longer rushing toward tomorrow.",
+    "attribution": "",
+    "caption": "\"Some of your happiest years won't look impressive from the outside. They will feel like slow Sundays, honest conversations, and a mind no longer rushing toward tomorrow.\"\n\nReal joy doesn't need an audience—it lives in the quiet mornings and genuine moments you actually get to feel. Save this as a gentle reminder to slow down today. 💛📖\n\n#UnvoxiaQuotes #HappyLife #Joy #PeacefulLiving #Heartfelt #BookQuotes #SlowLiving"
+  }
+]

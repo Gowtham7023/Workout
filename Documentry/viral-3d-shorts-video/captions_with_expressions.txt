@@ -1,0 +1,36 @@
+{0:00 - 0:06 | confident, energetic | Hook: "NO BLENDER."} Everyone thinks you need Blender, a three-thousand-dollar GPU, or expensive AI video subscriptions to make viral 3D Shorts.
+{0:06 - 0:08 | punchy | Hook: "YOU DON'T."} You don't.
+{0:08 - 0:15 | upbeat | Hook: "JUST FREE CODE."} Right now, you can build almost any viral animation style—from 3D stickman stories to photoreal explainers and documentary motion graphics—inside Google Antigravity, completely for free.
+
+{0:15 - 0:21 | matter-of-fact | Badges: "$0 GPU / 0 Keyframes / Auto QA"} No traditional 3D modeling. No manual keyframing. Just clean code, automated visual checks, and a repeatable system.
+{0:21 - 0:32 | clear, inviting | 4-Step Pipeline Cards} Let me show you the exact five-skill setup, the step-by-step workflow, and how to replicate four of the biggest viral styles on YouTube.
+
+{0:32 - 0:42 | upbeat | 5 Skills Roadmap Intro} First, let's set up the engine. Inside Google Antigravity, you don't just type a vague prompt and hope for the best. You install five specialized skills that turn your agent into a full production studio.
+{0:42 - 0:49 | clear | Node 01: Three.js Skills} Skill number one: Three.js Skills. This gives your agent the ability to code real 3D scenes, lighting rigs, shadows, and smooth camera paths directly in the browser.
+{0:49 - 0:55 | clear | Node 02: Watch} Skill number two: Watch. Instead of guessing what makes a video go viral, this lets your agent inspect reference videos frame by frame.
+{0:55 - 1:01 | clear | Node 03: REA Video} Skill number three: REA Video. This reverse-engineers any target video shot by shot—mapping out hook timing, cut speed, and visual composition.
+{1:01 - 1:08 | clear | Node 04: Shot Director} Skill number four: Shot Director. This injects real cinematography language—like dolly zooms, whip pans, and shallow depth of field—into every scene.
+{1:08 - 1:15 | emphatic | Node 05: Webapp Testing} And skill number five: Webapp Testing. This lets your agent open its own rendered preview, check every frame for glitches, and fix broken layouts before you ever export.
+
+{1:15 - 1:23 | excited | Part 1 Pill + @RicksClips3000} Now, here is how you actually use them. Let's start with Part One: the 3D Stickman Style, made famous by channels like Rick's Clips.
+{1:23 - 1:30 | instructional | Step 01: References} Step one: pick two or three top-performing Shorts from your target channel and drop them into a dedicated references folder.
+{1:30 - 1:47 | insightful | Step 02: style.md & contact_sheet} Step two: run a Reverse Engineer Any Style prompt. Instead of asking the agent to make a video right away, tell it to analyze the references and write a detailed style guide markdown file, plus a contact sheet of key frames. That document locks in the exact color palette, ink-outlined character proportions, and pacing.
+{1:47 - 2:05 | emphatic | Step 03: 10s Demo First} Step three: never generate a full sixty-second video on your first try. Always build a ten-second demo first inside a local preview player. Once the camera movement and character bounce look right in that ten-second test, you scale it up to the full script.
+
+{2:05 - 2:11 | curious, upbeat | Part 2 Pill + @Vox} Next, Part Two: Vox and Netflix-style Motion Graphics.
+{2:11 - 2:27 | energetic | Vox Animated Bar Chart} These channels pull millions of views with clean typography, animated maps, and data callouts. Once your style guide markdown file is ready, you can have Antigravity research a topic, structure the narrative beats, and generate synchronized SVG charts, kinetic text reveals, and highlighted callout cards.
+{2:27 - 2:45 | insightful | Beat-Synced Graphics Callout} The secret here is adding beat markers and pacing rules directly inside your style file so every graphic snaps into place right on the narration.
+
+{2:45 - 2:53 | serious, insightful | Part 3 Pill + @zackdfilms & @fern-tv} Now let's level up to Part Three: Photoreal 3D Shorts and Long-Form Documentaries, like Zack D. Films and Fern.
+{2:53 - 3:09 | analytical | HDRI + PBR + Rigged GLB} Most people fail here because they ask AI to code complex human anatomy or vehicles from scratch, which looks blocky and broken. Instead, instruct Antigravity to pull free, royalty-free HDRI lighting environments, PBR textures, and rigged GLB models.
+{3:09 - 3:35 | confident | Critique Agent Auto-QA} Then, add a Critique Agent step. After rendering an eight-to-twenty-second demo, the critique agent inspects the frames specifically for physics bugs—like objects clipping through tables, floating hands, or awkward camera angles—and patches the code automatically.
+
+{3:35 - 3:42 | dramatic, inspired | Part 4 Pill + @ZelvaStudio} Finally, Part Four: Cinematic Story Shorts, like Zelva Studio.
+{3:42 - 3:55 | clear | Hybrid Pipeline Diagram} Pure code handles 3D, infographics, and stylized scenes effortlessly. But for painterly, anime-adjacent, or hyper-cinematic 2D story frames, you pair Antigravity with an image and video generation API.
+{3:55 - 4:15 | confident | API Keyframes + Drift Fixes} You feed your top five reference Shorts and your style guide into Antigravity, let it orchestrate the shot list, generate consistent keyframes via API, and iteratively refine any background or character drift until every cut matches the target aesthetic.
+
+{4:15 - 4:19 | fast-paced, confident | Action Plan Header} So here is your four-step action plan to launch today:
+{4:19 - 4:23 | punchy | Checkmark 01} One: install the five Antigravity skills.
+{4:23 - 4:26 | punchy | Checkmark 02} Two: grab three reference Shorts in the style you want to master.
+{4:26 - 4:30 | punchy | Checkmark 03} Three: generate your style guide and test a ten-second demo first.
+{4:30 - 4:35 | warm, energetic | Checkmark ✓ + Outro} Four: run your automated visual checks, attach your voiceover, and render your final MP4. Go generate your voiceover, drop it in, and let's build your first viral Short.
