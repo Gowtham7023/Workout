@@ -1,0 +1,43 @@
+{
+ "id": "hi_viking_jarl",
+ "name": "Jarl Halvard",
+ "story": "History",
+ "age": "elder",
+ "period": "medieval",
+ "profession": "chieftain",
+ "body": "B12",
+ "head": "H10",
+ "height": 1.88,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_recedinglong",
+  "colour": "light_grey"
+ },
+ "facialHair": {
+  "id": "FH_viking",
+  "colour": "light_grey"
+ },
+ "hat": {
+  "id": "HT_crown"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_kingrobe",
+  "colours": {
+   "c1": "#4a5a3a",
+   "c2": "#c9a24a",
+   "c3": "#e8d9b0",
+   "c4": "#8a1f2e"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  }
+ ],
+ "expression": "stern",
+ "seed": 162
+}

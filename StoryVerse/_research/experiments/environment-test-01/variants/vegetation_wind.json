@@ -1,0 +1,1 @@
+[{"name": "wind_meadow", "comp": "EnvScene", "scene": "veg_view", "args": {"mode": "meadow", "frames": 40, "wind": 0.6}, "clip": true, "range": [0, 39], "scale": "1/2", "out": "review/vegetation/final"}]

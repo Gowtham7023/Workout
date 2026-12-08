@@ -1,0 +1,40 @@
+{
+ "id": "sc_gamer",
+ "name": "Gamer Theo",
+ "story": "School life",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B01",
+ "head": "H05",
+ "height": 1.66,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_floppy",
+  "colour": "brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_hoodie_trim_stripes_emblem",
+  "colours": {
+   "c1": "#2f5a4a",
+   "c2": "#e8e2d0",
+   "c3": "#c8443c",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_headset"
+  }
+ ],
+ "expression": "focused",
+ "seed": 105
+}

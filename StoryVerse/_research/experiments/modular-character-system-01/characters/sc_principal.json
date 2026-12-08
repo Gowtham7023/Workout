@@ -1,0 +1,40 @@
+{
+ "id": "sc_principal",
+ "name": "Principal Vance",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "principal",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.86,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_slicked",
+  "colour": "salt_pepper"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_thinrect"
+ },
+ "outfit": {
+  "id": "O_doublebreast_solid_tie",
+  "colours": {
+   "c1": "#2f3a4a",
+   "c2": "#f2efe6",
+   "c3": "#6a2a3a",
+   "c4": "#c9ccd4"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketsquare"
+  }
+ ],
+ "expression": "suspicious",
+ "seed": 112
+}

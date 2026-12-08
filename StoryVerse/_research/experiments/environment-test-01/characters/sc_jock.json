@@ -1,0 +1,38 @@
+{
+ "id": "sc_jock",
+ "name": "Captain Dex",
+ "story": "School life",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B09",
+ "head": "H06",
+ "height": 1.78,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_fauxhawk",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_jersey_trim_stripes_badge",
+  "colours": {
+   "c1": "#2f4a7c",
+   "c2": "#c8443c",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_cleats"
+ },
+ "accessories": [
+  {
+   "id": "AC_whistle"
+  }
+ ],
+ "expression": "determined",
+ "seed": 103
+}

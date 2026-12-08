@@ -1,0 +1,29 @@
+{
+ "id": "proto_queen",
+ "name": "Queen (fantasy)",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "royal",
+ "body": "B06",
+ "head": "H02",
+ "height": 1.68,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_long",
+  "colour": "copper"
+ },
+ "hat": {
+  "id": "HT_crown"
+ },
+ "outfit": {
+  "id": "O_royalgown",
+  "colours": {
+   "c1": "#7a3a8c",
+   "c2": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_redshoes"
+ },
+ "seed": 21
+}

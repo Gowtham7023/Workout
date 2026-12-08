@@ -1,0 +1,41 @@
+{
+ "id": "sp_punk",
+ "name": "Punk Vix",
+ "story": "Sports, hobbies and around the world",
+ "age": "teen",
+ "period": "1980s",
+ "profession": "musician",
+ "body": "B11",
+ "head": "H11",
+ "height": 1.6,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_liberty",
+  "colour": "dyed_green"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_trim_plaid",
+  "colours": {
+   "c1": "#2a2a30",
+   "c2": "#e0498b",
+   "c3": "#f2efe6",
+   "c4": "#f2d24b"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_pinbadges"
+  },
+  {
+   "id": "AC_nosering"
+  }
+ ],
+ "expression": "annoyed",
+ "seed": 214
+}

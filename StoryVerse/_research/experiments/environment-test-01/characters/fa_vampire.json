@@ -1,0 +1,41 @@
+{
+ "id": "fa_vampire",
+ "name": "Count Vasile",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "vampire",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.86,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_widowspeak",
+  "colour": "blue_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_waistcoat_trim_argyle",
+  "colours": {
+   "c1": "#2a1a22",
+   "c2": "#a3243a",
+   "c3": "#f2ead8",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  },
+  {
+   "id": "AC_jabot"
+  }
+ ],
+ "expression": "smug",
+ "seed": 190
+}

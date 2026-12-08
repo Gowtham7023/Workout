@@ -1,0 +1,13 @@
+[ {"name": "final_compare_jen", "sheet": {"kind": "compare", "designs": ["S1", "C2", "C3"], "cast": "jen", "title": "design candidates: S1 StoryVerse bean (selected) | C2 clothed toon | C3 chunky toon"}},
+  {"name": "final_compare_bro", "sheet": {"kind": "compare", "designs": ["S1", "C2", "C3"], "cast": "bro", "title": "design candidates - Brother"}},
+  {"name": "final_S1_jen_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "jen"}},
+  {"name": "final_S1_bro_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "bro"}},
+  {"name": "final_S1_roomie_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "roomie"}},
+  {"name": "final_S1_uncle_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "uncle"}},
+  {"name": "final_S1_girl1_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "girl1"}},
+  {"name": "final_S1_cast", "sheet": {"kind": "cast", "design": "S1", "casts": ["jen","bro","uncle","head","roomie","dad","mom","teen","j93","p1","p2","tough0","tough1","tough2","tough3","tough4","girl0","girl1","girl2"]}},
+  {"name": "final_S1_jen_poses", "sheet": {"kind": "poses", "design": "S1", "cast": "jen"}},
+  {"name": "final_S1_uncle_poses", "sheet": {"kind": "poses", "design": "S1", "cast": "uncle"}},
+  {"name": "final_S1_jen_faces", "sheet": {"kind": "faces", "design": "S1", "cast": "jen"}},
+  {"name": "final_S1_roomie_faces", "sheet": {"kind": "faces", "design": "S1", "cast": "roomie"}},
+  {"name": "final_C1_jen_turn", "sheet": {"kind": "turn", "design": "C1", "cast": "jen"}} ]

@@ -1,0 +1,36 @@
+{
+ "id": "sc_dinner_lady",
+ "name": "Dinner lady Rosa",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "school cook",
+ "body": "B10",
+ "head": "H10",
+ "height": 1.6,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_messybun",
+  "colour": "light_grey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_headscarf"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_apron_gingham",
+  "colours": {
+   "c1": "#a8503a",
+   "c2": "#f2e6cc",
+   "c3": "#3a4a6a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_clogs"
+ },
+ "accessories": [],
+ "expression": "happy",
+ "seed": 110
+}

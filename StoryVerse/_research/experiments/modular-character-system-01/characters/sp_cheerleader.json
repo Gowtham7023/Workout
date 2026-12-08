@@ -1,0 +1,36 @@
+{
+ "id": "sp_cheerleader",
+ "name": "Cheer captain Tia",
+ "story": "Sports, hobbies and around the world",
+ "age": "teen",
+ "period": "modern",
+ "profession": "cheerleader",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.6,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_highpony",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_hairbow"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_sailor_trim_colorblock",
+  "colours": {
+   "c1": "#c8443c",
+   "c2": "#f2efe6",
+   "c3": "#2f3a5a",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "excited",
+ "seed": 208
+}

@@ -1,0 +1,8 @@
+[ {"name": "v2", "comp": "SchoolShort", "props": {}, "clip": true, "range": [521, 610]},
+  {"name": "s9S1", "comp": "SchoolShort", "props": {"cast9": {"design": "S1"}}, "clip": true, "range": [521, 610]},
+  {"name": "v2", "comp": "SchoolShort", "props": {}, "clip": true, "range": [820, 899]},
+  {"name": "s9S1", "comp": "SchoolShort", "props": {"cast9": {"design": "S1"}}, "clip": true, "range": [820, 899]},
+  {"name": "v2", "comp": "SchoolShort", "props": {}, "clip": true, "range": [1150, 1300]},
+  {"name": "s9S1", "comp": "SchoolShort", "props": {"cast9": {"design": "S1"}}, "clip": true, "range": [1150, 1300]},
+  {"name": "v2", "comp": "SchoolShort", "props": {}, "clip": true, "range": [1838, 1960]},
+  {"name": "s9S1", "comp": "SchoolShort", "props": {"cast9": {"design": "S1"}}, "clip": true, "range": [1838, 1960]} ]

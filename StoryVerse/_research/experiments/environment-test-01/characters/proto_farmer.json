@@ -1,0 +1,29 @@
+{
+ "id": "proto_farmer",
+ "name": "Medieval farmer",
+ "age": "adult",
+ "period": "medieval",
+ "profession": "farmer",
+ "body": "B03",
+ "head": "H04",
+ "height": 1.7,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "chestnut"
+ },
+ "hat": {
+  "id": "HT_straw"
+ },
+ "facialHair": {
+  "id": "FH_goatee",
+  "colour": "chestnut"
+ },
+ "outfit": {
+  "id": "O_tunic"
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "seed": 16
+}

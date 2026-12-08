@@ -1,0 +1,8 @@
+[ {"scene": "k_lineup", "design": "R1", "frames": [30]},
+  {"scene": "k_walk", "design": "R1", "frames": [60]},
+  {"scene": "k_turnjump", "design": "R1", "frames": [30, 45]},
+  {"scene": "k_talk", "design": "R1", "frames": [40, 110]},
+  {"scene": "k_object", "design": "R1", "frames": [30, 125]},
+  {"scene": "k_door", "design": "R1", "frames": [90, 170]},
+  {"scene": "k_sit", "design": "R1", "frames": [170]},
+  {"scene": "k_pushup", "design": "R1", "frames": [0, 13]} ]

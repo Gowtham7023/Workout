@@ -1,0 +1,33 @@
+{
+ "id": "proto_kidgirl",
+ "name": "Kid (summer)",
+ "age": "child",
+ "period": "modern",
+ "body": "B08",
+ "head": "H02",
+ "height": 1.15,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "ginger"
+ },
+ "accessories": [
+  {
+   "id": "AC_flower"
+  }
+ ],
+ "outfit": {
+  "id": "O_overalls",
+  "colours": {
+   "c1": "#e8607a",
+   "c2": "#f1ece0"
+  }
+ },
+ "footwear": {
+  "id": "FW_redshoes"
+ },
+ "face": {
+  "freckles": true
+ },
+ "seed": 22
+}

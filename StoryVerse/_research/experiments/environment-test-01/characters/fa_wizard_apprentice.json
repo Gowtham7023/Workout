@@ -1,0 +1,42 @@
+{
+ "id": "fa_wizard_apprentice",
+ "name": "Apprentice Tibble",
+ "story": "Fantasy and sci-fi",
+ "age": "teen",
+ "period": "fantasy",
+ "profession": "apprentice wizard",
+ "body": "B14",
+ "head": "H11",
+ "height": 1.66,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "ginger"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_wizard"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_wizardrobe",
+  "colours": {
+   "c1": "#4b3a8c",
+   "c2": "#c9a24a",
+   "c3": "#e8e2f6",
+   "c4": "#3fbf7f"
+  }
+ },
+ "footwear": {
+  "id": "FW_elf"
+ },
+ "accessories": [
+  {
+   "id": "AC_amulet"
+  }
+ ],
+ "expression": "nervous",
+ "seed": 184
+}

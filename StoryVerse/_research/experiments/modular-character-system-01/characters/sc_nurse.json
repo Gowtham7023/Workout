@@ -1,0 +1,32 @@
+{
+ "id": "sc_nurse",
+ "name": "School nurse Kim",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "nurse",
+ "body": "B11",
+ "head": "H02",
+ "height": 1.6,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_scrubs_trim_stars_badge"
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_stethoscope"
+  }
+ ],
+ "expression": "hopeful",
+ "seed": 113
+}

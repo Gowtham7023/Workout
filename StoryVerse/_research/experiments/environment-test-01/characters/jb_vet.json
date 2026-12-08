@@ -1,0 +1,32 @@
+{
+ "id": "jb_vet",
+ "name": "Vet Imani",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "vet",
+ "body": "B06",
+ "head": "H05",
+ "height": 1.66,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_twists",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_scrubs_dots_badge"
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_stethoscope"
+  }
+ ],
+ "expression": "happy",
+ "seed": 136
+}

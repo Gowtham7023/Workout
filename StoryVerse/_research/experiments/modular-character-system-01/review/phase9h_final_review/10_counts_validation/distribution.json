@@ -1,0 +1,45 @@
+{
+ "parts_by_category": {
+  "outfit": 517,
+  "footwear": 30,
+  "accessory": 82,
+  "hair": 100,
+  "hat": 79,
+  "facialhair": 40,
+  "glasses": 19
+ },
+ "characters": 153,
+ "skin_spread": {
+  "light_peach": 15,
+  "fair": 15,
+  "tan": 14,
+  "medium_brown": 12,
+  "beige": 14,
+  "very_fair": 14,
+  "light_brown": 13,
+  "ivory": 13,
+  "olive": 13,
+  "deep_brown": 13,
+  "dark_brown": 13,
+  "toon_white": 4
+ },
+ "age_spread": {
+  "adult": 98,
+  "child": 15,
+  "teen": 17,
+  "elder": 18,
+  "None": 3,
+  "toddler": 2
+ },
+ "story_groups": {
+  "Fantasy and sci-fi": 16,
+  "History": 26,
+  "Modern jobs": 26,
+  "None": 16,
+  "Family and neighbourhood": 16,
+  "Comedy, kids and odd ones": 10,
+  "School life": 16,
+  "Sports, hobbies and around the world": 21,
+  "The Wrong School": 6
+ }
+}

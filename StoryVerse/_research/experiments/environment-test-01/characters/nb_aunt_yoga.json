@@ -1,0 +1,38 @@
+{
+ "id": "nb_aunt_yoga",
+ "name": "Auntie Lena",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "yoga teacher",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.64,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_locbun",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_wrap_solid",
+  "colours": {
+   "c1": "#f2cc8f",
+   "c2": "#3d405b",
+   "c3": "#e07a5f",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_flipflops"
+ },
+ "accessories": [
+  {
+   "id": "AC_chunkybeads"
+  }
+ ],
+ "expression": "dreamy",
+ "seed": 130
+}

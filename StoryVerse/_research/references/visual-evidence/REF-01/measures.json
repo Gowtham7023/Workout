@@ -1,0 +1,468 @@
+{
+ "source": {
+  "source": "C:\\StoryVerse\\_research\\references\\videos\\REF-01.mp4",
+  "platform": "file",
+  "title": "REF-01"
+ },
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration": 39.159,
+  "vcodec": "h264",
+  "pix_fmt": "yuv420p",
+  "color": {
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "color_primaries": "bt709"
+  },
+  "bitrate_kbps": 2389,
+  "audio": true,
+  "audio_codec": "aac",
+  "audio_rate": 44100,
+  "audio_channels": 2,
+  "real_fps": 29.3
+ },
+ "shots": {
+  "count": 9,
+  "cuts": 8,
+  "cuts_per_min": 12.3,
+  "mean": 4.35,
+  "median": 4.03,
+  "p10": 2.56,
+  "p90": 7.05,
+  "min": 1.63,
+  "max": 8.33,
+  "under_1s_pct": 0.0,
+  "over_4s_pct": 55.6,
+  "by_quarter": [
+   {
+    "shots": 2,
+    "mean_len": 5.38
+   },
+   {
+    "shots": 2,
+    "mean_len": 4.98
+   },
+   {
+    "shots": 3,
+    "mean_len": 3.62
+   },
+   {
+    "shots": 2,
+    "mean_len": 3.78
+   }
+  ],
+  "first_cut_at": 4.033,
+  "cuts_in_first_5s": 1,
+  "cut_types": {
+   "transition": 8
+  },
+  "flashes": 0,
+  "punch_zooms": [],
+  "region_changes": {
+   "top_only": 0,
+   "bottom_only": 0
+  },
+  "histogram": {
+   "<0.5": 0,
+   "0.5-1": 0,
+   "1-2": 1,
+   "2-3": 2,
+   "3-5": 4,
+   "5-10": 2,
+   "10+": 0
+  },
+  "cuts_at_word_start_pct": 100.0,
+  "cuts_mid_word_pct": 0.0,
+  "cuts_in_pause_pct": 0.0
+ },
+ "shot_list": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 4.033,
+   "dur": 4.033,
+   "cut_in": "start",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 94,
+   "face_size": "medium close-up",
+   "face_cx": 0.5,
+   "ground": "#26211A",
+   "words": 15
+  },
+  {
+   "n": 2,
+   "start": 4.033,
+   "end": 10.767,
+   "dur": 6.734,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 78,
+   "face_size": "medium close-up",
+   "face_cx": 0.51,
+   "ground": "#1C1611",
+   "words": 27
+  },
+  {
+   "n": 3,
+   "start": 10.767,
+   "end": 12.4,
+   "dur": 1.633,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#120A0D",
+   "words": 5
+  },
+  {
+   "n": 4,
+   "start": 12.4,
+   "end": 20.733,
+   "dur": 8.333,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 15,
+   "face_size": "close-up",
+   "face_cx": 0.51,
+   "ground": "#110B0A",
+   "words": 30
+  },
+  {
+   "n": 5,
+   "start": 20.733,
+   "end": 23.933,
+   "dur": 3.2,
+   "cut_in": "transition",
+   "zoom_in": 1.072,
+   "camera": "snap zoom",
+   "face_pct": 31,
+   "face_size": "medium close-up",
+   "face_cx": 0.5,
+   "ground": "#2A1408",
+   "words": 13
+  },
+  {
+   "n": 6,
+   "start": 23.933,
+   "end": 28.767,
+   "dur": 4.834,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 35,
+   "face_size": "wide",
+   "face_cx": 0.48,
+   "ground": "#1F234B",
+   "words": 16
+  },
+  {
+   "n": 7,
+   "start": 28.767,
+   "end": 31.6,
+   "dur": 2.833,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#804A27",
+   "words": 8
+  },
+  {
+   "n": 8,
+   "start": 31.6,
+   "end": 36.367,
+   "dur": 4.767,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 47,
+   "face_size": "medium",
+   "face_cx": 0.39,
+   "ground": "#1D1313",
+   "words": 21
+  },
+  {
+   "n": 9,
+   "start": 36.367,
+   "end": 39.159,
+   "dur": 2.792,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 30,
+   "face_size": "close-up",
+   "face_cx": 0.42,
+   "ground": "#171510",
+   "words": 10
+  }
+ ],
+ "cuts": [
+  {
+   "t": 4.033,
+   "frame": 121,
+   "frames": 7,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.373,
+   "score": 0.366,
+   "flash": false
+  },
+  {
+   "t": 10.767,
+   "frame": 323,
+   "frames": 9,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.46,
+   "score": 0.379,
+   "flash": false
+  },
+  {
+   "t": 12.4,
+   "frame": 372,
+   "frames": 5,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.427,
+   "score": 0.319,
+   "flash": false
+  },
+  {
+   "t": 20.733,
+   "frame": 622,
+   "frames": 6,
+   "type": "transition",
+   "zoom": 1.072,
+   "match": 0.846,
+   "score": 0.492,
+   "flash": false
+  },
+  {
+   "t": 23.933,
+   "frame": 718,
+   "frames": 7,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.703,
+   "score": 0.566,
+   "flash": false
+  },
+  {
+   "t": 28.767,
+   "frame": 863,
+   "frames": 5,
+   "type": "transition",
+   "zoom": null,
+   "match": null,
+   "score": 1.246,
+   "flash": false
+  },
+  {
+   "t": 31.6,
+   "frame": 948,
+   "frames": 7,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.414,
+   "score": 0.504,
+   "flash": false
+  },
+  {
+   "t": 36.367,
+   "frame": 1091,
+   "frames": 7,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.671,
+   "score": 0.366,
+   "flash": false
+  }
+ ],
+ "camera": {
+  "time_share_pct": {
+   "handheld push/pull": 91.8,
+   "snap zoom": 8.2
+  },
+  "push_rate_median_pct_s": null,
+  "snap_zooms": 8,
+  "element_motion_median": 0.0245
+ },
+ "faces": {
+  "on_screen_pct": 41.7,
+  "size_median": "medium close-up",
+  "face_height_of_short_side": 0.331,
+  "sizes": {
+   "extreme close-up": 2,
+   "close-up": 21,
+   "medium close-up": 31,
+   "wide": 5,
+   "medium": 6
+  },
+  "centre_x_median": 0.502,
+  "eyeline_y_median": 0.329,
+  "two_plus_faces_pct": 0.0,
+  "position": {
+   "centre": 57,
+   "left": 8
+  }
+ },
+ "colour": {
+  "palette": [
+   {
+    "hex": "#151111",
+    "share": 0.258,
+    "lightness": 5.3,
+    "chroma": 1.9,
+    "role": "neutral"
+   },
+   {
+    "hex": "#371E15",
+    "share": 0.148,
+    "lightness": 14.3,
+    "chroma": 15.6,
+    "role": "colour"
+   },
+   {
+    "hex": "#342F26",
+    "share": 0.145,
+    "lightness": 19.6,
+    "chroma": 6.7,
+    "role": "neutral"
+   },
+   {
+    "hex": "#67412C",
+    "share": 0.128,
+    "lightness": 31.5,
+    "chroma": 24.2,
+    "role": "colour"
+   },
+   {
+    "hex": "#9D6B43",
+    "share": 0.1,
+    "lightness": 49.7,
+    "chroma": 34.1,
+    "role": "colour"
+   },
+   {
+    "hex": "#668E9F",
+    "share": 0.084,
+    "lightness": 56.9,
+    "chroma": 16.3,
+    "role": "colour"
+   },
+   {
+    "hex": "#344166",
+    "share": 0.076,
+    "lightness": 28.1,
+    "chroma": 24.3,
+    "role": "colour"
+   },
+   {
+    "hex": "#DABFA3",
+    "share": 0.061,
+    "lightness": 79.0,
+    "chroma": 18.4,
+    "role": "colour"
+   }
+  ],
+  "luma_mean": 0.255,
+  "luma_sd_between_frames": 0.085,
+  "black_level": 0.044,
+  "white_level": 0.753,
+  "saturation": 0.425,
+  "warmth": 0.081,
+  "dark_frames_pct": 62.2,
+  "light_frames_pct": 0.0,
+  "common_grounds": [
+   "#1D1313",
+   "#110B0A",
+   "#1C1313",
+   "#110F0D",
+   "#1C1611",
+   "#1F1711"
+  ]
+ },
+ "text": null,
+ "speech": {
+  "language": "en",
+  "words": 145,
+  "first_word_at": 0.0,
+  "words_first_3s": 11,
+  "opening_words": "If you fall asleep holding two steel balls, you might wake up a genius. You see, first, you put two metal plates on the floor,",
+  "wpm_while_talking": 228,
+  "wpm_overall": 222,
+  "wpm_span": 224,
+  "talk_coverage_pct": 97.2,
+  "wpm_by_tenth": [
+   215.0,
+   245.0,
+   230.0,
+   215.0,
+   230.0,
+   230.0,
+   199.0,
+   184.0,
+   230.0,
+   245.0
+  ],
+  "pauses_025": 4,
+  "pauses_per_min": 6.1,
+  "pause_median": 0.3,
+  "pause_p90": 0.35,
+  "pauses_over_07": 0,
+  "longest_pause": 0.36,
+  "sentences": 10,
+  "words_per_sentence": 14.5,
+  "questions": 0,
+  "you_per_100": 9.7,
+  "i_per_100": 0.0,
+  "we_per_100": 0.0,
+  "numbers": 0,
+  "low_confidence_words": 1
+ },
+ "loudness": {
+  "lufs": -15.6,
+  "lra": 3.5,
+  "true_peak": -3.1
+ },
+ "audio": {},
+ "sfx": null,
+ "voice": {
+  "low_63_200_vs_1k_db": 8.6,
+  "presence_2_5k_vs_1k_db": -0.4,
+  "air_5_8k_vs_1k_db": -0.2,
+  "centroid_hz": 679,
+  "crest_db": 9.5,
+  "note": "crest under ~10 dB = heavily compressed; low end above 0 dB = boomy/close mic"
+ },
+ "retention": null,
+ "text_events": [],
+ "files": {
+  "shot_boards": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\shots_01.jpg"
+  ],
+  "contact_sheets": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\sheet_01.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\sheet_02.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\sheet_03.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\sheet_04.jpg"
+  ],
+  "hook_sheet": "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\hook_5s.jpg",
+  "palette": "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\palette.jpg",
+  "text_crops": null,
+  "pacing_map": "C:\\StoryVerse\\_research\\references\\analysis\\REF-01\\img\\pacing_map.png"
+ },
+ "errors": [],
+ "settings": {
+  "frames_fps": 4,
+  "analysis": "160px every frame; 540x960 frames",
+  "whisper": "tiny",
+  "stems": false
+ }
+}

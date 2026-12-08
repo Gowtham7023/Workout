@@ -1,0 +1,17 @@
+{
+ "id": "lb_broken_example",
+ "name": "Broken on purpose",
+ "body": "B99",
+ "head": "H01",
+ "height": 1.7,
+ "skin": "purple",
+ "hair": {
+  "id": "HT_chef",
+  "colour": "blue-ish"
+ },
+ "outfit": {
+  "id": "O_does_not_exist"
+ },
+ "walk": "moonwalk",
+ "expression": "ecstatic"
+}

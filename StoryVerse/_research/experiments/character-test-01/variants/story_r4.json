@@ -1,0 +1,6 @@
+[ {"name": "s9S1", "comp": "SchoolShort", "props": {"cast9": {"design": "S1"}}, "frames": [60, 450, 480, 545, 870, 1000, 1180, 1300, 1500, 1760, 1875]},
+  {"scene": "talk", "design": "S1", "frames": [60, 110, 200]},
+  {"scene": "object", "design": "S1", "frames": [100, 160]},
+  {"scene": "sit", "design": "S1", "frames": [200]},
+  {"scene": "walk", "design": "S1", "frames": [75]},
+  {"scene": "faces", "design": "S1", "frames": [10, 110]} ]

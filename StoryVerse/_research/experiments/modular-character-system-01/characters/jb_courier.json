@@ -1,0 +1,40 @@
+{
+ "id": "jb_courier",
+ "name": "Bike courier Pia",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "courier",
+ "body": "B09",
+ "head": "H03",
+ "height": 1.7,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_highpony",
+  "colour": "copper"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bike"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_track_open_colorblock_emblem",
+  "colours": {
+   "c1": "#3a4a6b",
+   "c2": "#c9ccd4",
+   "c3": "#f2efe6",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_messengerbag"
+  }
+ ],
+ "expression": "determined",
+ "seed": 156
+}

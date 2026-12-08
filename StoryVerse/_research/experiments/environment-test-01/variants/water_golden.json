@@ -1,0 +1,1 @@
+[{"name": "water_golden", "comp": "EnvScene", "scene": "water_view", "args": {"ids": ["wat_river", "wat_lake", "wat_ocean_shore"], "light": "golden"}, "frames": [0, 1, 2], "scale": "1/2", "out": "review/water"}]

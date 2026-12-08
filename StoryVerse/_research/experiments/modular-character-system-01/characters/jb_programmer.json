@@ -1,0 +1,40 @@
+{
+ "id": "jb_programmer",
+ "name": "Coder Lin",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "programmer",
+ "body": "B14",
+ "head": "H02",
+ "height": 1.74,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_messybun",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_ziphoodie_solid",
+  "colours": {
+   "c1": "#1f2a44",
+   "c2": "#f2efe6",
+   "c3": "#a83a3a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_earbuds"
+  }
+ ],
+ "expression": "focused",
+ "seed": 148
+}

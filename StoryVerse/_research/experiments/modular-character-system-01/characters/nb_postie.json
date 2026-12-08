@@ -1,0 +1,40 @@
+{
+ "id": "nb_postie",
+ "name": "Postie Gwen",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "postal worker",
+ "body": "B06",
+ "head": "H01",
+ "height": 1.66,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_ponytail",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_peaked"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_polo_trim_stripes_emblem",
+  "colours": {
+   "c1": "#5a6b3a",
+   "c2": "#d9c8a0",
+   "c3": "#3a3430",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_hiking"
+ },
+ "accessories": [
+  {
+   "id": "AC_messengerbag"
+  }
+ ],
+ "expression": "happy",
+ "seed": 126
+}

@@ -1,0 +1,16 @@
+{
+ "id": "K3",
+ "name": "K3 bean",
+ "body": "B04",
+ "head": "H05",
+ "height": 1.45,
+ "skin": "toon_white",
+ "outfit": {
+  "id": "O_blank"
+ },
+ "seed": 3,
+ "style": {
+  "outline": 0.066,
+  "limb": 0.078
+ }
+}

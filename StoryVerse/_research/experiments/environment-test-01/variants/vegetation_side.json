@@ -1,0 +1,2 @@
+[{"name": "sidesun", "comp": "EnvSheet", "scene": "veg_view", "args": {"items": [{"id": "tree_oak_broad", "seed": 2}, {"id": "tree_maple_sugar", "seed": 1}, {"id": "tree_birch_silver", "seed": 1}, {"id": "veg_shrub_round", "seed": 3}], "scaleChar": "dad", "dist": 24, "lookH": 4.6, "sunAz": 75}, "range": [0, 3], "scale": "1/2", "out": "review/vegetation/iter"},
+ {"name": "meadow2", "comp": "EnvScene", "scene": "veg_view", "args": {"mode": "meadow"}, "frames": [0], "scale": "1/2", "out": "review/vegetation/iter"}]

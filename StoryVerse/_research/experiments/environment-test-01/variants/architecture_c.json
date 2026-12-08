@@ -1,0 +1,431 @@
+[
+ {
+  "name": "comp2",
+  "comp": "EnvSheet",
+  "scene": "arch_comp",
+  "args": {
+   "items": [
+    {
+     "board": 0,
+     "pos": [
+      -6,
+      2.6,
+      15
+     ],
+     "look": [
+      -6.3,
+      1.9,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "board": 0,
+     "pos": [
+      6.5,
+      2.6,
+      15
+     ],
+     "look": [
+      6.3,
+      1.9,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "board": 1,
+     "pos": [
+      -6,
+      2.4,
+      15
+     ],
+     "look": [
+      -6.3,
+      2.0,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "board": 1,
+     "pos": [
+      6.5,
+      2.4,
+      15
+     ],
+     "look": [
+      6.3,
+      2.0,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "board": 2,
+     "pos": [
+      4,
+      13,
+      27
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ],
+     "fov": 38
+    },
+    {
+     "board": 3,
+     "pos": [
+      0,
+      2.6,
+      13
+     ],
+     "look": [
+      0,
+      2.0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "board": 4,
+     "pos": [
+      6,
+      5.5,
+      10
+     ],
+     "look": [
+      -2,
+      1.0,
+      -1
+     ],
+     "fov": 45
+    },
+    {
+     "board": 5,
+     "pos": [
+      -3,
+      3.2,
+      13
+     ],
+     "look": [
+      -3.5,
+      2.4,
+      0
+     ],
+     "fov": 38
+    },
+    {
+     "board": 5,
+     "pos": [
+      12.5,
+      3.0,
+      12
+     ],
+     "look": [
+      13.5,
+      2.0,
+      0
+     ],
+     "fov": 38
+    }
+   ]
+  },
+  "range": [
+   0,
+   8
+  ],
+  "scale": "1/2",
+  "out": "review/architecture/iter"
+ },
+ {
+  "name": "close",
+  "comp": "EnvSheet",
+  "scene": "arch_close",
+  "args": {
+   "items": [
+    {
+     "id": "bld_victorian_school_01",
+     "pos": [
+      5.5,
+      2.0,
+      17.5
+     ],
+     "look": [
+      0,
+      3.6,
+      8.6
+     ],
+     "fov": 34,
+     "char": {
+      "key": "dad",
+      "x": 1.6,
+      "z": 12.2,
+      "yaw": -0.4
+     }
+    },
+    {
+     "id": "bld_clapboard_farmhouse_01",
+     "pos": [
+      6.5,
+      1.7,
+      13.5
+     ],
+     "look": [
+      1.5,
+      2.6,
+      5.0
+     ],
+     "fov": 36,
+     "char": {
+      "key": "jen",
+      "x": 2.6,
+      "z": 9.2,
+      "yaw": -0.3
+     }
+    },
+    {
+     "id": "bld_medieval_cottage_01",
+     "pos": [
+      4.5,
+      1.6,
+      9.5
+     ],
+     "look": [
+      0,
+      2.6,
+      2.8
+     ],
+     "fov": 38,
+     "char": {
+      "key": "dad",
+      "x": 1.2,
+      "z": 4.6,
+      "yaw": -0.4
+     }
+    },
+    {
+     "id": "bld_castle_keep_01",
+     "pos": [
+      5,
+      1.5,
+      15
+     ],
+     "look": [
+      0,
+      3.6,
+      5
+     ],
+     "fov": 38,
+     "char": {
+      "key": "dad",
+      "x": 1.4,
+      "z": 8.2,
+      "yaw": -0.3
+     }
+    },
+    {
+     "id": "bld_mainstreet_diner_01",
+     "pos": [
+      5.5,
+      1.7,
+      13.5
+     ],
+     "look": [
+      0,
+      3.2,
+      6
+     ],
+     "fov": 38,
+     "char": {
+      "key": "jen",
+      "x": 1.0,
+      "z": 8.0,
+      "yaw": -0.3
+     }
+    }
+   ]
+  },
+  "range": [
+   0,
+   4
+  ],
+  "scale": "1/2",
+  "out": "review/architecture/iter"
+ },
+ {
+  "name": "seeds",
+  "comp": "EnvSheet",
+  "scene": "arch_sheet",
+  "args": {
+   "scaleChar": "dad",
+   "az": 30,
+   "el": 12,
+   "items": [
+    {
+     "id": "bld_clapboard_farmhouse_01",
+     "seed": 1,
+     "radius": 11
+    },
+    {
+     "id": "bld_clapboard_farmhouse_01",
+     "seed": 2,
+     "radius": 11
+    },
+    {
+     "id": "bld_clapboard_farmhouse_01",
+     "seed": 3,
+     "radius": 11
+    },
+    {
+     "id": "bld_medieval_cottage_01",
+     "seed": 1,
+     "radius": 7.5
+    },
+    {
+     "id": "bld_medieval_cottage_01",
+     "seed": 2,
+     "radius": 7.5
+    },
+    {
+     "id": "bld_medieval_cottage_01",
+     "seed": 3,
+     "radius": 7.5
+    },
+    {
+     "id": "bld_mediterranean_house_01",
+     "seed": 2,
+     "radius": 8.5
+    },
+    {
+     "id": "bld_mediterranean_house_01",
+     "seed": 3,
+     "radius": 8.5
+    }
+   ]
+  },
+  "range": [
+   0,
+   7
+  ],
+  "scale": "1/2",
+  "out": "review/architecture/iter"
+ },
+ {
+  "name": "rope",
+  "comp": "EnvSheet",
+  "scene": "arch_close",
+  "args": {
+   "items": [
+    {
+     "id": "bld_bridge_rope_01",
+     "params": {
+      "amp": 0.35,
+      "freq": 0.5
+     },
+     "t": 0,
+     "pos": [
+      7.5,
+      3.2,
+      9.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40,
+     "char": {
+      "key": "jen",
+      "x": 0,
+      "z": 3.0,
+      "yaw": 3.14
+     }
+    },
+    {
+     "id": "bld_bridge_rope_01",
+     "params": {
+      "amp": 0.35,
+      "freq": 0.5
+     },
+     "t": 0.5,
+     "pos": [
+      7.5,
+      3.2,
+      9.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40,
+     "char": {
+      "key": "jen",
+      "x": 0,
+      "z": 3.0,
+      "yaw": 3.14
+     }
+    },
+    {
+     "id": "bld_bridge_rope_01",
+     "params": {
+      "amp": 0.35,
+      "freq": 0.5
+     },
+     "t": 1.0,
+     "pos": [
+      7.5,
+      3.2,
+      9.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40,
+     "char": {
+      "key": "jen",
+      "x": 0,
+      "z": 3.0,
+      "yaw": 3.14
+     }
+    },
+    {
+     "id": "bld_bridge_rope_01",
+     "params": {
+      "amp": 0.35,
+      "freq": 0.5
+     },
+     "t": 1.5,
+     "pos": [
+      7.5,
+      3.2,
+      9.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 40,
+     "char": {
+      "key": "jen",
+      "x": 0,
+      "z": 3.0,
+      "yaw": 3.14
+     }
+    }
+   ]
+  },
+  "range": [
+   0,
+   3
+  ],
+  "scale": "1/2",
+  "out": "review/architecture/iter"
+ }
+]

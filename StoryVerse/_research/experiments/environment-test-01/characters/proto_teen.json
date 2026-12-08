@@ -1,0 +1,30 @@
+{
+ "id": "proto_teen",
+ "name": "Teen musician",
+ "age": "teen",
+ "period": "modern",
+ "body": "B02",
+ "head": "H05",
+ "height": 1.62,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_afro",
+  "colour": "dark_brown"
+ },
+ "accessories": [
+  {
+   "id": "AC_headphones"
+  }
+ ],
+ "outfit": {
+  "id": "O_sweater",
+  "colours": {
+   "c1": "#4f9a8a",
+   "c2": "#f1ece0"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "seed": 19
+}

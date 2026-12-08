@@ -1,0 +1,8 @@
+[{"name": "ter_t2", "comp": "EnvSheet", "scene": "terrain_view", "args": {"shots": [
+ {"ter": "ter_meadow_plains", "cam": "ground", "at": [0, 20], "params": {"skirt": 250, "rim": 14}},
+ {"ter": "ter_rolling_valley_ky", "cam": "aerial", "at": [0, 0], "dist": 90, "params": {"skirt": 250, "rim": 10}},
+ {"ter": "ter_meadow_plains", "cam": "close", "at": [3, 2], "dist": 5, "land": [{"id": "land_boulder_cluster", "pos": [3, 1]}]},
+ {"ter": "ter_desert_dunes", "cam": "ground", "at": [0, 20], "params": {"skirt": 250, "rim": 14}},
+ {"ter": "ter_rocky_upland", "cam": "ground", "at": [0, 10], "params": {"skirt": 250, "rim": 14}},
+ {"ter": "ter_farmland_patchwork", "cam": "aerial", "at": [0, 0], "dist": 90}
+ ]}, "frames": [0, 1, 2, 3, 4, 5], "scale": "1/2", "out": "review/terrain/iter"}]

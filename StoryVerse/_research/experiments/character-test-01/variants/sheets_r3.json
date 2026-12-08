@@ -1,0 +1,5 @@
+[ {"name": "r3_compare_jen", "sheet": {"kind": "compare", "designs": ["S1", "C2", "C3"], "cast": "jen", "title": "design candidates (round 3): S1 reference-aligned | C2 clothed toon | C3 chunky"}},
+  {"name": "r3_S1_jen_turn", "sheet": {"kind": "turn", "design": "S1", "cast": "jen"}},
+  {"name": "r3_S1_cast", "sheet": {"kind": "cast", "design": "S1", "casts": ["jen","bro","uncle","head","roomie","dad","mom","teen","j93","p1","p2","tough0","tough1","tough2","tough3","tough4","girl0","girl1","girl2"]}},
+  {"name": "r3_S1_jen_poses", "sheet": {"kind": "poses", "design": "S1", "cast": "jen"}},
+  {"name": "r3_S1_jen_faces", "sheet": {"kind": "faces", "design": "S1", "cast": "jen"}} ]

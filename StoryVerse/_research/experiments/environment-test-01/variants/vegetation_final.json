@@ -1,0 +1,221 @@
+[
+ {
+  "name": "trees",
+  "comp": "EnvSheet",
+  "scene": "assets",
+  "args": {
+   "ids": [
+    "tree_oak_broad",
+    "tree_maple_sugar",
+    "tree_birch_silver",
+    "tree_spruce",
+    "tree_pine_scots",
+    "tree_willow_weeping",
+    "tree_palm_coconut",
+    "tree_poplar_lombardy",
+    "tree_cypress_italian",
+    "tree_apple",
+    "tree_cherry_blossom",
+    "tree_acacia_savanna",
+    "tree_dead_bare",
+    "tree_sapling_young"
+   ],
+   "scaleChar": "dad",
+   "az": 30,
+   "el": 10
+  },
+  "range": [
+   0,
+   13
+  ],
+  "scale": "2/3",
+  "out": "review/vegetation/final"
+ },
+ {
+  "name": "seeds",
+  "comp": "EnvSheet",
+  "scene": "veg_view",
+  "args": {
+   "items": [
+    {
+     "id": "tree_oak_broad",
+     "seed": 1
+    },
+    {
+     "id": "tree_oak_broad",
+     "seed": 2
+    },
+    {
+     "id": "tree_oak_broad",
+     "seed": 3
+    },
+    {
+     "id": "tree_oak_broad",
+     "seed": 4
+    },
+    {
+     "id": "tree_birch_silver",
+     "seed": 1
+    },
+    {
+     "id": "tree_birch_silver",
+     "seed": 2
+    },
+    {
+     "id": "tree_birch_silver",
+     "seed": 3
+    },
+    {
+     "id": "tree_birch_silver",
+     "seed": 4
+    }
+   ],
+   "scaleChar": "dad",
+   "dist": 24,
+   "lookH": 4.6
+  },
+  "range": [
+   0,
+   7
+  ],
+  "scale": "2/3",
+  "out": "review/vegetation/final"
+ },
+ {
+  "name": "seasons",
+  "comp": "EnvSheet",
+  "scene": "veg_view",
+  "args": {
+   "items": [
+    {
+     "id": "tree_maple_sugar",
+     "season": "spring"
+    },
+    {
+     "id": "tree_maple_sugar",
+     "season": "summer"
+    },
+    {
+     "id": "tree_maple_sugar",
+     "season": "autumn"
+    },
+    {
+     "id": "tree_maple_sugar",
+     "season": "winter"
+    },
+    {
+     "id": "tree_apple",
+     "season": "spring"
+    },
+    {
+     "id": "tree_apple",
+     "season": "summer"
+    },
+    {
+     "id": "tree_apple",
+     "season": "autumn"
+    },
+    {
+     "id": "tree_apple",
+     "season": "winter"
+    }
+   ],
+   "scaleChar": "dad",
+   "dist": 22,
+   "lookH": 4.2
+  },
+  "range": [
+   0,
+   7
+  ],
+  "scale": "2/3",
+  "out": "review/vegetation/final"
+ },
+ {
+  "name": "veg",
+  "comp": "EnvSheet",
+  "scene": "assets",
+  "args": {
+   "ids": [
+    "veg_grass_tuft",
+    "veg_grass_tall_wild",
+    "veg_wildflowers_daisy",
+    "veg_wildflowers_poppy",
+    "veg_wildflowers_meadow_mix",
+    "veg_shrub_round",
+    "veg_hedge_clipped",
+    "veg_fern",
+    "veg_reeds_cattail",
+    "veg_corn_row",
+    "veg_wheat_patch",
+    "veg_tobacco_plant",
+    "veg_cactus_saguaro",
+    "veg_cactus_prickly_pear",
+    "veg_lavender_bush",
+    "veg_flower_bed",
+    "veg_ivy_patch",
+    "veg_potted_plant",
+    "veg_mushroom_cluster",
+    "veg_lily_pads",
+    "veg_groundcover_clover"
+   ],
+   "scaleChar": "dad",
+   "az": 30,
+   "el": 16
+  },
+  "range": [
+   0,
+   20
+  ],
+  "scale": "2/3",
+  "out": "review/vegetation/final"
+ },
+ {
+  "name": "meadow",
+  "comp": "EnvScene",
+  "scene": "veg_view",
+  "args": {
+   "mode": "meadow"
+  },
+  "frames": [
+   0
+  ],
+  "scale": "2/3",
+  "out": "review/vegetation/final"
+ },
+ {
+  "name": "sidesun",
+  "comp": "EnvSheet",
+  "scene": "veg_view",
+  "args": {
+   "items": [
+    {
+     "id": "tree_oak_broad",
+     "seed": 2
+    },
+    {
+     "id": "tree_maple_sugar",
+     "seed": 1
+    },
+    {
+     "id": "tree_birch_silver",
+     "seed": 1
+    },
+    {
+     "id": "veg_shrub_round",
+     "seed": 3
+    }
+   ],
+   "scaleChar": "dad",
+   "dist": 24,
+   "lookH": 4.6,
+   "sunAz": 75
+  },
+  "range": [
+   0,
+   3
+  ],
+  "scale": "1/2",
+  "out": "review/vegetation/final"
+ }
+]

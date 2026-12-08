@@ -1,0 +1,603 @@
+[
+ {
+  "src": "REF-01",
+  "t": 2.0,
+  "label": "s1_bulb_mcu",
+  "tags": [
+   "dark_interior",
+   "closeup"
+  ],
+  "file": "frames/REF-01_t002.0_s1_bulb_mcu.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 8.0,
+  "label": "s2_bulb_medium",
+  "tags": [
+   "dark_interior",
+   "medium"
+  ],
+  "file": "frames/REF-01_t008.0_s2_bulb_medium.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 22.0,
+  "label": "s5_bar_wide",
+  "tags": [
+   "dark_interior",
+   "wide"
+  ],
+  "file": "frames/REF-01_t022.0_s5_bar_wide.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 26.0,
+  "label": "s6_underwater",
+  "tags": [
+   "underwater",
+   "medium"
+  ],
+  "file": "frames/REF-01_t026.0_s6_underwater.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 34.0,
+  "label": "s8_redroom",
+  "tags": [
+   "dark_interior",
+   "medium"
+  ],
+  "file": "frames/REF-01_t034.0_s8_redroom.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 38.0,
+  "label": "s9_close",
+  "tags": [
+   "dark_interior",
+   "closeup"
+  ],
+  "file": "frames/REF-01_t038.0_s9_close.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 14.0,
+  "label": "s4_move_a",
+  "tags": [
+   "dark_interior",
+   "medium",
+   "move"
+  ],
+  "file": "frames/REF-01_t014.0_s4_move_a.jpg"
+ },
+ {
+  "src": "REF-01",
+  "t": 14.5,
+  "label": "s4_move_b",
+  "tags": [
+   "dark_interior",
+   "medium",
+   "move"
+  ],
+  "file": "frames/REF-01_t014.5_s4_move_b.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 1.0,
+  "label": "s1_day_deck",
+  "tags": [
+   "outdoor_day",
+   "closeup"
+  ],
+  "file": "frames/REF-02_t001.0_s1_day_deck.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 10.0,
+  "label": "s3_day_faces",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/REF-02_t010.0_s3_day_faces.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 22.0,
+  "label": "s5_dusk_deck",
+  "tags": [
+   "night",
+   "medium"
+  ],
+  "file": "frames/REF-02_t022.0_s5_dusk_deck.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 33.0,
+  "label": "s9_storm_deck",
+  "tags": [
+   "night",
+   "medium"
+  ],
+  "file": "frames/REF-02_t033.0_s9_storm_deck.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 41.5,
+  "label": "s13_storm_wide",
+  "tags": [
+   "night",
+   "wide"
+  ],
+  "file": "frames/REF-02_t041.5_s13_storm_wide.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 44.5,
+  "label": "s16_galley",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/REF-02_t044.5_s16_galley.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 58.0,
+  "label": "s20_godrays",
+  "tags": [
+   "night",
+   "wide"
+  ],
+  "file": "frames/REF-02_t058.0_s20_godrays.jpg"
+ },
+ {
+  "src": "REF-02",
+  "t": 10.5,
+  "label": "s3_move_b",
+  "tags": [
+   "outdoor_day",
+   "medium",
+   "move"
+  ],
+  "file": "frames/REF-02_t010.5_s3_move_b.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 3.5,
+  "label": "s5_office_mcu",
+  "tags": [
+   "indoor",
+   "closeup"
+  ],
+  "file": "frames/REF-03_t003.5_s5_office_mcu.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 7.0,
+  "label": "s6_door",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/REF-03_t007.0_s6_door.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 11.5,
+  "label": "s7_sunbeam",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/REF-03_t011.5_s7_sunbeam.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 23.5,
+  "label": "s13_office_wide",
+  "tags": [
+   "indoor",
+   "wide"
+  ],
+  "file": "frames/REF-03_t023.5_s13_office_wide.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 31.5,
+  "label": "s16_close",
+  "tags": [
+   "indoor",
+   "closeup"
+  ],
+  "file": "frames/REF-03_t031.5_s16_close.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 57.0,
+  "label": "s23_lamp_dark",
+  "tags": [
+   "dark_interior",
+   "medium"
+  ],
+  "file": "frames/REF-03_t057.0_s23_lamp_dark.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 23.0,
+  "label": "s13_move_a",
+  "tags": [
+   "indoor",
+   "wide",
+   "move"
+  ],
+  "file": "frames/REF-03_t023.0_s13_move_a.jpg"
+ },
+ {
+  "src": "REF-03",
+  "t": 24.0,
+  "label": "s13_move_b",
+  "tags": [
+   "indoor",
+   "wide",
+   "move"
+  ],
+  "file": "frames/REF-03_t024.0_s13_move_b.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 2.0,
+  "label": "s2_hall",
+  "tags": [
+   "indoor",
+   "closeup"
+  ],
+  "file": "frames/REF-04_t002.0_s2_hall.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 10.0,
+  "label": "s6_hall_medium",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/REF-04_t010.0_s6_hall_medium.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 22.0,
+  "label": "s7_throne",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/REF-04_t022.0_s7_throne.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 28.0,
+  "label": "s8_city_day",
+  "tags": [
+   "outdoor_day",
+   "wide"
+  ],
+  "file": "frames/REF-04_t028.0_s8_city_day.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 30.8,
+  "label": "s9_sunset",
+  "tags": [
+   "golden",
+   "wide"
+  ],
+  "file": "frames/REF-04_t030.8_s9_sunset.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 32.4,
+  "label": "s10_golden_farm",
+  "tags": [
+   "golden",
+   "wide"
+  ],
+  "file": "frames/REF-04_t032.4_s10_golden_farm.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 36.0,
+  "label": "s11_night_field",
+  "tags": [
+   "night",
+   "medium"
+  ],
+  "file": "frames/REF-04_t036.0_s11_night_field.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 41.2,
+  "label": "s13_night_wall",
+  "tags": [
+   "night",
+   "medium"
+  ],
+  "file": "frames/REF-04_t041.2_s13_night_wall.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 46.8,
+  "label": "s15_day_wide",
+  "tags": [
+   "outdoor_day",
+   "wide"
+  ],
+  "file": "frames/REF-04_t046.8_s15_day_wide.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 57.0,
+  "label": "s17_golden_close",
+  "tags": [
+   "golden",
+   "closeup"
+  ],
+  "file": "frames/REF-04_t057.0_s17_golden_close.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 9.0,
+  "label": "s6_move_a",
+  "tags": [
+   "indoor",
+   "medium",
+   "move"
+  ],
+  "file": "frames/REF-04_t009.0_s6_move_a.jpg"
+ },
+ {
+  "src": "REF-04",
+  "t": 9.5,
+  "label": "s6_move_b",
+  "tags": [
+   "indoor",
+   "medium",
+   "move"
+  ],
+  "file": "frames/REF-04_t009.5_s6_move_b.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 2.0,
+  "label": "s1_canyon",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/REF-05_t002.0_s1_canyon.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 8.0,
+  "label": "s2_water",
+  "tags": [
+   "outdoor_day",
+   "wide"
+  ],
+  "file": "frames/REF-05_t008.0_s2_water.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 20.0,
+  "label": "s3_canyon_pair",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/REF-05_t020.0_s3_canyon_pair.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 33.0,
+  "label": "s3_station_hall",
+  "tags": [
+   "indoor",
+   "wide"
+  ],
+  "file": "frames/REF-05_t033.0_s3_station_hall.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 29.7,
+  "label": "s3_carriage_window",
+  "tags": [
+   "outdoor_day",
+   "closeup"
+  ],
+  "file": "frames/REF-05_t029.7_s3_carriage_window.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 46.0,
+  "label": "s4_canyon_faces",
+  "tags": [
+   "outdoor_day",
+   "closeup"
+  ],
+  "file": "frames/REF-05_t046.0_s4_canyon_faces.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 55.0,
+  "label": "s5_canyon_rail",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/REF-05_t055.0_s5_canyon_rail.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 64.9,
+  "label": "s7_golden",
+  "tags": [
+   "golden",
+   "medium"
+  ],
+  "file": "frames/REF-05_t064.9_s7_golden.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 13.7,
+  "label": "s3_move_a",
+  "tags": [
+   "outdoor_day",
+   "closeup",
+   "move"
+  ],
+  "file": "frames/REF-05_t013.7_s3_move_a.jpg"
+ },
+ {
+  "src": "REF-05",
+  "t": 14.2,
+  "label": "s3_move_b",
+  "tags": [
+   "outdoor_day",
+   "closeup",
+   "move"
+  ],
+  "file": "frames/REF-05_t014.2_s3_move_b.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 1.5,
+  "label": "s1_bathroom_wide",
+  "tags": [
+   "indoor",
+   "wide"
+  ],
+  "file": "frames/V1_t001.5_s1_bathroom_wide.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 6.0,
+  "label": "s3_bathroom_close",
+  "tags": [
+   "indoor",
+   "closeup"
+  ],
+  "file": "frames/V1_t006.0_s3_bathroom_close.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 11.6,
+  "label": "s8_aerial_school",
+  "tags": [
+   "outdoor_day",
+   "wide"
+  ],
+  "file": "frames/V1_t011.6_s8_aerial_school.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 12.8,
+  "label": "s9_day_faces",
+  "tags": [
+   "outdoor_day",
+   "closeup"
+  ],
+  "file": "frames/V1_t012.8_s9_day_faces.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 16.0,
+  "label": "s12_porch",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/V1_t016.0_s12_porch.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 25.5,
+  "label": "s17_river",
+  "tags": [
+   "outdoor_day",
+   "medium"
+  ],
+  "file": "frames/V1_t025.5_s17_river.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 31.5,
+  "label": "s21_dorm_close",
+  "tags": [
+   "indoor",
+   "closeup"
+  ],
+  "file": "frames/V1_t031.5_s21_dorm_close.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 46.0,
+  "label": "s26_purple_floor",
+  "tags": [
+   "indoor",
+   "medium"
+  ],
+  "file": "frames/V1_t046.0_s26_purple_floor.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 48.5,
+  "label": "s27_day_wide",
+  "tags": [
+   "outdoor_day",
+   "wide"
+  ],
+  "file": "frames/V1_t048.5_s27_day_wide.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 62.5,
+  "label": "s30_golden_wide",
+  "tags": [
+   "golden",
+   "wide"
+  ],
+  "file": "frames/V1_t062.5_s30_golden_wide.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 67.8,
+  "label": "s32_golden_close",
+  "tags": [
+   "golden",
+   "closeup"
+  ],
+  "file": "frames/V1_t067.8_s32_golden_close.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 53.0,
+  "label": "s28_move_a",
+  "tags": [
+   "indoor",
+   "medium",
+   "move"
+  ],
+  "file": "frames/V1_t053.0_s28_move_a.jpg"
+ },
+ {
+  "src": "V1",
+  "t": 53.5,
+  "label": "s28_move_b",
+  "tags": [
+   "indoor",
+   "medium",
+   "move"
+  ],
+  "file": "frames/V1_t053.5_s28_move_b.jpg"
+ }
+]

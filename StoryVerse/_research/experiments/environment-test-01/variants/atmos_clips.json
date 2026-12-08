@@ -1,0 +1,2 @@
+[{"name": "wx_rain_clip", "comp": "EnvScene", "scene": "atmos_view", "args": {"weather": "wx_rain", "frames": 60}, "clip": true, "range": [0, 59], "scale": "1/2", "out": "review/atmos"},
+ {"name": "wx_snow_clip", "comp": "EnvScene", "scene": "atmos_view", "args": {"weather": "wx_snow", "frames": 60}, "clip": true, "range": [0, 59], "scale": "1/2", "out": "review/atmos"}]

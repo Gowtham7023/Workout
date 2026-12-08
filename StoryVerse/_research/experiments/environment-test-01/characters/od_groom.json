@@ -1,0 +1,41 @@
+{
+ "id": "od_groom",
+ "name": "Groom Theo",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "groom",
+ "body": "B05",
+ "head": "H01",
+ "height": 1.82,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "dark_brown"
+ },
+ "facialHair": {
+  "id": "FH_shortbeard",
+  "colour": "dark_brown"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_suit_trim_pinstripe_bowtie",
+  "colours": {
+   "c1": "#2a2f3a",
+   "c2": "#f2efe6",
+   "c3": "#7a2f3a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_corsage"
+  }
+ ],
+ "expression": "nervous",
+ "seed": 228
+}

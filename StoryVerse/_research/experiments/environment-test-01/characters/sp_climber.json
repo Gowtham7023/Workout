@@ -1,0 +1,46 @@
+{
+ "id": "sp_climber",
+ "name": "Climber Raj",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "climber",
+ "body": "B14",
+ "head": "H03",
+ "height": 1.76,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_topknot",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_stubble",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_headlamp"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_longtee_solid",
+  "colours": {
+   "c1": "#2f6db0",
+   "c2": "#f2efe6",
+   "c3": "#1d2a44",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_hiking"
+ },
+ "accessories": [
+  {
+   "id": "AC_ropecoil"
+  },
+  {
+   "id": "AC_backpack"
+  }
+ ],
+ "expression": "determined",
+ "seed": 207
+}

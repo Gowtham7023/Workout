@@ -1,0 +1,40 @@
+{
+ "id": "nb_nan",
+ "name": "Nan Dorothy",
+ "story": "Family and neighbourhood",
+ "age": "elder",
+ "period": "modern",
+ "profession": "retired",
+ "body": "B13",
+ "head": "H02",
+ "height": 1.52,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_grannyset",
+  "colour": "white"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_cateye"
+ },
+ "outfit": {
+  "id": "O_cardigan_dots_badge",
+  "colours": {
+   "c1": "#2a9d8f",
+   "c2": "#e9c46a",
+   "c3": "#264653",
+   "c4": "#f4a261"
+  }
+ },
+ "footwear": {
+  "id": "FW_loafers"
+ },
+ "accessories": [
+  {
+   "id": "AC_pearls"
+  }
+ ],
+ "expression": "relieved",
+ "seed": 122
+}

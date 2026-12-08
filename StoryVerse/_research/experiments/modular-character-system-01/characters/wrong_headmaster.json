@@ -1,0 +1,32 @@
+{
+ "id": "wrong_headmaster",
+ "name": "Headmaster",
+ "story": "The Wrong School",
+ "age": "elder",
+ "body": "B03",
+ "head": "H04",
+ "height": 1.76,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_balding",
+  "colour": "light_grey"
+ },
+ "facialHair": {
+  "id": "FH_moustache_walrus",
+  "colour": "grey"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_suit",
+  "colours": {
+   "c1": "#4a4e5a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "seed": 4,
+ "expression": "stern"
+}

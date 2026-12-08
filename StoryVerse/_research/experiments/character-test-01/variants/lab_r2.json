@@ -1,0 +1,9 @@
+[ {"scene": "walk", "design": "C2", "frames": [30, 75]},
+  {"scene": "talk", "design": "C2", "frames": [60, 110]},
+  {"scene": "faces", "design": "C2", "frames": [10, 40, 110]},
+  {"scene": "object", "design": "C2", "frames": [20, 100, 160]},
+  {"scene": "sit", "design": "C2", "frames": [60, 200]},
+  {"scene": "wide", "design": "C2", "frames": [60]},
+  {"scene": "door", "design": "C2", "frames": [100]},
+  {"scene": "run", "design": "C2", "frames": [40]},
+  {"scene": "turn", "design": "C2", "frames": [60, 125, 170]} ]

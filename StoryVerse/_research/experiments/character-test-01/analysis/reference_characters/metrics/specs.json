@@ -1,0 +1,1164 @@
+[
+ {
+  "id": "R1_f00270_boy",
+  "ref": "REF-01",
+  "frame": "frames/REF-01_f00270.png",
+  "view": "front",
+  "face": [
+   [
+    400,
+    680
+   ]
+  ],
+  "hair": [
+   [
+    550,
+    360
+   ]
+  ],
+  "torso": [
+   [
+    540,
+    950
+   ]
+  ],
+  "sole_y": 1720,
+  "limb_pts": [
+   [
+    385,
+    1500,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "silhouette": false,
+  "notes": "dark scene; legs end in rounded tips, no shoes; right-leg profile dropped (leg merges with dark floor ring, 52 px reading invalid)",
+  "hair_tol": 20
+ },
+ {
+  "id": "R1_f01140_boy_grin",
+  "ref": "REF-01",
+  "frame": "frames/REF-01_f01140.png",
+  "view": "front",
+  "kind": "upper",
+  "face": [
+   [
+    260,
+    760
+   ]
+  ],
+  "hair": [
+   [
+    375,
+    452
+   ]
+  ],
+  "torso": [
+   [
+    400,
+    1100
+   ]
+  ],
+  "silhouette": false,
+  "hair_tol": 20
+ },
+ {
+  "id": "R1_f00570_boy_face",
+  "ref": "REF-01",
+  "frame": "frames/REF-01_f00570.png",
+  "view": "front",
+  "kind": "face",
+  "face": [
+   [
+    350,
+    1000
+   ]
+  ],
+  "hair": [
+   [
+    568,
+    632
+   ]
+  ],
+  "torso": [
+   [
+    650,
+    1500
+   ]
+  ],
+  "silhouette": false,
+  "hair_tol": 20
+ },
+ {
+  "id": "R1_f00090_boy_smirk",
+  "ref": "REF-01",
+  "frame": "frames/REF-01_f00090.png",
+  "view": "front",
+  "kind": "upper",
+  "face": [
+   [
+    380,
+    820
+   ]
+  ],
+  "hair": [
+   [
+    560,
+    520
+   ]
+  ],
+  "torso": [
+   [
+    520,
+    1150
+   ]
+  ],
+  "silhouette": false,
+  "hair_tol": 20
+ },
+ {
+  "id": "R2_f00690_orange",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00690.png",
+  "view": "3/4",
+  "kind": "upper",
+  "face": [
+   [
+    180,
+    1090
+   ]
+  ],
+  "hat": [
+   [
+    270,
+    950
+   ]
+  ],
+  "torso": [
+   [
+    220,
+    1250
+   ]
+  ],
+  "round_head": true,
+  "limb_pts": [
+   [
+    240,
+    1450,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    310,
+    1450,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    320,
+    1210,
+    1,
+    0,
+    "arm"
+   ]
+  ],
+  "silhouette": false,
+  "torso_box": [
+   150,
+   1150,
+   385,
+   1360
+  ]
+ },
+ {
+  "id": "R2_f00690_blackcoat",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00690.png",
+  "view": "3/4",
+  "kind": "upper",
+  "face": [
+   [
+    880,
+    1010
+   ]
+  ],
+  "hat": [
+   [
+    800,
+    850
+   ]
+  ],
+  "round_head": true,
+  "limb_pts": [
+   [
+    760,
+    1450,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    820,
+    1450,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "silhouette": false
+ },
+ {
+  "id": "R2_f00690_captain_bg",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00690.png",
+  "view": "front",
+  "face": [
+   [
+    420,
+    825
+   ]
+  ],
+  "hat": [
+   [
+    465,
+    790
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1112,
+  "limb_pts": [
+   [
+    438,
+    1050,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    470,
+    1050,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "bbox": [
+   370,
+   700,
+   560,
+   1125
+  ],
+  "silhouette": false,
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "R2_f00720_captain",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00720.png",
+  "view": "front",
+  "face": [
+   [
+    350,
+    750
+   ]
+  ],
+  "hat": [
+   [
+    440,
+    610
+   ]
+  ],
+  "torso": [
+   [
+    350,
+    900
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1248,
+  "limb_pts": [
+   [
+    377,
+    1120,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    430,
+    1120,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    285,
+    860,
+    1,
+    0.56,
+    "arm"
+   ]
+  ],
+  "shoulder_pt": [
+   330,
+   800
+  ],
+  "hand_pts": [
+   [
+    285,
+    880
+   ],
+   [
+    320,
+    920
+   ]
+  ],
+  "bbox": [
+   260,
+   540,
+   530,
+   1260
+  ],
+  "torso_box": [
+   318,
+   790,
+   490,
+   990
+  ],
+  "silhouette": false,
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "R2_f00720_brownvest",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00720.png",
+  "view": "front",
+  "face": [
+   [
+    795,
+    780
+   ]
+  ],
+  "torso": [
+   [
+    770,
+    890
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1143,
+  "limb_pts": [
+   [
+    737,
+    1060,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    770,
+    1060,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "bbox": [
+   660,
+   640,
+   850,
+   1155
+  ],
+  "torso_box": [
+   695,
+   805,
+   805,
+   970
+  ],
+  "silhouette": false,
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "R2_f00510_chef",
+  "ref": "REF-02",
+  "frame": "frames/REF-02_f00510.png",
+  "view": "front",
+  "kind": "upper",
+  "face": [
+   [
+    470,
+    880
+   ]
+  ],
+  "hat": [
+   [
+    560,
+    650
+   ],
+   [
+    560,
+    530
+   ]
+  ],
+  "torso": [
+   [
+    550,
+    1040
+   ],
+   [
+    470,
+    1150
+   ]
+  ],
+  "round_head": true,
+  "limb_pts": [
+   [
+    515,
+    1260,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    585,
+    1260,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "silhouette": false,
+  "torso_box": [
+   449,
+   945,
+   648,
+   1190
+  ]
+ },
+ {
+  "id": "R3_f00195_boss_walk",
+  "ref": "REF-03",
+  "frame": "frames/REF-03_f00195.png",
+  "view": "3/4",
+  "face": [
+   [
+    460,
+    864
+   ]
+  ],
+  "hair": [
+   [
+    580,
+    784
+   ]
+  ],
+  "torso": [
+   [
+    530,
+    1034
+   ]
+  ],
+  "sole_y": 1360,
+  "limb_pts": [
+   [
+    535,
+    1234,
+    1,
+    0,
+    "leg-near"
+   ],
+   [
+    585,
+    1234,
+    1,
+    0,
+    "leg-far"
+   ]
+  ],
+  "bbox": [
+   410,
+   720,
+   700,
+   1375
+  ],
+  "torso_box": [
+   470,
+   929,
+   638,
+   1139
+  ],
+  "silhouette": true,
+  "head_top": 739
+ },
+ {
+  "id": "R3_f00840_worker",
+  "ref": "REF-03",
+  "frame": "frames/REF-03_f00840.png",
+  "view": "3/4",
+  "face": [
+   [
+    94,
+    834
+   ]
+  ],
+  "hair": [
+   [
+    144,
+    734
+   ]
+  ],
+  "torso": [
+   [
+    114,
+    984
+   ]
+  ],
+  "sole_y": 1390,
+  "limb_pts": [
+   [
+    144,
+    1284,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    184,
+    1284,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "bbox": [
+   40,
+   680,
+   300,
+   1400
+  ],
+  "torso_box": [
+   89,
+   900,
+   259,
+   1114
+  ],
+  "silhouette": true,
+  "head_top": 694
+ },
+ {
+  "id": "R4_f01320_walker",
+  "ref": "REF-04",
+  "frame": "frames/REF-04_f01320.png",
+  "view": "front",
+  "face": [
+   [
+    455,
+    964
+   ]
+  ],
+  "hair": [
+   [
+    560,
+    854
+   ]
+  ],
+  "torso": [
+   [
+    530,
+    1154
+   ],
+   [
+    550,
+    1194
+   ],
+   [
+    590,
+    1440
+   ]
+  ],
+  "sole_y": 1530,
+  "silhouette": false,
+  "torso_box": [
+   480,
+   1064,
+   645,
+   1514
+  ],
+  "notes": "long robe hides legs; torso_box = whole robe to hem; head_top excludes hair bun",
+  "head_top": 840
+ },
+ {
+  "id": "R4_f00840_bluerobe",
+  "ref": "REF-04",
+  "frame": "frames/REF-04_f00840.png",
+  "view": "front",
+  "face": [
+   [
+    869,
+    1109
+   ]
+  ],
+  "torso": [
+   [
+    844,
+    1234
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1359,
+  "bbox": [
+   770,
+   980,
+   910,
+   1370
+  ],
+  "torso_box": [
+   794,
+   1115,
+   895,
+   1359
+  ],
+  "notes": "long robe hides legs; torso_box = whole robe to hem",
+  "silhouette": true
+ },
+ {
+  "id": "R4_f01230_guard_bg",
+  "ref": "REF-04",
+  "frame": "frames/REF-04_f01230.png",
+  "view": "3/4",
+  "face": [
+   [
+    360,
+    900
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1264,
+  "silhouette": false
+ },
+ {
+  "id": "R5_f00480_vestboss",
+  "ref": "REF-05",
+  "frame": "frames/REF-05_f00480.png",
+  "view": "front",
+  "face": [
+   [
+    430,
+    824
+   ]
+  ],
+  "hat": [
+   [
+    520,
+    639
+   ]
+  ],
+  "torso": [
+   [
+    600,
+    954
+   ],
+   [
+    430,
+    984
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1560,
+  "limb_pts": [
+   [
+    475,
+    1234,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    535,
+    1234,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    695,
+    954,
+    1,
+    0,
+    "arm"
+   ]
+  ],
+  "bbox": [
+   360,
+   560,
+   720,
+   1570
+  ],
+  "torso_box": [
+   395,
+   900,
+   675,
+   1134
+  ],
+  "silhouette": false,
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "R5_f01650_worker",
+  "ref": "REF-05",
+  "frame": "frames/REF-05_f01650.png",
+  "view": "front",
+  "face": [
+   [
+    324,
+    564
+   ]
+  ],
+  "hair": [
+   [
+    284,
+    384
+   ]
+  ],
+  "torso": [
+   [
+    364,
+    934
+   ],
+   [
+    584,
+    884
+   ]
+  ],
+  "round_head": true,
+  "sole_y": 1300,
+  "limb_pts": [
+   [
+    389,
+    1194,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    444,
+    1164,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "bbox": [
+   240,
+   230,
+   780,
+   1310
+  ],
+  "torso_box": [
+   344,
+   714,
+   594,
+   1104
+  ],
+  "silhouette": true
+ },
+ {
+  "id": "V2_f00285_boy",
+  "ref": "V2",
+  "frame": "frames/V2_f00285.png",
+  "view": "front",
+  "face": [
+   [
+    650,
+    1451
+   ]
+  ],
+  "torso": [
+   [
+    680,
+    1646
+   ]
+  ],
+  "sole_y": 2050,
+  "limb_pts": [
+   [
+    677,
+    1941,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    800,
+    1941,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    612,
+    1706,
+    1,
+    0,
+    "arm"
+   ]
+  ],
+  "shoulder_pt": [
+   635,
+   1571
+  ],
+  "hand_pts": [
+   [
+    597,
+    1826
+   ]
+  ],
+  "bbox": [
+   540,
+   1200,
+   900,
+   2070
+  ],
+  "head_top": 1226,
+  "torso_box": [
+   627,
+   1515,
+   875,
+   1785
+  ],
+  "silhouette": true
+ },
+ {
+  "id": "V2_f01290_boy_dumbbell",
+  "ref": "V2",
+  "frame": "frames/V2_f01290.png",
+  "view": "front",
+  "face": [
+   [
+    600,
+    1300
+   ],
+   [
+    700,
+    1350
+   ]
+  ],
+  "torso": [
+   [
+    591,
+    1756
+   ]
+  ],
+  "sole_y": 2335,
+  "limb_pts": [
+   [
+    591,
+    2100,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    763,
+    2100,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    501,
+    1516,
+    0.8,
+    0.6,
+    "arm"
+   ]
+  ],
+  "silhouette": false,
+  "head_top": 916,
+  "torso_box": [
+   501,
+   1418,
+   861,
+   1846
+  ],
+  "bbox": [
+   300,
+   900,
+   1090,
+   2345
+  ],
+  "notes": "silhouette rejected on visual check (background/props merged); prop crosses torso box"
+ },
+ {
+  "id": "V2_f01110_scarboy",
+  "ref": "V2",
+  "frame": "frames/V2_f01110.png",
+  "view": "front",
+  "kind": "upper",
+  "face": [
+   [
+    417,
+    1126
+   ]
+  ],
+  "hair": [
+   [
+    582,
+    796
+   ]
+  ],
+  "torso": [
+   [
+    432,
+    1306
+   ]
+  ],
+  "limb_pts": [
+   [
+    452,
+    2054,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    632,
+    2054,
+    1,
+    0,
+    "leg"
+   ]
+  ],
+  "silhouette": false,
+  "torso_box": [
+   357,
+   1208,
+   814,
+   1748
+  ],
+  "notes": "prop crosses torso box"
+ },
+ {
+  "id": "V2_f00510_greykid",
+  "ref": "V2",
+  "frame": "frames/V2_f00510.png",
+  "view": "front",
+  "face": [
+   [
+    550,
+    1321
+   ]
+  ],
+  "hair": [
+   [
+    625,
+    1149
+   ]
+  ],
+  "torso": [
+   [
+    550,
+    1501
+   ]
+  ],
+  "torso_box": [
+   497,
+   1373,
+   775,
+   1696
+  ],
+  "sole_y": 2030,
+  "limb_pts": [
+   [
+    583,
+    1876,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    692,
+    1876,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    490,
+    1576,
+    1,
+    0,
+    "arm"
+   ]
+  ],
+  "shoulder_pt": [
+   510,
+   1420
+  ],
+  "hand_pts": [
+   [
+    482,
+    1659
+   ]
+  ],
+  "silhouette": false,
+  "bbox": [
+   460,
+   1100,
+   815,
+   2045
+  ],
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "V2_f00510_greenkid_bg",
+  "ref": "V2",
+  "frame": "frames/V2_f00510.png",
+  "view": "front",
+  "face": [
+   [
+    962,
+    1059
+   ]
+  ],
+  "torso": [
+   [
+    910,
+    1216
+   ]
+  ],
+  "torso_box": [
+   812,
+   1096,
+   985,
+   1321
+  ],
+  "head_top": 939,
+  "sole_y": 1583,
+  "limb_pts": [
+   [
+    865,
+    1456,
+    1,
+    0,
+    "leg"
+   ],
+   [
+    932,
+    1456,
+    1,
+    0,
+    "leg"
+   ]
+  ]
+ },
+ {
+  "id": "V2_f00870_boy_walk",
+  "ref": "V2",
+  "frame": "frames/V2_f00870.png",
+  "view": "front",
+  "face": [
+   [
+    557,
+    1383
+   ]
+  ],
+  "head_top": 1042,
+  "torso": [
+   [
+    601,
+    1673
+   ]
+  ],
+  "torso_box": [
+   484,
+   1477,
+   817,
+   1876
+  ],
+  "sole_y": 2332,
+  "limb_pts": [
+   [
+    433,
+    2078,
+    0.94,
+    0.33,
+    "leg"
+   ],
+   [
+    646,
+    2078,
+    1,
+    0.12,
+    "leg"
+   ]
+  ],
+  "silhouette": false,
+  "bbox": [
+   380,
+   1030,
+   960,
+   2345
+  ],
+  "notes": "silhouette rejected on visual check (background/props merged)"
+ },
+ {
+  "id": "V2_f00545_profile",
+  "ref": "V2",
+  "frame": "frames/V2_f00545.png",
+  "view": "side",
+  "face": [
+   [
+    520,
+    1260
+   ]
+  ],
+  "hat": [
+   [
+    560,
+    1150
+   ]
+  ],
+  "round_head": true,
+  "torso": [
+   [
+    540,
+    1400
+   ]
+  ],
+  "torso_box": [
+   490,
+   1294,
+   615,
+   1499
+  ],
+  "sole_y": 1720,
+  "limb_pts": [
+   [
+    473,
+    1600,
+    0.89,
+    0.46,
+    "leg"
+   ],
+   [
+    573,
+    1600,
+    0.98,
+    -0.22,
+    "leg"
+   ]
+  ],
+  "silhouette": true,
+  "bbox": [
+   380,
+   1100,
+   720,
+   1735
+  ],
+  "notes": "side-view walk at max stride; red cap excluded"
+ }
+]

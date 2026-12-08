@@ -1,0 +1,8 @@
+[ {"name": "B_cutout", "scene": "talk", "design": "C2", "views": "two", "frames": [110]},
+  {"name": "C_free", "scene": "talk", "design": "C2", "frames": [110]},
+  {"name": "D_3d", "scene": "talk", "design": "C2", "arch": "D", "frames": [110]},
+  {"name": "B_cutout_w", "scene": "walk", "design": "C2", "views": "two", "frames": [75]},
+  {"name": "C_free_w", "scene": "walk", "design": "C2", "frames": [75]},
+  {"name": "D_3d_w", "scene": "walk", "design": "C2", "arch": "D", "frames": [75]},
+  {"name": "C1_talk", "scene": "talk", "design": "C1", "frames": [110]},
+  {"name": "C3_talk", "scene": "talk", "design": "C3", "frames": [110]} ]

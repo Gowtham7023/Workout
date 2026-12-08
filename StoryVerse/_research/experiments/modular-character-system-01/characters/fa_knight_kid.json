@@ -1,0 +1,40 @@
+{
+ "id": "fa_knight_kid",
+ "name": "Little Sir Tobin",
+ "story": "Fantasy and sci-fi",
+ "age": "child",
+ "period": "fantasy",
+ "profession": "squire",
+ "body": "B04",
+ "head": "H01",
+ "height": 1.22,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_moptop",
+  "colour": "brown"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_feathercap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_knight",
+  "colours": {
+   "c1": "#f2ead8",
+   "c2": "#2f5aa8",
+   "c3": "#f2ead8",
+   "c4": "#9aa3ad"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_swordbelt"
+  }
+ ],
+ "expression": "determined",
+ "seed": 199
+}

@@ -1,0 +1,1 @@
+# On-screen text. kind, vertical centre (% from top), text height (% of frame). 0 small UI/screen-text pieces left out (in measures.json).

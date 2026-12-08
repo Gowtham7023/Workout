@@ -1,0 +1,34 @@
+{
+ "id": "jb_police",
+ "name": "Constable Dewhurst",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "police officer",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.84,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_caesar",
+  "colour": "brown"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bobby"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_military_solid"
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_radio"
+  }
+ ],
+ "expression": "stern",
+ "seed": 133
+}

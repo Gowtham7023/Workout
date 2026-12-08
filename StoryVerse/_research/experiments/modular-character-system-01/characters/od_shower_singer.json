@@ -1,0 +1,36 @@
+{
+ "id": "od_shower_singer",
+ "name": "Bath-time Bernard",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "opera fan",
+ "body": "B03",
+ "head": "H10",
+ "height": 1.72,
+ "skin": "fair",
+ "hair": null,
+ "facialHair": {
+  "id": "FH_garibaldi",
+  "colour": "brown"
+ },
+ "hat": {
+  "id": "HT_showercap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_solid",
+  "colours": {
+   "c1": "#e76f51",
+   "c2": "#264653",
+   "c3": "#f4f1de",
+   "c4": "#e9c46a"
+  }
+ },
+ "footwear": {
+  "id": "FW_slippers"
+ },
+ "accessories": [],
+ "expression": "whistle",
+ "seed": 224
+}

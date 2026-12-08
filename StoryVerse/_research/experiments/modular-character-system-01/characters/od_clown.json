@@ -1,0 +1,43 @@
+{
+ "id": "od_clown",
+ "name": "Clown Bobo",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "clown",
+ "body": "B15",
+ "head": "H13",
+ "height": 1.7,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_madscientist",
+  "colour": "dyed_blue"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_party"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_overalls_trim_checker_emblem",
+  "colours": {
+   "c1": "#e0498b",
+   "c2": "#2f6db0",
+   "c3": "#f2d24b",
+   "c4": "#3fbf7f"
+  }
+ },
+ "footwear": {
+  "id": "FW_flippers"
+ },
+ "accessories": [
+  {
+   "id": "AC_clownnose"
+  },
+  {
+   "id": "AC_bowtie"
+  }
+ ],
+ "expression": "laugh",
+ "seed": 221
+}

@@ -1,0 +1,36 @@
+{
+ "id": "lb_baker_ada",
+ "name": "Baker Ada",
+ "story": "The Lighthouse Bakery",
+ "age": "elder",
+ "period": "modern",
+ "profession": "baker",
+ "personality": "calm, warm",
+ "body": "B10",
+ "head": "H11",
+ "height": 1.6,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_bun",
+  "colour": "white"
+ },
+ "hat": {
+  "id": "HT_chef"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_apron_gingham",
+  "colours": {
+   "c1": "#f2efe6",
+   "c2": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_clogs"
+ },
+ "accessories": [],
+ "expression": "happy",
+ "seed": 901
+}

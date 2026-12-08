@@ -1,0 +1,36 @@
+{
+ "id": "nb_neighbour_gardener",
+ "name": "Neighbour Mr Ito",
+ "story": "Family and neighbourhood",
+ "age": "elder",
+ "period": "modern",
+ "profession": "gardener",
+ "body": "B01",
+ "head": "H08",
+ "height": 1.66,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "light_grey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_straw"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_shirt_open_plaid_suspenders",
+  "colours": {
+   "c1": "#7a5234",
+   "c2": "#e8d9b0",
+   "c3": "#3a3430",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [],
+ "expression": "relieved",
+ "seed": 123
+}

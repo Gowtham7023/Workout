@@ -1,0 +1,34 @@
+{
+ "id": "jb_surgeon",
+ "name": "Dr Haldane",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "surgeon",
+ "body": "B02",
+ "head": "H08",
+ "height": 1.8,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_shaved",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_thinrect"
+ },
+ "outfit": {
+  "id": "O_scrubs_longline_hearts"
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_surgicalmask"
+  }
+ ],
+ "expression": "focused",
+ "seed": 135
+}

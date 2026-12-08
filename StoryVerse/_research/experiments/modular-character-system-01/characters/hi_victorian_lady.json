@@ -1,0 +1,40 @@
+{
+ "id": "hi_victorian_lady",
+ "name": "Lady Ashcombe",
+ "story": "History",
+ "age": "adult",
+ "period": "victorian",
+ "profession": "aristocrat",
+ "body": "B06",
+ "head": "H07",
+ "height": 1.66,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_gibson",
+  "colour": "chestnut"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_pokebonnet"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_gown_trim_floral",
+  "colours": {
+   "c1": "#4a5a7a",
+   "c2": "#e8d9c8",
+   "c3": "#f2ead8",
+   "c4": "#c9a24a"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [
+  {
+   "id": "AC_locket"
+  }
+ ],
+ "expression": "skeptical",
+ "seed": 174
+}

@@ -1,0 +1,1 @@
+[{"name": "it1", "comp": "EnvSheet", "scene": "assets", "args": {"ids": ["prop_mailbox_rural","prop_park_bench","prop_litter_bin","prop_street_lamp_victorian","prop_fire_hydrant","prop_newspaper_box","prop_bus_stop_sign"], "scaleChar": "dad"}, "frames": [0,1,2,3,4,5,6], "scale": "1/2", "out": "review/props/iter"}]

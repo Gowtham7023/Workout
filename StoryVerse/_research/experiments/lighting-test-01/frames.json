@@ -1,0 +1,10 @@
+[
+  {"id": "wide",    "frame": 345,  "note": "Shot 3 (campus, day), S3b aerial wide of the campus in the hills"},
+  {"id": "closeup", "frame": 450,  "note": "Shot 4 (campus, day), S4a close-up on the brothers' faces (after the frame-436 kick has decayed)"},
+  {"id": "complex", "frame": 1990, "note": "Shot 14 (golden), S14b Huang Hall: low backlit sun, hall geometry, long shadows"},
+  {"id": "porch",   "frame": 480,  "note": "Round 2+: shot 4 (campus, day) full-body characters on the porch deck: card shadows, contact, AO"},
+  {"id": "bath",    "frame": 45,   "note": "Round 2+: shot 1 (bath, day interior) wide: indoor preset, AO in corners"},
+  {"id": "room",    "frame": 945,  "note": "Round 2+: shot 8 (room, day interior) close: indoor face lighting"},
+  {"id": "daywide", "frame": 1455, "note": "Round 2+: shot 11 (campus, day) wide with fence, car, characters"},
+  {"id": "golden",  "frame": 1875, "note": "Round 2+: shot 14 (golden campus) wide on the hall with walking kids"}
+]

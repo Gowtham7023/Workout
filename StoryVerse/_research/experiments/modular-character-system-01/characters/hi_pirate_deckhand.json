@@ -1,0 +1,41 @@
+{
+ "id": "hi_pirate_deckhand",
+ "name": "Deckhand Bones",
+ "story": "History",
+ "age": "adult",
+ "period": "1700s",
+ "profession": "sailor",
+ "body": "B14",
+ "head": "H13",
+ "height": 1.7,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_patchy",
+  "colour": "brown"
+ },
+ "hat": {
+  "id": "HT_bandana"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_trim_stripes_pocket",
+  "colours": {
+   "c1": "#6a4a2e",
+   "c2": "#e8d4b0",
+   "c3": "#2e2a33",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": null,
+ "accessories": [
+  {
+   "id": "AC_earring"
+  }
+ ],
+ "expression": "nervous",
+ "seed": 171
+}

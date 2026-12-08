@@ -1,0 +1,36 @@
+{
+ "id": "nb_baby",
+ "name": "Baby Pip",
+ "story": "Family and neighbourhood",
+ "age": "toddler",
+ "period": "modern",
+ "profession": "",
+ "body": "B08",
+ "head": "H09",
+ "height": 0.78,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_babytuft",
+  "colour": "golden_blond"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#6d597a",
+   "c2": "#eaac8b",
+   "c3": "#f2efe6",
+   "c4": "#e56b6f"
+  }
+ },
+ "footwear": null,
+ "accessories": [
+  {
+   "id": "AC_pacifier"
+  }
+ ],
+ "expression": "giggle",
+ "seed": 119
+}

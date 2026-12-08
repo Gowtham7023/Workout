@@ -1,0 +1,1 @@
+[{"name": "veh1", "comp": "EnvSheet", "scene": "assets", "args": {"ids": ["veh_sedan_1960s","veh_pickup_1950s","veh_delivery_van","veh_school_bus","veh_bicycle_roadster","veh_motor_scooter","veh_farm_wagon","veh_rowboat","veh_tractor_vintage"], "scaleChar": "dad"}, "range": [0,8], "scale": "1/2", "out": "review/props/iter"}]

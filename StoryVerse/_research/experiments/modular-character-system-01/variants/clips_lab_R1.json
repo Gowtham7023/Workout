@@ -1,0 +1,9 @@
+[ {"scene": "walk", "design": "R1", "clip": true, "range": [0, 179]},
+  {"scene": "run", "design": "R1", "clip": true, "range": [0, 119]},
+  {"scene": "turn", "design": "R1", "clip": true, "range": [0, 209]},
+  {"scene": "talk", "design": "R1", "clip": true, "range": [0, 239]},
+  {"scene": "object", "design": "R1", "clip": true, "range": [0, 239]},
+  {"scene": "sit", "design": "R1", "clip": true, "range": [0, 239]},
+  {"scene": "faces", "design": "R1", "clip": true, "range": [0, 299]},
+  {"scene": "wide", "design": "R1", "clip": true, "range": [0, 179]},
+  {"scene": "door", "design": "R1", "clip": true, "range": [0, 209]} ]

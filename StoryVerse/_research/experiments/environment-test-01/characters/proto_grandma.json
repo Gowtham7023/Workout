@@ -1,0 +1,30 @@
+{
+ "id": "proto_grandma",
+ "name": "Grandma",
+ "age": "elder",
+ "period": "modern",
+ "body": "B07",
+ "head": "H03",
+ "height": 1.55,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_bun",
+  "colour": "white"
+ },
+ "glasses": {
+  "id": "GL_square"
+ },
+ "outfit": {
+  "id": "O_cardigan"
+ },
+ "footwear": {
+  "id": "FW_shoes",
+  "colours": {
+   "c1": "#5a3b2a"
+  }
+ },
+ "face": {
+  "blush": 0.4
+ },
+ "seed": 15
+}

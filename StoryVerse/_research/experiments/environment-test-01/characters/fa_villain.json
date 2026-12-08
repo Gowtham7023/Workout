@@ -1,0 +1,43 @@
+{
+ "id": "fa_villain",
+ "name": "Dr Malvolio",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "modern",
+ "profession": "villain",
+ "body": "B13",
+ "head": "H15",
+ "height": 1.82,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_widowspeak",
+  "colour": "salt_pepper"
+ },
+ "facialHair": {
+  "id": "FH_longgoatee",
+  "colour": "salt_pepper"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_monocle"
+ },
+ "outfit": {
+  "id": "O_labcoat",
+  "colours": {
+   "c1": "#2e2a36",
+   "c2": "#a3243a",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  }
+ ],
+ "expression": "furious",
+ "seed": 198
+}

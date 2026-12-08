@@ -1,0 +1,39 @@
+{
+ "id": "fa_troll",
+ "name": "Troll Grumbo",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "bridge keeper",
+ "body": "B12",
+ "head": "H10",
+ "height": 1.96,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_shaved",
+  "colour": "dyed_green"
+ },
+ "facialHair": {
+  "id": "FH_neckbeard",
+  "colour": "dyed_green"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_chestband",
+  "colours": {
+   "c1": "#7a5a3a",
+   "c2": "#4a6a3a",
+   "c3": "#e8d9b0",
+   "c4": "#a83a3a"
+  }
+ },
+ "footwear": null,
+ "accessories": [
+  {
+   "id": "AC_ropecoil"
+  }
+ ],
+ "expression": "annoyed",
+ "seed": 189
+}

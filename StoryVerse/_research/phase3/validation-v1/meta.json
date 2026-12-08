@@ -1,0 +1,22 @@
+{
+ "source": "C:\\StoryVerse\\_research\\phase3\\validation-v1\\baseline-v1.mp4",
+ "platform": "file",
+ "title": "baseline-v1",
+ "probe": {
+  "width": 1440,
+  "height": 2560,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration": 69.504,
+  "vcodec": "h264",
+  "pix_fmt": "yuvj420p",
+  "color": {
+   "color_space": "bt470bg"
+  },
+  "bitrate_kbps": 13477,
+  "audio": true,
+  "audio_codec": "aac",
+  "audio_rate": 48000,
+  "audio_channels": 2
+ }
+}

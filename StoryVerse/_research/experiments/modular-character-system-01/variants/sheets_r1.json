@@ -1,0 +1,5 @@
+[
+  {"name": "r1_compare_jen", "sheet": {"kind": "compare", "designs": ["C1", "C2", "C3"], "cast": "jen"}},
+  {"name": "r1_C2_jen_turn", "sheet": {"kind": "turn", "design": "C2", "cast": "jen"}},
+  {"name": "r1_C2_jen_poses", "sheet": {"kind": "poses", "design": "C2", "cast": "jen"}}
+]

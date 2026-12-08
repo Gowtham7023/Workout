@@ -1,0 +1,2 @@
+[ {"scene": "pushup", "design": "R1", "frames": [0, 13, 26, 120]},
+  {"name": "R1story", "comp": "SchoolShort", "props": {"cast9": {"design": "R1"}}, "frames": [1365, 1378, 1395]} ]

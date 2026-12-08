@@ -1,0 +1,40 @@
+{
+ "id": "hi_princess",
+ "name": "Princess Elowen",
+ "story": "History",
+ "age": "teen",
+ "period": "medieval",
+ "profession": "princess",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.6,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_crownbraid",
+  "colour": "golden_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_hennin"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_royalgown",
+  "colours": {
+   "c1": "#c96c9c",
+   "c2": "#e2b64a",
+   "c3": "#f6e8f0",
+   "c4": "#3fa7d6"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [
+  {
+   "id": "AC_locket"
+  }
+ ],
+ "expression": "hopeful",
+ "seed": 166
+}

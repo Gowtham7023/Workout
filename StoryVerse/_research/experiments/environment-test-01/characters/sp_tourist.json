@@ -1,0 +1,48 @@
+{
+ "id": "sp_tourist",
+ "name": "Tourist Gerald",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "tourist",
+ "body": "B15",
+ "head": "H04",
+ "height": 1.72,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_balding",
+  "colour": "light_grey"
+ },
+ "facialHair": {
+  "id": "FH_moustache_walrus",
+  "colour": "light_grey"
+ },
+ "hat": {
+  "id": "HT_bucket"
+ },
+ "glasses": {
+  "id": "GL_sun"
+ },
+ "outfit": {
+  "id": "O_shirt_solid",
+  "colours": {
+   "c1": "#e07a5f",
+   "c2": "#f4f1de",
+   "c3": "#3d405b",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [
+  {
+   "id": "AC_camera"
+  },
+  {
+   "id": "AC_fannypack"
+  }
+ ],
+ "expression": "amazed",
+ "seed": 216
+}

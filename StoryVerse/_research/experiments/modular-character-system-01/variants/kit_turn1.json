@@ -1,0 +1,2 @@
+[ {"name": "turn_detective", "kit": {"kind": "turn", "ids": ["proto_detective"], "title": "Turnaround - detective"}},
+  {"name": "turn_K1", "kit": {"kind": "turn", "ids": ["K1"], "title": "Turnaround - K1"}} ]

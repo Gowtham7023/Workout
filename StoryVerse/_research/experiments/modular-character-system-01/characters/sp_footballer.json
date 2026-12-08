@@ -1,0 +1,34 @@
+{
+ "id": "sp_footballer",
+ "name": "Striker Lucia",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "footballer",
+ "body": "B09",
+ "head": "H05",
+ "height": 1.7,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_dutchbraids",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_jersey_trim_stripes_badge",
+  "colours": {
+   "c1": "#f0a030",
+   "c2": "#2e2a33",
+   "c3": "#f2efe6",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_cleats"
+ },
+ "accessories": [],
+ "expression": "excited",
+ "seed": 200
+}

@@ -1,0 +1,43 @@
+{
+ "id": "jb_electrician",
+ "name": "Sparky Aoife",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "electrician",
+ "body": "B01",
+ "head": "H01",
+ "height": 1.68,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_backbraid",
+  "colour": "ginger"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_safety"
+ },
+ "outfit": {
+  "id": "O_overalls_plaid",
+  "colours": {
+   "c1": "#7a5234",
+   "c2": "#e8d9b0",
+   "c3": "#3a3430",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_toolbelt"
+  },
+  {
+   "id": "AC_pencilear"
+  }
+ ],
+ "expression": "curious",
+ "seed": 141
+}

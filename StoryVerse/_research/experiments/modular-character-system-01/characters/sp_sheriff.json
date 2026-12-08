@@ -1,0 +1,46 @@
+{
+ "id": "sp_sheriff",
+ "name": "Sheriff Calhoun",
+ "story": "Sports, hobbies and around the world",
+ "age": "elder",
+ "period": "western",
+ "profession": "sheriff",
+ "body": "B03",
+ "head": "H15",
+ "height": 1.8,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_balding",
+  "colour": "salt_pepper"
+ },
+ "facialHair": {
+  "id": "FH_handlebar",
+  "colour": "salt_pepper"
+ },
+ "hat": {
+  "id": "HT_cowboy"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_waistcoat_solid",
+  "colours": {
+   "c1": "#6b4a2e",
+   "c2": "#e8d4b0",
+   "c3": "#3a2a20",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_cowboy"
+ },
+ "accessories": [
+  {
+   "id": "AC_sheriffstar"
+  },
+  {
+   "id": "AC_holster"
+  }
+ ],
+ "expression": "suspicious",
+ "seed": 210
+}

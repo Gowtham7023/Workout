@@ -1,0 +1,36 @@
+{
+ "id": "sp_tennis",
+ "name": "Tennis ace Wei",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "tennis player",
+ "body": "B14",
+ "head": "H02",
+ "height": 1.76,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_highpony",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_visor"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_polo_trim_stripes_emblem",
+  "colours": {
+   "c1": "#f0a030",
+   "c2": "#2e2a33",
+   "c3": "#f2efe6",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "focused",
+ "seed": 204
+}

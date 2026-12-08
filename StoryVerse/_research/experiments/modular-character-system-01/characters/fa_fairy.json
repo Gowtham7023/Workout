@@ -1,0 +1,36 @@
+{
+ "id": "fa_fairy",
+ "name": "Fairy Thimble",
+ "story": "Fantasy and sci-fi",
+ "age": "child",
+ "period": "fantasy",
+ "profession": "fairy",
+ "body": "B04",
+ "head": "H14",
+ "height": 1.1,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_spacebuns",
+  "colour": "dyed_pink"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_flowercrown"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_dress_floral_bowtie",
+  "colours": {
+   "c1": "#4a3a6a",
+   "c2": "#c9ccd4",
+   "c3": "#e8e2f6",
+   "c4": "#e05a7a"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [],
+ "expression": "delighted",
+ "seed": 188
+}

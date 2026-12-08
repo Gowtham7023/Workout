@@ -1,0 +1,4 @@
+[{"name": "ter_dbg2", "comp": "EnvSheet", "scene": "terrain_view", "args": {"shots": [
+ {"ter": "ter_meadow_plains", "cam": "close", "at": [3, 2], "dist": 5, "params": {"dbg": "plain"}},
+ {"ter": "ter_meadow_plains", "cam": "close", "at": [3, 2], "dist": 5, "params": {"dbg": "x"}, "land": [{"id": "land_boulder_cluster", "pos": [3, 1]}]}
+ ]}, "frames": [0, 1], "scale": "1/2", "out": "review/terrain/iter"}]

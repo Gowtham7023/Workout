@@ -1,0 +1,43 @@
+{
+ "id": "sc_librarian",
+ "name": "Mr Pemberton (library)",
+ "story": "School life",
+ "age": "elder",
+ "period": "modern",
+ "profession": "librarian",
+ "body": "B13",
+ "head": "H08",
+ "height": 1.7,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "white"
+ },
+ "facialHair": {
+  "id": "FH_english",
+  "colour": "white"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_halfmoon"
+ },
+ "outfit": {
+  "id": "O_cardigan_solid",
+  "colours": {
+   "c1": "#2f5a4a",
+   "c2": "#e8e2d0",
+   "c3": "#c8443c",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_loafers"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketwatch"
+  }
+ ],
+ "expression": "skeptical",
+ "seed": 109
+}

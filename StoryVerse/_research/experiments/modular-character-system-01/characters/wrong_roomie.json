@@ -1,0 +1,27 @@
+{
+ "id": "wrong_roomie",
+ "name": "Roomie",
+ "story": "The Wrong School",
+ "age": "teen",
+ "body": "B02",
+ "head": "H03",
+ "height": 1.9,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_curlshort",
+  "colour": "brown"
+ },
+ "outfit": {
+  "id": "O_tshirt",
+  "colours": {
+   "c1": "#c9cfc6"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "face": {
+  "mark": "scar"
+ },
+ "seed": 6
+}

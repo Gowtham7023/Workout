@@ -1,0 +1,40 @@
+{
+ "id": "hi_roman_centurion",
+ "name": "Centurion Cassius",
+ "story": "History",
+ "age": "adult",
+ "period": "ancient",
+ "profession": "soldier",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.78,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_caesar",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_roman"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_trim_colorblock_emblem",
+  "colours": {
+   "c1": "#5a3b26",
+   "c2": "#d9c39a",
+   "c3": "#f2ead8",
+   "c4": "#8a1f2e"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [
+  {
+   "id": "AC_swordbelt"
+  }
+ ],
+ "expression": "stern",
+ "seed": 158
+}

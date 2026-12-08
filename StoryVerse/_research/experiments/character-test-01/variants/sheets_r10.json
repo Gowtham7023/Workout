@@ -1,0 +1,8 @@
+[ {"name": "R1_compare_jen", "sheet": {"kind": "compare", "designs": ["R1", "S1"], "cast": "jen", "title": "R1 reference style (proposed)  |  S1 previous round"}},
+  {"name": "R1_jen_turn", "sheet": {"kind": "turn", "design": "R1", "cast": "jen", "title": "R1 reference style - Jensen: turnaround, walk, run, expressive, point + expression close-ups"}},
+  {"name": "R1_bro_turn", "sheet": {"kind": "turn", "design": "R1", "cast": "bro", "title": "R1 reference style - Brother"}},
+  {"name": "R1_roomie_turn", "sheet": {"kind": "turn", "design": "R1", "cast": "roomie", "title": "R1 reference style - Roomie"}},
+  {"name": "R1_uncle_turn", "sheet": {"kind": "turn", "design": "R1", "cast": "uncle", "title": "R1 reference style - Uncle"}},
+  {"name": "R1_cast", "sheet": {"kind": "cast", "design": "R1", "title": "R1 reference style - full cast of The Wrong School (original characters)", "casts": ["jen","bro","uncle","head","roomie","dad","mom","teen","j93","p1","p2","tough0","tough1","tough2","tough3","tough4","girl0","girl1","girl2"]}},
+  {"name": "R1_jen_faces", "sheet": {"kind": "faces", "design": "R1", "cast": "jen", "title": "R1 reference style - Jensen - expression library (18)"}},
+  {"name": "R1_jen_poses", "sheet": {"kind": "poses", "design": "R1", "cast": "jen", "title": "R1 reference style - Jensen - gestures and poses"}} ]

@@ -1,0 +1,41 @@
+{
+ "id": "sc_janitor",
+ "name": "Caretaker Gus",
+ "story": "School life",
+ "age": "elder",
+ "period": "modern",
+ "profession": "janitor",
+ "body": "B03",
+ "head": "H04",
+ "height": 1.74,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_balding",
+  "colour": "grey"
+ },
+ "facialHair": {
+  "id": "FH_droop",
+  "colour": "grey"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_overalls_solid",
+  "colours": {
+   "c1": "#a8503a",
+   "c2": "#f2e6cc",
+   "c3": "#3a4a6a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_toolbelt"
+  }
+ ],
+ "expression": "bored",
+ "seed": 111
+}

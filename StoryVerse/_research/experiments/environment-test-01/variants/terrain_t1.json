@@ -1,0 +1,6 @@
+[{"name": "ter_t1", "comp": "EnvSheet", "scene": "terrain_view", "args": {"shots": [
+ {"ter": "ter_meadow_plains", "cam": "ground", "at": [0, 20]},
+ {"ter": "ter_rolling_valley_ky", "cam": "ground", "at": [0, 20]},
+ {"ter": "ter_rocky_upland", "cam": "aerial", "at": [0, 0], "dist": 70},
+ {"ter": "ter_meadow_plains", "cam": "close", "at": [3, 2], "dist": 5}
+ ]}, "frames": [0, 1, 2, 3], "scale": "1/2", "out": "review/terrain/iter"}]

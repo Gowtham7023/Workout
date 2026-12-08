@@ -1,0 +1,27 @@
+{
+ "id": "proto_doctor",
+ "name": "Doctor",
+ "age": "adult",
+ "period": "modern",
+ "profession": "doctor",
+ "body": "B06",
+ "head": "H02",
+ "height": 1.66,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_ponytail",
+  "colour": "soft_black"
+ },
+ "outfit": {
+  "id": "O_labcoat"
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_stethoscope"
+  }
+ ],
+ "seed": 14
+}

@@ -1,0 +1,40 @@
+{
+ "id": "od_pageant",
+ "name": "Pageant queen Coco",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "pageant winner",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.7,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_pinup",
+  "colour": "platinum"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_tiara"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_gown_trim_stars_scarf",
+  "colours": {
+   "c1": "#e8a3c0",
+   "c2": "#e2b64a",
+   "c3": "#f6e8f0",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_heels"
+ },
+ "accessories": [
+  {
+   "id": "AC_pageantsash"
+  }
+ ],
+ "expression": "proud",
+ "seed": 229
+}

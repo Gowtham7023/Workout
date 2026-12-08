@@ -1,0 +1,5 @@
+{
+  "base": {},
+  "B_ao":                {"ao": 0.9, "aoRadius": 0.7},
+  "C_sunpatch_exposure": {"cookie": 0.35, "exposure": 0.94}
+}

@@ -1,0 +1,85 @@
+{
+ "REF-02_t22_deck": {
+  "profiles": [
+   {
+    "row": 458,
+    "x0": 60,
+    "x1": 102,
+    "width_10_90_px_horizontal_at_1080w": 16
+   },
+   {
+    "row": 418,
+    "x0": 90,
+    "x1": 112,
+    "width_10_90_px_horizontal_at_1080w": 9
+   },
+   {
+    "row": 378,
+    "x0": 150,
+    "x1": 186,
+    "width_10_90_px_horizontal_at_1080w": 24
+   }
+  ],
+  "lit_rgb": [
+   0.8500000238418579,
+   0.5770000219345093,
+   0.22100000083446503
+  ],
+  "shadow_rgb": [
+   0.5070000290870667,
+   0.33500000834465027,
+   0.13199999928474426
+  ],
+  "shadow_over_lit_rgb": [
+   0.597000002861023,
+   0.5809999704360962,
+   0.5989999771118164
+  ],
+  "note": "edges run ~30-45 deg to the cut, so perpendicular width ~0.5-0.7x horizontal; frame height 1920"
+ },
+ "BASE_wide_f345": {
+  "profiles": [
+   {
+    "x": 100,
+    "y0": 715,
+    "y1": 745,
+    "width_10_90_px_vertical_at_1280h": 2
+   },
+   {
+    "x": 130,
+    "y0": 715,
+    "y1": 745,
+    "width_10_90_px_vertical_at_1280h": 1
+   },
+   {
+    "x": 520,
+    "y0": 1025,
+    "y1": 1050,
+    "width_10_90_px_vertical_at_1280h": 3
+   },
+   {
+    "x": 560,
+    "y0": 1020,
+    "y1": 1045,
+    "width_10_90_px_vertical_at_1280h": 9
+   }
+  ],
+  "house_on_grass_shadow_over_lit_rgb": [
+   0.8029999732971191,
+   0.7250000238418579,
+   1.2760000228881836
+  ],
+  "tree_on_path_shadow_over_lit_rgb": [
+   0.30000001192092896,
+   0.5879999995231628,
+   0.7519999742507935
+  ]
+ },
+ "BASE_complex_f1990": {
+  "pilaster_side_over_front_rgb": [
+   0.37700000405311584,
+   0.4620000123977661,
+   1.3839999437332153
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "od_birthday_kid",
+ "name": "Birthday boy Arlo",
+ "story": "Comedy, kids and odd ones",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H09",
+ "height": 1.2,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_curlytop",
+  "colour": "ginger"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_party"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_trim_stripes_pocket",
+  "colours": {
+   "c1": "#457b9d",
+   "c2": "#f1faee",
+   "c3": "#1d3557",
+   "c4": "#e63946"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "excited",
+ "seed": 222
+}

@@ -1,0 +1,6434 @@
+[
+{
+"name": "turn360_a",
+"kit": {
+"kind": "grid",
+"cols": 12,
+"base": "K1",
+"views": [
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30
+],
+"variants": [
+{
+"label": "Captain Morwenna 0\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 30\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 60\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 90\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 120\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 150\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna 180\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna -150\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna -120\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna -90\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna -60\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Captain Morwenna -30\u00b0",
+"patch": {
+"id": "hi_pirate_captain",
+"name": "Captain Morwenna",
+"story": "History",
+"age": "adult",
+"period": "1700s",
+"profession": "pirate captain",
+"body": "B06",
+"head": "H06",
+"height": 1.72,
+"skin": "tan",
+"hair": {
+"id": "HR_longcurls",
+"colour": "jet_black"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_tricorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_piratecoat",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#3a2a20",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_eyepatch"
+},
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_bighoops"
+}
+],
+"expression": "grin",
+"seed": 170
+}
+},
+{
+"label": "Queen Matilde 0\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 30\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 60\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 90\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 120\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 150\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde 180\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde -150\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde -120\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde -90\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde -60\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Queen Matilde -30\u00b0",
+"patch": {
+"id": "hi_queen",
+"name": "Queen Matilde",
+"story": "History",
+"age": "adult",
+"period": "16th-century",
+"profession": "queen",
+"body": "B06",
+"head": "H08",
+"height": 1.7,
+"skin": "olive",
+"hair": {
+"id": "HR_victorian",
+"colour": "copper"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_royalgown",
+"colours": {
+"c1": "#7a2045",
+"c2": "#e2b64a",
+"c3": "#f2ead8",
+"c4": "#2f6db0"
+}
+},
+"footwear": {
+"id": "FW_balletflats"
+},
+"accessories": [
+{
+"id": "AC_ruff"
+},
+{
+"id": "AC_pearls"
+}
+],
+"expression": "smug",
+"seed": 167
+}
+},
+{
+"label": "Witch Morrigan 0\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 30\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 60\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 90\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 120\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 150\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan 180\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan -150\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan -120\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan -90\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan -60\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Witch Morrigan -30\u00b0",
+"patch": {
+"id": "fa_witch",
+"name": "Witch Morrigan",
+"story": "Fantasy and sci-fi",
+"age": "elder",
+"period": "fantasy",
+"profession": "witch",
+"body": "B13",
+"head": "H15",
+"height": 1.64,
+"skin": "ivory",
+"hair": {
+"id": "HR_verylong",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_witch"
+},
+"glasses": null,
+"outfit": {
+"id": "O_robe_trim_stars",
+"colours": {
+"c1": "#2e2a36",
+"c2": "#7a3fa0",
+"c3": "#e8e2f6",
+"c4": "#3fbf7f"
+}
+},
+"footwear": {
+"id": "FW_elf"
+},
+"accessories": [
+{
+"id": "AC_amulet"
+}
+],
+"expression": "cheeky",
+"seed": 185
+}
+},
+{
+"label": "Admiral Thorne 0\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 30\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 60\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 90\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 120\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 150\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne 180\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne -150\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne -120\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne -90\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne -60\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+},
+{
+"label": "Admiral Thorne -30\u00b0",
+"patch": {
+"id": "hi_admiral",
+"name": "Admiral Thorne",
+"story": "History",
+"age": "elder",
+"period": "napoleonic",
+"profession": "admiral",
+"body": "B03",
+"head": "H04",
+"height": 1.72,
+"skin": "light_brown",
+"hair": {
+"id": "HR_periwig",
+"colour": "white"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bicorne"
+},
+"glasses": null,
+"outfit": {
+"id": "O_officer",
+"colours": {
+"c1": "#1f2a44",
+"c2": "#c0353a",
+"c3": "#f2efe6",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_ridingboots"
+},
+"accessories": [
+{
+"id": "AC_medal"
+},
+{
+"id": "AC_swordbelt"
+}
+],
+"expression": "proud",
+"seed": 173
+}
+}
+],
+"title": "Continuous turn, 30\u00b0 steps, both directions: earrings + long hair, eyepatch, wide brims, gown",
+"labelSize": 17
+}
+},
+{
+"name": "turn360_b",
+"kit": {
+"kind": "grid",
+"cols": 12,
+"base": "K1",
+"views": [
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30
+],
+"variants": [
+{
+"label": "Space pilot Nova 0\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 30\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 60\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 90\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 120\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 150\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova 180\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova -150\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova -120\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova -90\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova -60\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Space pilot Nova -30\u00b0",
+"patch": {
+"id": "fa_robot_pilot",
+"name": "Space pilot Nova",
+"story": "Fantasy and sci-fi",
+"age": "adult",
+"period": "sci-fi",
+"profession": "starship pilot",
+"body": "B09",
+"head": "H12",
+"height": 1.74,
+"skin": "light_brown",
+"hair": {
+"id": "HR_undercut",
+"colour": "platinum"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_space"
+},
+"glasses": null,
+"outfit": {
+"id": "O_puffer_trim_stars_badge",
+"colours": {
+"c1": "#e8e8ee",
+"c2": "#c8443c",
+"c3": "#2f3a5a",
+"c4": "#9fc8e8"
+}
+},
+"footwear": {
+"id": "FW_moonboots"
+},
+"accessories": [],
+"expression": "determined",
+"seed": 195
+}
+},
+{
+"label": "Sir Aldric 0\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 30\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 60\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 90\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 120\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 150\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric 180\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric -150\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric -120\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric -90\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric -60\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Sir Aldric -30\u00b0",
+"patch": {
+"id": "hi_knight",
+"name": "Sir Aldric",
+"story": "History",
+"age": "adult",
+"period": "medieval",
+"profession": "knight",
+"body": "B05",
+"head": "H06",
+"height": 1.84,
+"skin": "ivory",
+"hair": {
+"id": "HR_pageboy",
+"colour": "brown"
+},
+"facialHair": {
+"id": "FH_shortbeard",
+"colour": "brown"
+},
+"hat": null,
+"glasses": null,
+"outfit": {
+"id": "O_knight",
+"colours": {
+"c1": "#f2ead8",
+"c2": "#b0283a",
+"c3": "#f2ead8",
+"c4": "#9aa3ad"
+}
+},
+"footwear": {
+"id": "FW_sabatons"
+},
+"accessories": [
+{
+"id": "AC_swordbelt"
+},
+{
+"id": "AC_cape"
+}
+],
+"expression": "determined",
+"seed": 163
+}
+},
+{
+"label": "Bride Imogen 0\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 30\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 60\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 90\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 120\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 150\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen 180\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen -150\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen -120\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen -90\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen -60\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Bride Imogen -30\u00b0",
+"patch": {
+"id": "od_bride",
+"name": "Bride Imogen",
+"story": "Comedy, kids and odd ones",
+"age": "adult",
+"period": "modern",
+"profession": "bride",
+"body": "B06",
+"head": "H07",
+"height": 1.68,
+"skin": "light_peach",
+"hair": {
+"id": "HR_chignon",
+"colour": "honey"
+},
+"facialHair": null,
+"hat": {
+"id": "HT_bridalveil"
+},
+"glasses": null,
+"outfit": {
+"id": "O_gown_trim_floral_scarf",
+"colours": {
+"c1": "#f7f5f0",
+"c2": "#e8dcc8",
+"c3": "#f2ead8",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_heels"
+},
+"accessories": [
+{
+"id": "AC_pearls"
+},
+{
+"id": "AC_corsage"
+}
+],
+"expression": "tearful-smile",
+"seed": 227
+}
+},
+{
+"label": "Hood 0\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 30\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 60\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 90\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 120\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 150\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood 180\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood -150\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood -120\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood -90\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood -60\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+},
+{
+"label": "Hood -30\u00b0",
+"patch": {
+"id": "K1",
+"name": "Hooded K1",
+"body": "B01",
+"head": "H01",
+"height": 1.7,
+"skin": "toon_white",
+"outfit": {
+"id": "O_wizardrobe"
+},
+"seed": 1,
+"hat": {
+"id": "HT_hood"
+}
+}
+}
+],
+"title": "Continuous turn, 30\u00b0 steps: helmet visor, knight, veil, hood",
+"labelSize": 17
+}
+},
+{
+"name": "turn360_c",
+"kit": {
+"kind": "grid",
+"cols": 12,
+"base": "K1",
+"views": [
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30,
+0,
+30,
+60,
+90,
+120,
+150,
+180,
+-150,
+-120,
+-90,
+-60,
+-30
+],
+"variants": [
+{
+"label": "Jarl Halvard 0\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 30\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 60\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 90\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 120\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 150\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard 180\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard -150\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard -120\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard -90\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard -60\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Jarl Halvard -30\u00b0",
+"patch": {
+"id": "hi_viking_jarl",
+"name": "Jarl Halvard",
+"story": "History",
+"age": "elder",
+"period": "medieval",
+"profession": "chieftain",
+"body": "B12",
+"head": "H10",
+"height": 1.88,
+"skin": "light_brown",
+"hair": {
+"id": "HR_recedinglong",
+"colour": "light_grey"
+},
+"facialHair": {
+"id": "FH_viking",
+"colour": "light_grey"
+},
+"hat": {
+"id": "HT_crown"
+},
+"glasses": null,
+"outfit": {
+"id": "O_kingrobe",
+"colours": {
+"c1": "#4a5a3a",
+"c2": "#c9a24a",
+"c3": "#e8d9b0",
+"c4": "#8a1f2e"
+}
+},
+"footwear": {
+"id": "FW_boots"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "stern",
+"seed": 162
+}
+},
+{
+"label": "Magician Zanzibar 0\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 30\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 60\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 90\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 120\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 150\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar 180\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar -150\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar -120\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar -90\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar -60\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Magician Zanzibar -30\u00b0",
+"patch": {
+"id": "jb_magician",
+"name": "Magician Zanzibar",
+"story": "Modern jobs",
+"age": "adult",
+"period": "modern",
+"profession": "stage magician",
+"body": "B02",
+"head": "H15",
+"height": 1.82,
+"skin": "dark_brown",
+"hair": {
+"id": "HR_slicked",
+"colour": "jet_black"
+},
+"facialHair": {
+"id": "FH_dali",
+"colour": "jet_black"
+},
+"hat": {
+"id": "HT_tophat"
+},
+"glasses": null,
+"outfit": {
+"id": "O_ringmaster",
+"colours": {
+"c1": "#8a1f2e",
+"c2": "#e2b64a",
+"c3": "#f2efe6",
+"c4": "#2a1a2a"
+}
+},
+"footwear": {
+"id": "FW_shoes"
+},
+"accessories": [
+{
+"id": "AC_cape"
+}
+],
+"expression": "smug",
+"seed": 157
+}
+},
+{
+"label": "Sheriff Calhoun 0\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 30\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 60\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 90\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 120\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 150\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun 180\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun -150\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun -120\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun -90\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun -60\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Sheriff Calhoun -30\u00b0",
+"patch": {
+"id": "sp_sheriff",
+"name": "Sheriff Calhoun",
+"story": "Sports, hobbies and around the world",
+"age": "elder",
+"period": "western",
+"profession": "sheriff",
+"body": "B03",
+"head": "H15",
+"height": 1.8,
+"skin": "very_fair",
+"hair": {
+"id": "HR_balding",
+"colour": "salt_pepper"
+},
+"facialHair": {
+"id": "FH_handlebar",
+"colour": "salt_pepper"
+},
+"hat": {
+"id": "HT_cowboy"
+},
+"glasses": null,
+"outfit": {
+"id": "O_waistcoat_solid",
+"colours": {
+"c1": "#6b4a2e",
+"c2": "#e8d4b0",
+"c3": "#3a2a20",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_cowboy"
+},
+"accessories": [
+{
+"id": "AC_sheriffstar"
+},
+{
+"id": "AC_holster"
+}
+],
+"expression": "suspicious",
+"seed": 210
+}
+},
+{
+"label": "Mrs Wren and her cats 0\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 30\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 60\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 90\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 120\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 150\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats 180\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats -150\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats -120\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats -90\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats -60\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+},
+{
+"label": "Mrs Wren and her cats -30\u00b0",
+"patch": {
+"id": "nb_cat_lady",
+"name": "Mrs Wren and her cats",
+"story": "Family and neighbourhood",
+"age": "elder",
+"period": "modern",
+"profession": "retired",
+"body": "B10",
+"head": "H11",
+"height": 1.56,
+"skin": "deep_brown",
+"hair": {
+"id": "HR_curlers",
+"colour": "grey"
+},
+"facialHair": null,
+"hat": null,
+"glasses": {
+"id": "GL_oversized"
+},
+"outfit": {
+"id": "O_cardigan_solid",
+"colours": {
+"c1": "#b87a9a",
+"c2": "#f2ead8",
+"c3": "#6a4a5a",
+"c4": "#e2b64a"
+}
+},
+"footwear": {
+"id": "FW_bunny"
+},
+"accessories": [],
+"expression": "dazed",
+"seed": 127
+}
+}
+],
+"title": "Continuous turn, 30\u00b0 steps: crown + king robe, ringmaster, cowboy brim, curlers + glasses",
+"labelSize": 17
+}
+},
+{
+"name": "turn_hi_queen",
+"kit": {
+"kind": "turn",
+"ids": [
+"hi_queen"
+],
+"title": "Turnaround + polished expressions - hi_queen"
+}
+},
+{
+"name": "turn_hi_pirate_captain",
+"kit": {
+"kind": "turn",
+"ids": [
+"hi_pirate_captain"
+],
+"title": "Turnaround + polished expressions - hi_pirate_captain"
+}
+},
+{
+"name": "turn_fa_witch",
+"kit": {
+"kind": "turn",
+"ids": [
+"fa_witch"
+],
+"title": "Turnaround + polished expressions - fa_witch"
+}
+},
+{
+"name": "turn_fa_robot_pilot",
+"kit": {
+"kind": "turn",
+"ids": [
+"fa_robot_pilot"
+],
+"title": "Turnaround + polished expressions - fa_robot_pilot"
+}
+},
+{
+"name": "turn_hi_knight",
+"kit": {
+"kind": "turn",
+"ids": [
+"hi_knight"
+],
+"title": "Turnaround + polished expressions - hi_knight"
+}
+},
+{
+"name": "turn_K1",
+"kit": {
+"kind": "turn",
+"ids": [
+"K1"
+],
+"title": "Turnaround + polished expressions - K1"
+}
+},
+{
+"name": "expressions_60",
+"kit": {
+"kind": "faces",
+"ids": [
+"K1"
+],
+"title": "Expression library (60): polished presets"
+}
+},
+{
+"name": "skin_tones_12",
+"kit": {
+"kind": "skins",
+"base": "hi_queen",
+"title": "12 skin tones on a polished premade (Queen Matilde)"
+}
+}
+]

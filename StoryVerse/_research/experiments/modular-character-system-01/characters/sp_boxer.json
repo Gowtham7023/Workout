@@ -1,0 +1,39 @@
+{
+ "id": "sp_boxer",
+ "name": "Boxer 'Iron' Ike",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "boxer",
+ "body": "B09",
+ "head": "H12",
+ "height": 1.8,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_shaved",
+  "colour": "soft_black"
+ },
+ "facialHair": {
+  "id": "FH_goatee",
+  "colour": "soft_black"
+ },
+ "hat": {
+  "id": "HT_headband"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tank_solid",
+  "colours": {
+   "c1": "#5c8a4f",
+   "c2": "#f2efe6",
+   "c3": "#2f3a2a",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [],
+ "expression": "furious",
+ "seed": 201
+}

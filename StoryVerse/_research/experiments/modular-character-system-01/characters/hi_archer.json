@@ -1,0 +1,40 @@
+{
+ "id": "hi_archer",
+ "name": "Archer Wren",
+ "story": "History",
+ "age": "teen",
+ "period": "medieval",
+ "profession": "archer",
+ "body": "B14",
+ "head": "H05",
+ "height": 1.7,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_shag",
+  "colour": "brown"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_feathercap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_solid",
+  "colours": {
+   "c1": "#5a3b26",
+   "c2": "#d9c39a",
+   "c3": "#f2ead8",
+   "c4": "#8a1f2e"
+  }
+ },
+ "footwear": {
+  "id": "FW_moccasins"
+ },
+ "accessories": [
+  {
+   "id": "AC_quiver"
+  }
+ ],
+ "expression": "focused",
+ "seed": 168
+}

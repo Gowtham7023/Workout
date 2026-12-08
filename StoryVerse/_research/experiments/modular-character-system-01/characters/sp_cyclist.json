@@ -1,0 +1,45 @@
+{
+ "id": "sp_cyclist",
+ "name": "Cyclist Bram",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "cyclist",
+ "body": "B02",
+ "head": "H08",
+ "height": 1.86,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "ash_blond"
+ },
+ "facialHair": {
+  "id": "FH_shortbeard",
+  "colour": "ash_blond"
+ },
+ "hat": {
+  "id": "HT_bike"
+ },
+ "glasses": {
+  "id": "GL_wraparound"
+ },
+ "outfit": {
+  "id": "O_jersey_longline_vstripes",
+  "colours": {
+   "c1": "#2f6db0",
+   "c2": "#f2efe6",
+   "c3": "#1d2a44",
+   "c4": "#f0c040"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_fannypack"
+  }
+ ],
+ "expression": "exhausted",
+ "seed": 205
+}

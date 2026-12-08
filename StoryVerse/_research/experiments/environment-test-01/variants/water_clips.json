@@ -1,0 +1,3 @@
+[{"name": "water_river_clip", "comp": "EnvScene", "scene": "water_view", "args": {"id": "wat_river", "frames": 90, "dolly": 0.6}, "clip": true, "range": [0, 89], "scale": "1/2", "out": "review/water"},
+ {"name": "water_ocean_clip", "comp": "EnvScene", "scene": "water_view", "args": {"id": "wat_ocean_shore", "frames": 90, "dolly": 0.4}, "clip": true, "range": [0, 89], "scale": "1/2", "out": "review/water"},
+ {"name": "water_golden", "comp": "EnvScene", "scene": "water_view", "args": {"ids": ["wat_river", "wat_lake", "wat_ocean_shore"], "light": "golden"}, "frames": [0, 1, 2], "scale": "1/2", "out": "review/water"}]

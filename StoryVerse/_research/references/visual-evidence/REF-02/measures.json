@@ -1,0 +1,737 @@
+{
+ "source": {
+  "source": "C:\\StoryVerse\\_research\\references\\videos\\REF-02.mp4",
+  "platform": "file",
+  "title": "REF-02"
+ },
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration": 64.654,
+  "vcodec": "h264",
+  "pix_fmt": "yuv420p",
+  "color": {
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "color_primaries": "bt709"
+  },
+  "bitrate_kbps": 4240,
+  "audio": true,
+  "audio_codec": "aac",
+  "audio_rate": 44100,
+  "audio_channels": 2,
+  "real_fps": 29.9
+ },
+ "shots": {
+  "count": 21,
+  "cuts": 20,
+  "cuts_per_min": 18.6,
+  "mean": 3.08,
+  "median": 1.33,
+  "p10": 0.23,
+  "p90": 6.87,
+  "min": 0.1,
+  "max": 16.5,
+  "under_1s_pct": 33.3,
+  "over_4s_pct": 23.8,
+  "by_quarter": [
+   {
+    "shots": 3,
+    "mean_len": 6.27
+   },
+   {
+    "shots": 6,
+    "mean_len": 2.96
+   },
+   {
+    "shots": 8,
+    "mean_len": 1.68
+   },
+   {
+    "shots": 4,
+    "mean_len": 3.67
+   }
+  ],
+  "first_cut_at": 1.333,
+  "cuts_in_first_5s": 2,
+  "cut_types": {
+   "jump": 10,
+   "new": 4,
+   "transition": 4,
+   "punch": 2
+  },
+  "flashes": 0,
+  "punch_zooms": [
+   0.932,
+   0.923
+  ],
+  "region_changes": {
+   "top_only": 1,
+   "bottom_only": 0
+  },
+  "histogram": {
+   "<0.5": 3,
+   "0.5-1": 4,
+   "1-2": 4,
+   "2-3": 4,
+   "3-5": 2,
+   "5-10": 3,
+   "10+": 1
+  },
+  "cuts_at_word_start_pct": 90.0,
+  "cuts_mid_word_pct": 5.0,
+  "cuts_in_pause_pct": 5.0
+ },
+ "shot_list": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 1.333,
+   "dur": 1.333,
+   "cut_in": "start",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#524FA0",
+   "words": 5
+  },
+  {
+   "n": 2,
+   "start": 1.333,
+   "end": 2.3,
+   "dur": 0.967,
+   "cut_in": "jump",
+   "zoom_in": 0.972,
+   "camera": "handheld",
+   "face_pct": 0,
+   "ground": "#3BA1DE",
+   "words": 4
+  },
+  {
+   "n": 3,
+   "start": 2.3,
+   "end": 18.8,
+   "dur": 16.5,
+   "cut_in": "jump",
+   "zoom_in": 1.033,
+   "camera": "handheld push/pull",
+   "face_pct": 8,
+   "face_size": "medium close-up",
+   "face_cx": 0.62,
+   "ground": "#5F90E0",
+   "words": 65
+  },
+  {
+   "n": 4,
+   "start": 18.8,
+   "end": 19.033,
+   "dur": 0.233,
+   "cut_in": "jump",
+   "zoom_in": 0.969,
+   "camera": "too short",
+   "face_pct": 0,
+   "ground": "#2A314E",
+   "words": 1
+  },
+  {
+   "n": 5,
+   "start": 19.033,
+   "end": 25.633,
+   "dur": 6.6,
+   "cut_in": "jump",
+   "zoom_in": 0.968,
+   "camera": "handheld push/pull",
+   "face_pct": 8,
+   "face_size": "wide",
+   "face_cx": 0.51,
+   "ground": "#2287EC",
+   "words": 26
+  },
+  {
+   "n": 6,
+   "start": 25.633,
+   "end": 26.7,
+   "dur": 1.067,
+   "cut_in": "jump",
+   "zoom_in": 1.0,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#876462",
+   "words": 6
+  },
+  {
+   "n": 7,
+   "start": 26.7,
+   "end": 28.9,
+   "dur": 2.2,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#3243B5",
+   "words": 8
+  },
+  {
+   "n": 8,
+   "start": 28.9,
+   "end": 29.667,
+   "dur": 0.767,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "push in",
+   "face_pct": 0,
+   "ground": "#243DC2",
+   "words": 3
+  },
+  {
+   "n": 9,
+   "start": 29.667,
+   "end": 36.533,
+   "dur": 6.866,
+   "cut_in": "jump",
+   "zoom_in": 1.012,
+   "camera": "handheld push/pull",
+   "face_pct": 29,
+   "face_size": "wide",
+   "face_cx": 0.58,
+   "ground": "#283CAF",
+   "words": 26
+  },
+  {
+   "n": 10,
+   "start": 36.533,
+   "end": 36.667,
+   "dur": 0.134,
+   "cut_in": "jump",
+   "zoom_in": 0.995,
+   "camera": "too short",
+   "face_pct": null,
+   "words": 0
+  },
+  {
+   "n": 11,
+   "start": 36.667,
+   "end": 39.4,
+   "dur": 2.733,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 9,
+   "face_size": "wide",
+   "face_cx": 0.63,
+   "ground": "#122799",
+   "words": 9
+  },
+  {
+   "n": 12,
+   "start": 39.4,
+   "end": 40.667,
+   "dur": 1.267,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "pan/slide",
+   "face_pct": 0,
+   "ground": "#3542CB",
+   "words": 6
+  },
+  {
+   "n": 13,
+   "start": 40.667,
+   "end": 42.0,
+   "dur": 1.333,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "push in",
+   "face_pct": 0,
+   "ground": "#333DC6",
+   "words": 3
+  },
+  {
+   "n": 14,
+   "start": 42.0,
+   "end": 42.9,
+   "dur": 0.9,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "push in",
+   "face_pct": 0,
+   "ground": "#3039C2",
+   "words": 4
+  },
+  {
+   "n": 15,
+   "start": 42.9,
+   "end": 43.0,
+   "dur": 0.1,
+   "cut_in": "punch",
+   "zoom_in": 0.932,
+   "camera": "too short",
+   "face_pct": null,
+   "words": 1
+  },
+  {
+   "n": 16,
+   "start": 43.0,
+   "end": 45.333,
+   "dur": 2.333,
+   "cut_in": "punch",
+   "zoom_in": 0.923,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#622511",
+   "words": 7
+  },
+  {
+   "n": 17,
+   "start": 45.333,
+   "end": 49.967,
+   "dur": 4.634,
+   "cut_in": "jump",
+   "zoom_in": 1.016,
+   "camera": "handheld push/pull",
+   "face_pct": 6,
+   "face_size": "medium close-up",
+   "face_cx": 0.52,
+   "ground": "#682B17",
+   "words": 17
+  },
+  {
+   "n": 18,
+   "start": 49.967,
+   "end": 52.533,
+   "dur": 2.566,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "snap zoom",
+   "face_pct": 0,
+   "ground": "#F08F2F",
+   "words": 8
+  },
+  {
+   "n": 19,
+   "start": 52.533,
+   "end": 55.833,
+   "dur": 3.3,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#2844C9",
+   "words": 15
+  },
+  {
+   "n": 20,
+   "start": 55.833,
+   "end": 64.067,
+   "dur": 8.234,
+   "cut_in": "jump",
+   "zoom_in": 1.016,
+   "camera": "handheld push/pull",
+   "face_pct": 0,
+   "ground": "#193ABF",
+   "words": 32
+  },
+  {
+   "n": 21,
+   "start": 64.067,
+   "end": 64.654,
+   "dur": 0.587,
+   "cut_in": "jump",
+   "zoom_in": 1.006,
+   "camera": "too short",
+   "face_pct": 0,
+   "ground": "#2338C0",
+   "words": 1
+  }
+ ],
+ "cuts": [
+  {
+   "t": 1.333,
+   "frame": 40,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 0.972,
+   "match": 0.913,
+   "score": 0.616,
+   "flash": false
+  },
+  {
+   "t": 2.3,
+   "frame": 69,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.033,
+   "match": 0.929,
+   "score": 0.568,
+   "flash": false
+  },
+  {
+   "t": 18.8,
+   "frame": 564,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 0.969,
+   "match": 0.819,
+   "score": 0.567,
+   "flash": false
+  },
+  {
+   "t": 19.033,
+   "frame": 571,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 0.968,
+   "match": 0.949,
+   "score": 0.543,
+   "flash": false
+  },
+  {
+   "t": 25.633,
+   "frame": 769,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.0,
+   "match": 0.978,
+   "score": 0.44,
+   "flash": false
+  },
+  {
+   "t": 26.7,
+   "frame": 801,
+   "frames": 2,
+   "type": "new",
+   "zoom": null,
+   "match": null,
+   "score": 0.854,
+   "flash": false
+  },
+  {
+   "t": 28.9,
+   "frame": 867,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.694,
+   "score": 0.566,
+   "flash": false
+  },
+  {
+   "t": 29.667,
+   "frame": 890,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.012,
+   "match": 0.931,
+   "score": 0.422,
+   "flash": false
+  },
+  {
+   "t": 36.533,
+   "frame": 1096,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 0.995,
+   "match": 0.796,
+   "score": 0.293,
+   "flash": false
+  },
+  {
+   "t": 36.667,
+   "frame": 1100,
+   "frames": 6,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.394,
+   "score": 0.333,
+   "flash": false
+  },
+  {
+   "t": 39.4,
+   "frame": 1182,
+   "frames": 3,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.655,
+   "score": 0.645,
+   "flash": false
+  },
+  {
+   "t": 40.667,
+   "frame": 1220,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.644,
+   "score": 0.603,
+   "flash": false
+  },
+  {
+   "t": 42.0,
+   "frame": 1260,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.757,
+   "score": 0.451,
+   "flash": false
+  },
+  {
+   "t": 42.9,
+   "frame": 1287,
+   "frames": 1,
+   "type": "punch",
+   "zoom": 0.932,
+   "match": 0.929,
+   "score": 0.526,
+   "flash": false
+  },
+  {
+   "t": 43.0,
+   "frame": 1290,
+   "frames": 1,
+   "type": "punch",
+   "zoom": 0.923,
+   "match": 0.947,
+   "score": 0.825,
+   "flash": false
+  },
+  {
+   "t": 45.333,
+   "frame": 1360,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.016,
+   "match": 0.987,
+   "score": 0.267,
+   "flash": false
+  },
+  {
+   "t": 49.967,
+   "frame": 1499,
+   "frames": 6,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.467,
+   "score": 0.522,
+   "flash": false
+  },
+  {
+   "t": 52.533,
+   "frame": 1576,
+   "frames": 8,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.184,
+   "score": 0.981,
+   "flash": false
+  },
+  {
+   "t": 55.833,
+   "frame": 1675,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.016,
+   "match": 0.945,
+   "score": 0.24,
+   "flash": false
+  },
+  {
+   "t": 64.067,
+   "frame": 1922,
+   "frames": 1,
+   "type": "jump",
+   "zoom": 1.006,
+   "match": 0.943,
+   "score": 0.258,
+   "flash": false
+  }
+ ],
+ "camera": {
+  "time_share_pct": {
+   "handheld push/pull": 86.3,
+   "push in": 4.6,
+   "snap zoom": 4.0,
+   "pan/slide": 2.0,
+   "too short": 1.6,
+   "handheld": 1.5
+  },
+  "push_rate_median_pct_s": 4.92,
+  "snap_zooms": 11,
+  "element_motion_median": 0.0405
+ },
+ "faces": {
+  "on_screen_pct": 6.6,
+  "size_median": "wide",
+  "face_height_of_short_side": 0.082,
+  "sizes": {
+   "medium": 2,
+   "medium close-up": 5,
+   "wide": 10
+  },
+  "centre_x_median": 0.603,
+  "eyeline_y_median": 0.345,
+  "two_plus_faces_pct": 0.4,
+  "position": {
+   "right": 9,
+   "left": 3,
+   "centre": 5
+  }
+ },
+ "colour": {
+  "palette": [
+   {
+    "hex": "#303FBB",
+    "share": 0.322,
+    "lightness": 33.5,
+    "chroma": 76.1,
+    "role": "colour"
+   },
+   {
+    "hex": "#E2AC54",
+    "share": 0.129,
+    "lightness": 73.7,
+    "chroma": 53.1,
+    "role": "accent"
+   },
+   {
+    "hex": "#312024",
+    "share": 0.123,
+    "lightness": 14.4,
+    "chroma": 9.4,
+    "role": "neutral"
+   },
+   {
+    "hex": "#7F4B30",
+    "share": 0.118,
+    "lightness": 37.3,
+    "chroma": 31.8,
+    "role": "colour"
+   },
+   {
+    "hex": "#D6D9D7",
+    "share": 0.107,
+    "lightness": 86.4,
+    "chroma": 1.3,
+    "role": "neutral"
+   },
+   {
+    "hex": "#343261",
+    "share": 0.089,
+    "lightness": 23.2,
+    "chroma": 31.3,
+    "role": "colour"
+   },
+   {
+    "hex": "#7A94D9",
+    "share": 0.068,
+    "lightness": 61.8,
+    "chroma": 39.1,
+    "role": "accent"
+   },
+   {
+    "hex": "#C84621",
+    "share": 0.044,
+    "lightness": 48.0,
+    "chroma": 69.0,
+    "role": "accent"
+   }
+  ],
+  "luma_mean": 0.395,
+  "luma_sd_between_frames": 0.13,
+  "black_level": 0.083,
+  "white_level": 0.932,
+  "saturation": 0.588,
+  "warmth": -0.001,
+  "dark_frames_pct": 5.8,
+  "light_frames_pct": 3.9,
+  "common_grounds": [
+   "#622511",
+   "#193ABF",
+   "#1F33BC",
+   "#524FA0",
+   "#4C4D8C",
+   "#4C4D56"
+  ]
+ },
+ "text": null,
+ "speech": {
+  "language": "en",
+  "words": 247,
+  "first_word_at": 0.0,
+  "words_first_3s": 12,
+  "opening_words": "He poured cooking oil into the sea, with a pirate ship so close behind them, he could hear the pirate's laughing. His captain grabs him",
+  "wpm_while_talking": 235,
+  "wpm_overall": 229,
+  "wpm_span": 230,
+  "talk_coverage_pct": 97.5,
+  "wpm_by_tenth": [
+   232.0,
+   251.0,
+   223.0,
+   251.0,
+   223.0,
+   232.0,
+   204.0,
+   213.0,
+   251.0,
+   213.0
+  ],
+  "pauses_025": 6,
+  "pauses_per_min": 5.6,
+  "pause_median": 0.33,
+  "pause_p90": 0.39,
+  "pauses_over_07": 0,
+  "longest_pause": 0.4,
+  "sentences": 14,
+  "words_per_sentence": 17.6,
+  "questions": 1,
+  "you_per_100": 1.2,
+  "i_per_100": 0.0,
+  "we_per_100": 0.4,
+  "numbers": 1,
+  "low_confidence_words": 3
+ },
+ "loudness": {
+  "lufs": -14.0,
+  "lra": 2.4,
+  "true_peak": -2.1
+ },
+ "audio": {},
+ "sfx": null,
+ "voice": {
+  "low_63_200_vs_1k_db": 9.2,
+  "presence_2_5k_vs_1k_db": -0.7,
+  "air_5_8k_vs_1k_db": -1.5,
+  "centroid_hz": 595,
+  "crest_db": 9.2,
+  "note": "crest under ~10 dB = heavily compressed; low end above 0 dB = boomy/close mic"
+ },
+ "retention": null,
+ "text_events": [],
+ "files": {
+  "shot_boards": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\shots_01.jpg"
+  ],
+  "contact_sheets": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_01.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_02.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_03.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_04.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_05.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\sheet_06.jpg"
+  ],
+  "hook_sheet": "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\hook_5s.jpg",
+  "palette": "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\palette.jpg",
+  "text_crops": null,
+  "pacing_map": "C:\\StoryVerse\\_research\\references\\analysis\\REF-02\\img\\pacing_map.png"
+ },
+ "errors": [],
+ "settings": {
+  "frames_fps": 4,
+  "analysis": "160px every frame; 540x960 frames",
+  "whisper": "tiny",
+  "stems": false
+ }
+}

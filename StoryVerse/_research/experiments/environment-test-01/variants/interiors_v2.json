@@ -1,0 +1,269 @@
+[
+{
+"name": "int_classroom_v2",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_classroom",
+"views": [
+{
+"cam": "cam_main",
+"chars": [
+{
+"key": "jen",
+"sit": "desk_r1c3:seat",
+"expr": "happy"
+},
+{
+"key": "bro",
+"sit": "desk_r2c3:seat"
+},
+{
+"key": "head",
+"at": "teacher_spot",
+"expr": "stern"
+}
+]
+},
+{
+"cam": "cam_pupils",
+"chars": [
+{
+"key": "jen",
+"sit": "desk_r1c3:seat",
+"expr": "happy"
+},
+{
+"key": "bro",
+"sit": "desk_r2c3:seat"
+},
+{
+"key": "head",
+"at": "teacher_spot",
+"expr": "stern"
+}
+]
+}
+],
+"debug": false
+},
+"frames": [
+0,
+1
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "int_dorm_v2",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_dorm_bedroom",
+"views": [
+{
+"cam": "cam_main",
+"chars": [
+{
+"key": "roomie",
+"stand": [
+0.4,
+0.9,
+-20
+]
+},
+{
+"key": "jen",
+"sit": "bunk:bottom_edge",
+"expr": "happy"
+}
+]
+}
+],
+"debug": false
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "int_workshop_v2",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_workshop",
+"views": [
+{
+"cam": "cam_main",
+"chars": [
+{
+"key": "uncle",
+"at": "island_worker"
+},
+{
+"key": "jen",
+"sit": "stool_1:seat"
+}
+]
+}
+],
+"debug": false
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "int_diner_v2",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_diner",
+"views": [
+{
+"cam": "cam_main",
+"chars": [
+{
+"key": "mom",
+"sit": "table_1_n:seat"
+},
+{
+"key": "dad",
+"sit": "stool_2:seat"
+}
+]
+}
+],
+"debug": false
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "int_library_v2",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_library",
+"views": [
+{
+"cam": "cam_main",
+"chars": [
+{
+"key": "jen",
+"sit": "chair_1:seat"
+}
+]
+},
+{
+"cam": "cam_reading",
+"chars": [
+{
+"key": "head",
+"sit": "armchair_1:seat"
+},
+{
+"key": "mom",
+"sit": "armchair_2:seat"
+}
+]
+}
+],
+"debug": false
+},
+"frames": [
+0,
+1
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "detail_v1",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_classroom",
+"views": [
+{
+"cam": {
+"pos": [
+2.5,
+1.55,
+1.1
+],
+"look": [
+4.2,
+1.75,
+-0.3
+],
+"fov": 40
+}
+}
+],
+"debug": false
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "detail_lib_v1",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_library",
+"views": [
+{
+"cam": {
+"pos": [
+1.5,
+1.55,
+-1.4
+],
+"look": [
+0.0,
+1.55,
+-3.75
+],
+"fov": 44
+}
+}
+],
+"debug": false
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+},
+{
+"name": "anchors_v1",
+"comp": "EnvScene",
+"scene": "interior_view",
+"args": {
+"id": "int_classroom",
+"views": [
+{
+"cam": "cam_main"
+}
+],
+"debug": true
+},
+"frames": [
+0
+],
+"scale": "1/2",
+"out": "review/interiors/iter"
+}
+]

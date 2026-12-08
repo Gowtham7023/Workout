@@ -1,0 +1,40 @@
+{
+ "id": "fa_witch",
+ "name": "Witch Morrigan",
+ "story": "Fantasy and sci-fi",
+ "age": "elder",
+ "period": "fantasy",
+ "profession": "witch",
+ "body": "B13",
+ "head": "H15",
+ "height": 1.64,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_verylong",
+  "colour": "grey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_witch"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_trim_stars",
+  "colours": {
+   "c1": "#2e2a36",
+   "c2": "#7a3fa0",
+   "c3": "#e8e2f6",
+   "c4": "#3fbf7f"
+  }
+ },
+ "footwear": {
+  "id": "FW_elf"
+ },
+ "accessories": [
+  {
+   "id": "AC_amulet"
+  }
+ ],
+ "expression": "cheeky",
+ "seed": 185
+}

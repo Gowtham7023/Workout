@@ -1,0 +1,1 @@
+[{"name": "land_sheet", "comp": "EnvSheet", "scene": "assets", "args": {"ids": ["land_boulder_cluster", "land_cliff_escarpment", "land_mountain_range_backdrop", "land_rock_arch", "land_mesa_butte", "land_cave_entrance", "land_islet", "land_hill_outcrops"], "scaleChar": "dad", "az": 28, "el": 14}, "frames": [0, 1, 2, 3, 4, 5, 6, 7], "scale": "1/2", "out": "review/terrain/frames"}]

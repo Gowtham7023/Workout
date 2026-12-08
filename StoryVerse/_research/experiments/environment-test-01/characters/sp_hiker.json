@@ -1,0 +1,40 @@
+{
+ "id": "sp_hiker",
+ "name": "Hiker Freya",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "hiker",
+ "body": "B09",
+ "head": "H03",
+ "height": 1.72,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_backbraid",
+  "colour": "chestnut"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bucket"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_puffer_solid",
+  "colours": {
+   "c1": "#e76f51",
+   "c2": "#264653",
+   "c3": "#f4f1de",
+   "c4": "#e9c46a"
+  }
+ },
+ "footwear": {
+  "id": "FW_hiking"
+ },
+ "accessories": [
+  {
+   "id": "AC_backpack"
+  }
+ ],
+ "expression": "happy",
+ "seed": 217
+}

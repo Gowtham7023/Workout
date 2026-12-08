@@ -1,0 +1,263 @@
+{
+  "phase": 2,
+  "research_root": "C:\\StoryVerse\\_research (requested C:\\StoryVerse_research was not present and could not be granted)",
+  "static_review_only": true,
+  "skills": {
+    "mr-omix (cartoon-3d-short)": {
+      "source": "C:\\StoryVerse\\skills\\cartoon-3d-short",
+      "copy": "skills/mr-omix",
+      "license": "MIT (Copyright 2026 Mr omi)",
+      "files": 98,
+      "code_lines": {
+        "ts": 4667,
+        "tsx": 123,
+        "mjs": 21,
+        "py": 2630
+      },
+      "doc_lines_md": 5066,
+      "upstream": "https://github.com/mromidev/claude-animated-shorts",
+      "commit": "not recorded (installed copy, no .git)"
+    },
+    "version-six (animated-shorts-kit)": {
+      "source": "skills/version-six/source.zip",
+      "extracted": "skills/version-six/extracted/animated-shorts-kit",
+      "license": "UNVERIFIED (no LICENSE file in ZIP)",
+      "files": 66,
+      "code_lines": {
+        "ts": 4121,
+        "tsx": 1979,
+        "mjs": 15,
+        "py": 118,
+        "sh": 13,
+        "command": 26
+      },
+      "doc_lines_md": 500,
+      "json_lines": 194,
+      "master_prompt": "skills/version-six/MASTER_PROMPT_preserved.md"
+    },
+    "reverse-video": {
+      "source": "https://github.com/kelano86/reverse-video",
+      "copy": "skills/reverse-video-repo",
+      "commit": "0b4e1b329c38e7420aeb6d11488ab4c49ef90e7d",
+      "license": "MIT (Copyright 2026 FreshStack)",
+      "files": 26,
+      "code_lines": {
+        "py": 2888
+      },
+      "doc_lines_md": 985,
+      "json_lines": 110
+    },
+    "style-short": {
+      "source": "https://github.com/kelano86/style-short",
+      "copy": "skills/style-short-repo",
+      "commit": "7b091fbd96bcb42f25f0e196eccc8cb6f415882e",
+      "license": "MIT (Copyright 2026 FreshStack); fonts OFL",
+      "files": 62,
+      "code_lines": {
+        "ts": 9213,
+        "tsx": 243,
+        "mjs": 97,
+        "py": 961
+      },
+      "doc_lines_md": 942,
+      "json_lines": 5935
+    }
+  },
+  "sha256": {
+    "version-six source.zip": "bb8b242e08535759752110de72d0bc687802af0f7f7f789195ce5ef93a407d4f",
+    "version-six MASTER_PROMPT (3).md": "133c23936d8f16121ff40c4f7ac9bf7874faa19802d13eac952235d94ec0ee34",
+    "mr-omix SKILL.md (copy)": "411dea3094044355c5023a7c97e178a0bd815051793f0e2cb3c6674999aeb34b",
+    "installed SKILL.md": "411dea3094044355c5023a7c97e178a0bd815051793f0e2cb3c6674999aeb34b",
+    "cloud-synced SKILL.md": "9a179221d9600337d6130d1bb9ebd35600434c6b64048da3564b54a86566d43e"
+  },
+  "skill_md_discrepancy": {
+    "installed_bytes": 15131,
+    "synced_bytes": 15155,
+    "identical": false,
+    "differences": [
+      "frontmatter name quoted in synced copy",
+      "frontmatter description shorter in synced copy; installed copy's longer description names the proven bridge example (2026-10-31)",
+      "synced copy adds a 'Source: github.com/mromidev/claude-animated-shorts (MIT)' line",
+      "synced copy adds a paragraph stating every relative path lives under C:\\StoryVerse\\skills\\cartoon-3d-short",
+      "trailing newline differs (synced has none)"
+    ],
+    "body_otherwise_identical": true
+  },
+  "capability_matrix": [
+    {
+      "capability": "reference videos",
+      "mr-omix": "none",
+      "version-six": "none",
+      "reverse-video": "none",
+      "style-short": "none",
+      "status": "absent in all four"
+    },
+    {
+      "capability": "reference frames / contact sheets",
+      "mr-omix": "references/frames 38; references/sheets 20",
+      "version-six": "none",
+      "reverse-video": "examples/baptisteodonovan-5-repos/img 8 images (strips, palette, pacing map)",
+      "style-short": "none",
+      "status": "implemented as files (mr-omix, reverse-video)"
+    },
+    {
+      "capability": "analysis reports / style bible",
+      "mr-omix": "references/STYLE_BIBLE.md; references/reports (8 incl. CONTEXT.md)",
+      "version-six": "references/03_CAMERA_GRAMMAR.md, 08_PREMIUM_LIGHT.md (method docs)",
+      "reverse-video": "references/*.md templates; examples/.../teardown.md",
+      "style-short": "references/engine.md, story.md, sound.md, loop.md (docs)",
+      "status": "documentation plus sample outputs"
+    },
+    {
+      "capability": "numeric measurement and comparison",
+      "mr-omix": "templates/scripts/short_qa.py (frame checks), sbs_sheet.py",
+      "version-six": "engine/tools/align.py, sbs.py, sheet.py, timeline.py, stills.mjs",
+      "reverse-video": "scripts/measure.py (43 functions), compare.py, strips.py, listen.py, doctor.py",
+      "style-short": "kit/scripts/cutspots.py, look.py, side.py, sheet.py, detail.py, tighten.py",
+      "status": "implemented as code; not executed (static read only)"
+    },
+    {
+      "capability": "characters, rigging, movement",
+      "mr-omix": "templates/bridge/toon.ts (Pen drawing, stick limbs), cast.ts (walk cycles), cardshade.ts",
+      "version-six": "engine/chars/charparts.ts, rig.tsx, faceLight.ts; chars_full/ variant; library/characters (20 characters)",
+      "reverse-video": "not applicable (analysis tool)",
+      "style-short": "kit/src/engine/cast.ts",
+      "status": "implemented as code; movement quality unverified"
+    },
+    {
+      "capability": "environments, libraries, textures",
+      "mr-omix": "templates/bridge/build.ts (town, props), paint.ts (Canvas2D textures)",
+      "version-six": "engine/kits/downtown, kits/grocery, library/environments",
+      "reverse-video": "none",
+      "style-short": "kit/src/engine/paint.ts, sky.ts, films/starter/world.ts",
+      "status": "implemented; scope differs (mr-omix bridge town, version-six grocery/downtown)"
+    },
+    {
+      "capability": "camera movement and framing",
+      "mr-omix": "templates/bridge/story.ts (CAMS, SHOTS, KICKS, DOF)",
+      "version-six": "engine/camera/camera.ts, takes_api.ts (presets, whip, flash, kicks); 03_CAMERA_GRAMMAR.md",
+      "reverse-video": "measures cuts/shot lengths on reference videos (scripts/measure.py)",
+      "style-short": "kit/src/engine/core.ts; references/story.md",
+      "status": "implemented in mr-omix and version-six; style-short unverified"
+    },
+    {
+      "capability": "lighting, shadows, VFX",
+      "mr-omix": "lights.ts, shade.ts, ink.ts, lensblur.ts, grade.ts (day and golden presets)",
+      "version-six": "engine/look/look.ts, premium.ts (Lite and Full tiers), ink.ts, draw.ts, faceLight.ts",
+      "reverse-video": "none (analysis only)",
+      "style-short": "kit/src/engine/vfx.ts, fx2.ts, fireball.ts; SpeedLines.tsx",
+      "status": "implemented; quality not verified"
+    },
+    {
+      "capability": "agent configurations vs written instructions",
+      "mr-omix": "written instructions only (SKILL.md, Opus verifier brief); no agent config files",
+      "version-six": "written prompts in references/05_AGENT_TEAM.md; no config files",
+      "reverse-video": "SKILL.md instructions only",
+      "style-short": "SKILL.md and references/loop.md instructions only; no loop runner script found",
+      "status": "documentation only in all four"
+    },
+    {
+      "capability": "logic, collision and framing checkers",
+      "mr-omix": "short_qa.py (black, white, frozen and pop frames, loudness); no logic checker",
+      "version-six": "engine/check/check_logic.ts, check_framing.ts, gates.ts (npm run gates)",
+      "reverse-video": "none (measurement, not gates)",
+      "style-short": "none (loop relies on reverse-video measures)",
+      "status": "implemented only in version-six (static read)"
+    },
+    {
+      "capability": "audio pipeline",
+      "mr-omix": "templates/audio: sound timeline, sfx_gen.py, instruments.py, music.py, mix.py (synthesis)",
+      "version-six": "none",
+      "reverse-video": "scripts/listen.py (AST and CLAP tagging), fetch.py (yt-dlp), Demucs (documented)",
+      "style-short": "kit/scripts/voice.py (ElevenLabs, paid per character with approval), words.py (local timing), music.py, sfx.py, mix.py, tone.py",
+      "status": "implemented; paid voice path noted"
+    },
+    {
+      "capability": "captions and typography",
+      "mr-omix": "none (user rule: no captions)",
+      "version-six": "documented only (02_STORY_FORMULA.md)",
+      "reverse-video": "transcription via faster-whisper; caption timing measurement",
+      "style-short": "src/Captions.tsx; fonts ArchivoBlack, Inter (OFL)",
+      "status": "implemented in style-short and reverse-video"
+    },
+    {
+      "capability": "rendering pipeline",
+      "mr-omix": "remotion render h264 2K via render.bat in V1 project (verified 1440x2560, 30 fps)",
+      "version-six": "package.json scripts (preview, preview:full); render/Video.tsx; render.command (macOS)",
+      "reverse-video": "none",
+      "style-short": "scripts/render.mjs, stills.mjs; Remotion 4.0.530",
+      "status": "mr-omix verified by V1 output; others unverified"
+    },
+    {
+      "capability": "complete example animations",
+      "mr-omix": "templates/bridge (source only; no MP4 in copy)",
+      "version-six": "code/src/videos/01_example (source only)",
+      "reverse-video": "examples/baptisteodonovan-5-repos (teardown and images)",
+      "style-short": "src/films/mill (script, words, sound and voice configs; no MP4)",
+      "status": "no rendered example videos in any copy"
+    },
+    {
+      "capability": "dependencies",
+      "mr-omix": "remotion 4.0.548, three 0.187.0, react 19.3.1, typescript 7.0.2 (V1 project)",
+      "version-six": "remotion ^4.0.545, react ^18.3.1, @react-three/fiber ^8.18.0, typescript ^7.0.2, tsx",
+      "reverse-video": "Python 3.12 venv; torch, transformers, faster-whisper, demucs, opencv; Whisper medium about 1.5 GB",
+      "style-short": "remotion 4.0.530, react 19.0.0, typescript 5.8.2, three 0.187.0, ElevenLabs API key",
+      "status": "not installed (per rules)"
+    },
+    {
+      "capability": "licensing",
+      "mr-omix": "MIT (LICENSE present)",
+      "version-six": "UNVERIFIED (no LICENSE file)",
+      "reverse-video": "MIT (LICENSE present)",
+      "style-short": "MIT plus OFL fonts (LICENSE present)",
+      "status": "see above"
+    }
+  ],
+  "overlaps": [
+    "Remotion + three.js scene pipeline: mr-omix, version-six, style-short",
+    "Frame side-by-side and contact sheets: mr-omix sbs_sheet.py, version-six sbs.py / sheet.py, style-short side.py / sheet.py, reverse-video strips.py",
+    "Camera rules and shot plans: mr-omix story.ts, version-six camera/takes, reverse-video measure.py",
+    "Painted textures and sky: mr-omix paint.ts, style-short paint.ts / sky.ts",
+    "Sound and mix: mr-omix audio/, style-short voice/music/sfx/mix"
+  ],
+  "unique_components": {
+    "mr-omix": [
+      "V1 proven 2K pipeline with manual postprocessing and render.bat fixes",
+      "lensblur.ts depth-of-field, golden-hour light presets"
+    ],
+    "version-six": [
+      "check_logic.ts and check_framing.ts with gates.ts (automated gates)",
+      "premium light Lite/Full tiers and measure-compare method (08_PREMIUM_LIGHT.md)",
+      "20-character library and grocery/downtown kits"
+    ],
+    "reverse-video": [
+      "measure.py numeric reference analysis (cuts, WPM, loudness, palette)",
+      "listen.py local audio tagging (AST, CLAP)"
+    ],
+    "style-short": [
+      "words.py free local word timing; tighten.py; cutspots.py",
+      "Captions.tsx and SpeedLines.tsx",
+      "explicit cost-approval rule for paid voice (voice.py)"
+    ]
+  },
+  "compatibility_concerns": [
+    "React major version differs: 19.x (mr-omix, style-short) vs 18.x (version-six)",
+    "Remotion minor versions differ: 4.0.530 / 4.0.545 / 4.0.548",
+    "TypeScript 5.8.2 (style-short) vs 7.0.2 (mr-omix, version-six)",
+    "Captions are forbidden by the mr-omix user rules but built into style-short and reverse-video",
+    "Render scripts differ by OS: render.bat (Windows) vs render.command (macOS)",
+    "style-short voice requires a paid ElevenLabs account; reverse-video needs about 3 GB of models",
+    "reverse-video and style-short are coupled (style-short calls reverse-video measures)"
+  ],
+  "missing_components": [
+    "No reference videos in any skill (analysis deferred by rule)",
+    "No rendered example MP4 in any repository copy",
+    "No executed tests: all capability status is from static reading",
+    "style-short loop runner (overnight loop) is documentation only",
+    "version-six has no audio pipeline and no LICENSE",
+    "Two failed partial clones left in skills/reverse-video and skills/style-short (locked .git, not deleted; need delete permission)"
+  ],
+  "not_done": [
+    "No installation, no dependency install, no script execution, no render, no merge, no reference video analysis, Emu War untouched"
+  ]
+}

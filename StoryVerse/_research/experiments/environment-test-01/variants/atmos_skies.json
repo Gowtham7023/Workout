@@ -1,0 +1,106 @@
+[
+{
+"name": "sky_clear_day",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_clear_day"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_fair_cumulus",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_fair_cumulus"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_hazy_summer",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_hazy_summer"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_overcast",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_overcast"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_storm",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_storm"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_golden_sunset",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_golden_sunset"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_sunrise",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_sunrise"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "sky_blue_hour",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"sky": "sky_blue_hour"
+},
+"frames": [
+12
+],
+"scale": "1/2",
+"out": "review/atmos"
+}
+]

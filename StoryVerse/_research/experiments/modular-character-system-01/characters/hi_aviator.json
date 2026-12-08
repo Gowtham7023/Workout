@@ -1,0 +1,34 @@
+{
+ "id": "hi_aviator",
+ "name": "Aviator Bea",
+ "story": "History",
+ "age": "adult",
+ "period": "1930s",
+ "profession": "pilot",
+ "body": "B09",
+ "head": "H03",
+ "height": 1.68,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "auburn"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_aviator"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_military_colorblock"
+ },
+ "footwear": {
+  "id": "FW_ridingboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_scarf"
+  }
+ ],
+ "expression": "excited",
+ "seed": 180
+}

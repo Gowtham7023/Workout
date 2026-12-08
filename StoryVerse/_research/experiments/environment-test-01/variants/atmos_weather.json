@@ -1,0 +1,106 @@
+[
+{
+"name": "wx_clear",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_clear"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_rain",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_rain"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_storm",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_storm"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_snow",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_snow"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_blizzard",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_blizzard"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_fog",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_fog"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_sandstorm",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_sandstorm"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+},
+{
+"name": "wx_autumn_wind",
+"comp": "EnvScene",
+"scene": "atmos_view",
+"args": {
+"weather": "wx_autumn_wind"
+},
+"frames": [
+20
+],
+"scale": "1/2",
+"out": "review/atmos"
+}
+]

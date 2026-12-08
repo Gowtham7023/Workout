@@ -1,0 +1,46 @@
+{
+ "id": "nb_uncle_dj",
+ "name": "Uncle Mo the DJ",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "DJ",
+ "body": "B01",
+ "head": "H06",
+ "height": 1.78,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_waves",
+  "colour": "soft_black"
+ },
+ "facialHair": {
+  "id": "FH_balbo",
+  "colour": "soft_black"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_wraparound"
+ },
+ "outfit": {
+  "id": "O_track_trim_raglan",
+  "colours": {
+   "c1": "#81b29a",
+   "c2": "#f4f1de",
+   "c3": "#3d405b",
+   "c4": "#e07a5f"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [
+  {
+   "id": "AC_goldchain"
+  },
+  {
+   "id": "AC_headset"
+  }
+ ],
+ "expression": "cheeky",
+ "seed": 129
+}

@@ -1,0 +1,231 @@
+{
+ "counts": {
+  "material": 64,
+  "terrain": 10,
+  "landscape": 8,
+  "road": 7,
+  "water": 7,
+  "sky": 8,
+  "weather": 8,
+  "tree": 14,
+  "vegetation": 21,
+  "building": 15,
+  "furniture": 30,
+  "interior": 6,
+  "prop": 47,
+  "vehicle": 9,
+  "location": 8
+ },
+ "rows": [
+  {
+   "id": "bld_victorian_school_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 523,
+   "size": [
+    23.29,
+    18.49,
+    17.74
+   ],
+   "tris": 54084
+  },
+  {
+   "id": "bld_clapboard_farmhouse_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 255,
+   "size": [
+    16.71,
+    11.69,
+    13.65
+   ],
+   "tris": 50064
+  },
+  {
+   "id": "bld_medieval_cottage_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 92,
+   "size": [
+    9.79,
+    9.94,
+    8.04
+   ],
+   "tris": 10568
+  },
+  {
+   "id": "bld_castle_keep_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 147,
+   "size": [
+    13.9,
+    21.5,
+    13.9
+   ],
+   "tris": 28080
+  },
+  {
+   "id": "bld_mediterranean_house_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 189,
+   "size": [
+    12.43,
+    9.39,
+    9.76
+   ],
+   "tris": 24724
+  },
+  {
+   "id": "bld_factory_sawtooth_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 70,
+   "size": [
+    20.49,
+    22.6,
+    19.54
+   ],
+   "tris": 18524
+  },
+  {
+   "id": "bld_modern_office_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 70,
+   "size": [
+    17.28,
+    20.87,
+    13.08
+   ],
+   "tris": 9916
+  },
+  {
+   "id": "bld_mainstreet_diner_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 28,
+   "size": [
+    9.88,
+    8.72,
+    14.04
+   ],
+   "tris": 5092
+  },
+  {
+   "id": "bld_ancient_temple_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 51,
+   "size": [
+    14.2,
+    11.26,
+    23.45
+   ],
+   "tris": 30390
+  },
+  {
+   "id": "bld_red_barn_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 30,
+   "size": [
+    10.96,
+    11.53,
+    15.71
+   ],
+   "tris": 5952
+  },
+  {
+   "id": "bld_east_asian_hall_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 69,
+   "size": [
+    13,
+    8.84,
+    11.11
+   ],
+   "tris": 16884
+  },
+  {
+   "id": "bld_stone_chapel_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 78,
+   "size": [
+    8.65,
+    19.17,
+    17.06
+   ],
+   "tris": 20662
+  },
+  {
+   "id": "bld_hospital_wing_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 268,
+   "size": [
+    24.6,
+    12.05,
+    14.85
+   ],
+   "tris": 35624
+  },
+  {
+   "id": "bld_bridge_rope_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 13,
+   "size": [
+    2.7,
+    2.57,
+    22.82
+   ],
+   "tris": 4228
+  },
+  {
+   "id": "bld_bridge_stone_arch_01",
+   "category": "building",
+   "ok": true,
+   "problems": [],
+   "warnings": [],
+   "ms": 21,
+   "size": [
+    6.2,
+    5.41,
+    22.01
+   ],
+   "tris": 3060
+  }
+ ]
+}

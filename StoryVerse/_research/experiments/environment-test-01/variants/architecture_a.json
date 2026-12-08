@@ -1,0 +1,3 @@
+[{"name":"bld_iter1","comp":"EnvSheet","scene":"arch_sheet","args":{"scaleChar":"dad","az":28,"el":12,"items":[
+{"id":"bld_victorian_school_01"},{"id":"bld_clapboard_farmhouse_01"},{"id":"bld_medieval_cottage_01"},{"id":"bld_castle_keep_01"},{"id":"bld_mediterranean_house_01"},{"id":"bld_factory_sawtooth_01"},{"id":"bld_modern_office_01"},{"id":"bld_mainstreet_diner_01"},{"id":"bld_ancient_temple_01"},{"id":"bld_red_barn_01"},{"id":"bld_east_asian_hall_01"},{"id":"bld_stone_chapel_01"},{"id":"bld_hospital_wing_01"},{"id":"bld_bridge_rope_01","az":60},{"id":"bld_bridge_stone_arch_01","az":60}]},
+"range":[0,14],"scale":"1/2","out":"review/architecture/iter"}]

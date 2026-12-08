@@ -1,0 +1,43 @@
+{
+ "id": "od_bride",
+ "name": "Bride Imogen",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "bride",
+ "body": "B06",
+ "head": "H07",
+ "height": 1.68,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_chignon",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_bridalveil"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_gown_trim_floral_scarf",
+  "colours": {
+   "c1": "#f7f5f0",
+   "c2": "#e8dcc8",
+   "c3": "#f2ead8",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_heels"
+ },
+ "accessories": [
+  {
+   "id": "AC_pearls"
+  },
+  {
+   "id": "AC_corsage"
+  }
+ ],
+ "expression": "tearful-smile",
+ "seed": 227
+}

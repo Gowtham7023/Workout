@@ -1,0 +1,29 @@
+{
+ "id": "proto_detective",
+ "name": "1940s detective",
+ "age": "adult",
+ "period": "1940s",
+ "profession": "detective",
+ "body": "B01",
+ "head": "H01",
+ "height": 1.76,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_quiff",
+  "colour": "dark_brown"
+ },
+ "hat": {
+  "id": "HT_fedora"
+ },
+ "facialHair": {
+  "id": "FH_moustache_classic",
+  "colour": "dark_brown"
+ },
+ "outfit": {
+  "id": "O_longcoat"
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "seed": 13
+}

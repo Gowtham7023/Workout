@@ -1,0 +1,40 @@
+{
+ "id": "sc_science_teacher",
+ "name": "Ms Okafor (science)",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "teacher",
+ "body": "B06",
+ "head": "H07",
+ "height": 1.68,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_twists",
+  "colour": "soft_black"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_safety"
+ },
+ "outfit": {
+  "id": "O_labcoat",
+  "colours": {
+   "c1": "#2f5a4a",
+   "c2": "#e8e2d0",
+   "c3": "#c8443c",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_loafers"
+ },
+ "accessories": [
+  {
+   "id": "AC_lanyard"
+  }
+ ],
+ "expression": "excited",
+ "seed": 107
+}

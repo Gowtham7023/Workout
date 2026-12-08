@@ -1,0 +1,40 @@
+{
+ "id": "jb_farmer",
+ "name": "Farmer Odette",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "farmer",
+ "body": "B06",
+ "head": "H11",
+ "height": 1.66,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_sidebraid",
+  "colour": "golden_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_straw"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_shirt_open_plaid_suspenders",
+  "colours": {
+   "c1": "#4a4e5a",
+   "c2": "#e0dcd2",
+   "c3": "#2f6db0",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_grassstem"
+  }
+ ],
+ "expression": "relieved",
+ "seed": 150
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hi_detective",
+ "name": "Inspector Hollis",
+ "story": "History",
+ "age": "adult",
+ "period": "victorian",
+ "profession": "detective",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.84,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "brown"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_deerstalker"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_trench_trim_plaid_badge",
+  "colours": {
+   "c1": "#8a7a5a",
+   "c2": "#5a4a3a",
+   "c3": "#e8d9b0",
+   "c4": "#3a3430"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketwatch"
+  }
+ ],
+ "expression": "suspicious",
+ "seed": 177
+}

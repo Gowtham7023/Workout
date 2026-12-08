@@ -1,0 +1,16 @@
+{
+ "id": "K2",
+ "name": "K2 soft round",
+ "body": "B06",
+ "head": "H02",
+ "height": 1.7,
+ "skin": "toon_white",
+ "outfit": {
+  "id": "O_blank"
+ },
+ "seed": 2,
+ "style": {
+  "outline": 0.056,
+  "limb": 0.09
+ }
+}

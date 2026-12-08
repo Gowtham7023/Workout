@@ -1,0 +1,43 @@
+{
+ "id": "jb_magician",
+ "name": "Magician Zanzibar",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "stage magician",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.82,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_slicked",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_dali",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_tophat"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_ringmaster",
+  "colours": {
+   "c1": "#8a1f2e",
+   "c2": "#e2b64a",
+   "c3": "#f2efe6",
+   "c4": "#2a1a2a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  }
+ ],
+ "expression": "smug",
+ "seed": 157
+}

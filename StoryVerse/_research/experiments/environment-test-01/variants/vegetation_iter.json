@@ -1,0 +1,2 @@
+[{"name": "seeds_oak", "comp": "EnvSheet", "scene": "veg_view", "args": {"items": [{"id": "tree_oak_broad", "seed": 1}, {"id": "tree_spruce", "seed": 2}, {"id": "tree_willow_weeping", "seed": 3}, {"id": "tree_palm_coconut", "seed": 4}, {"id": "tree_cypress_italian", "seed": 1}], "scaleChar": "dad", "dist": 24, "lookH": 4.6}, "range": [0, 4], "scale": "1/2", "out": "review/vegetation/iter"},
+ {"name": "meadow", "comp": "EnvScene", "scene": "veg_view", "args": {"mode": "meadow"}, "frames": [0], "scale": "1/2", "out": "review/vegetation/iter"}]

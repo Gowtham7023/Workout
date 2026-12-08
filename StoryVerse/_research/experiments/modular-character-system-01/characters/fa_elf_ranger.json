@@ -1,0 +1,40 @@
+{
+ "id": "fa_elf_ranger",
+ "name": "Ranger Sylvi",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "ranger",
+ "body": "B11",
+ "head": "H14",
+ "height": 1.74,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_sidebraid",
+  "colour": "platinum"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_circlet"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_trim_stripes_emblem",
+  "colours": {
+   "c1": "#2a4a6a",
+   "c2": "#e2b64a",
+   "c3": "#e6eef6",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_moccasins"
+ },
+ "accessories": [
+  {
+   "id": "AC_quiver"
+  }
+ ],
+ "expression": "focused",
+ "seed": 186
+}

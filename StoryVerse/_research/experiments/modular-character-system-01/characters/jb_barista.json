@@ -1,0 +1,41 @@
+{
+ "id": "jb_barista",
+ "name": "Barista Kai",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "barista",
+ "body": "B14",
+ "head": "H05",
+ "height": 1.76,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_topknot",
+  "colour": "dark_brown"
+ },
+ "facialHair": {
+  "id": "FH_hipster",
+  "colour": "dark_brown"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_apron_solid",
+  "colours": {
+   "c1": "#bc6c25",
+   "c2": "#fefae0",
+   "c3": "#283618",
+   "c4": "#dda15e"
+  }
+ },
+ "footwear": {
+  "id": "FW_chelsea"
+ },
+ "accessories": [
+  {
+   "id": "AC_earcuff"
+  }
+ ],
+ "expression": "smug",
+ "seed": 143
+}

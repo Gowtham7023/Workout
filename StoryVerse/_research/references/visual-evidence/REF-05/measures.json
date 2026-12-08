@@ -1,0 +1,423 @@
+{
+ "source": {
+  "source": "C:\\StoryVerse\\_research\\references\\videos\\REF-05.mp4",
+  "platform": "file",
+  "title": "REF-05"
+ },
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration": 65.258,
+  "vcodec": "h264",
+  "pix_fmt": "yuv420p",
+  "color": {
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "color_primaries": "bt709"
+  },
+  "bitrate_kbps": 4414,
+  "audio": true,
+  "audio_codec": "aac",
+  "audio_rate": 44100,
+  "audio_channels": 2,
+  "real_fps": 29.7
+ },
+ "shots": {
+  "count": 7,
+  "cuts": 6,
+  "cuts_per_min": 5.5,
+  "mean": 9.32,
+  "median": 3.93,
+  "p10": 0.55,
+  "p90": 22.71,
+  "min": 0.23,
+  "max": 32.37,
+  "under_1s_pct": 28.6,
+  "over_4s_pct": 42.9,
+  "by_quarter": [
+   {
+    "shots": 3,
+    "mean_len": 14.69
+   },
+   {
+    "shots": 0,
+    "mean_len": null
+   },
+   {
+    "shots": 2,
+    "mean_len": 10.1
+   },
+   {
+    "shots": 2,
+    "mean_len": 0.5
+   }
+  ],
+  "first_cut_at": 3.767,
+  "cuts_in_first_5s": 1,
+  "cut_types": {
+   "new": 4,
+   "transition": 2
+  },
+  "flashes": 0,
+  "punch_zooms": [],
+  "region_changes": {
+   "top_only": 1,
+   "bottom_only": 7
+  },
+  "histogram": {
+   "<0.5": 1,
+   "0.5-1": 1,
+   "1-2": 0,
+   "2-3": 0,
+   "3-5": 2,
+   "5-10": 1,
+   "10+": 2
+  },
+  "cuts_at_word_start_pct": 100.0,
+  "cuts_mid_word_pct": 0.0,
+  "cuts_in_pause_pct": 0.0
+ },
+ "shot_list": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 3.767,
+   "dur": 3.767,
+   "cut_in": "start",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 12,
+   "face_size": "medium close-up",
+   "face_cx": 0.56,
+   "ground": "#682C46",
+   "words": 12
+  },
+  {
+   "n": 2,
+   "start": 3.767,
+   "end": 11.7,
+   "dur": 7.933,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 3,
+   "face_size": "medium",
+   "face_cx": 0.61,
+   "ground": "#565B8C",
+   "words": 27
+  },
+  {
+   "n": 3,
+   "start": 11.7,
+   "end": 44.067,
+   "dur": 32.367,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 14,
+   "face_size": "medium close-up",
+   "face_cx": 0.51,
+   "ground": "#5C241D",
+   "words": 110
+  },
+  {
+   "n": 4,
+   "start": 44.067,
+   "end": 48.0,
+   "dur": 3.933,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 53,
+   "face_size": "medium close-up",
+   "face_cx": 0.36,
+   "ground": "#B98C6E",
+   "words": 14
+  },
+  {
+   "n": 5,
+   "start": 48.0,
+   "end": 64.267,
+   "dur": 16.267,
+   "cut_in": "transition",
+   "zoom_in": null,
+   "camera": "handheld push/pull",
+   "face_pct": 3,
+   "face_size": "medium close-up",
+   "face_cx": 0.6,
+   "ground": "#B27A60",
+   "words": 54
+  },
+  {
+   "n": 6,
+   "start": 64.267,
+   "end": 64.5,
+   "dur": 0.233,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "too short",
+   "face_pct": null,
+   "words": 1
+  },
+  {
+   "n": 7,
+   "start": 64.5,
+   "end": 65.258,
+   "dur": 0.758,
+   "cut_in": "new",
+   "zoom_in": null,
+   "camera": "snap zoom",
+   "face_pct": 0,
+   "ground": "#C0917A",
+   "words": 2
+  }
+ ],
+ "cuts": [
+  {
+   "t": 3.767,
+   "frame": 113,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.665,
+   "score": 0.815,
+   "flash": false
+  },
+  {
+   "t": 11.7,
+   "frame": 351,
+   "frames": 7,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.198,
+   "score": 0.474,
+   "flash": false
+  },
+  {
+   "t": 44.067,
+   "frame": 1322,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.689,
+   "score": 0.557,
+   "flash": false
+  },
+  {
+   "t": 48.0,
+   "frame": 1440,
+   "frames": 8,
+   "type": "transition",
+   "zoom": null,
+   "match": 0.3,
+   "score": 0.405,
+   "flash": false
+  },
+  {
+   "t": 64.267,
+   "frame": 1928,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.634,
+   "score": 0.828,
+   "flash": false
+  },
+  {
+   "t": 64.5,
+   "frame": 1935,
+   "frames": 1,
+   "type": "new",
+   "zoom": null,
+   "match": 0.565,
+   "score": 0.618,
+   "flash": false
+  }
+ ],
+ "camera": {
+  "time_share_pct": {
+   "handheld push/pull": 98.5,
+   "snap zoom": 1.2,
+   "too short": 0.4
+  },
+  "push_rate_median_pct_s": null,
+  "snap_zooms": 3,
+  "element_motion_median": 0.0576
+ },
+ "faces": {
+  "on_screen_pct": 11.9,
+  "size_median": "medium close-up",
+  "face_height_of_short_side": 0.246,
+  "sizes": {
+   "medium close-up": 21,
+   "medium": 5,
+   "wide": 3,
+   "close-up": 2
+  },
+  "centre_x_median": 0.516,
+  "eyeline_y_median": 0.42,
+  "two_plus_faces_pct": 1.5,
+  "position": {
+   "centre": 11,
+   "right": 10,
+   "left": 10
+  }
+ },
+ "colour": {
+  "palette": [
+   {
+    "hex": "#97736D",
+    "share": 0.182,
+    "lightness": 51.8,
+    "chroma": 16.0,
+    "role": "colour"
+   },
+   {
+    "hex": "#3F2C3E",
+    "share": 0.181,
+    "lightness": 20.9,
+    "chroma": 14.6,
+    "role": "colour"
+   },
+   {
+    "hex": "#763236",
+    "share": 0.137,
+    "lightness": 30.4,
+    "chroma": 32.9,
+    "role": "colour"
+   },
+   {
+    "hex": "#7C98D3",
+    "share": 0.135,
+    "lightness": 63.0,
+    "chroma": 33.4,
+    "role": "colour"
+   },
+   {
+    "hex": "#D3CBC7",
+    "share": 0.123,
+    "lightness": 82.2,
+    "chroma": 3.6,
+    "role": "neutral"
+   },
+   {
+    "hex": "#C54E2D",
+    "share": 0.096,
+    "lightness": 49.0,
+    "chroma": 62.7,
+    "role": "accent"
+   },
+   {
+    "hex": "#444197",
+    "share": 0.074,
+    "lightness": 32.3,
+    "chroma": 54.4,
+    "role": "accent"
+   },
+   {
+    "hex": "#E19A51",
+    "share": 0.073,
+    "lightness": 69.4,
+    "chroma": 52.1,
+    "role": "accent"
+   }
+  ],
+  "luma_mean": 0.438,
+  "luma_sd_between_frames": 0.102,
+  "black_level": 0.141,
+  "white_level": 0.793,
+  "saturation": 0.46,
+  "warmth": 0.105,
+  "dark_frames_pct": 6.9,
+  "light_frames_pct": 2.3,
+  "common_grounds": [
+   "#5C241D",
+   "#5C251D",
+   "#BD7234",
+   "#BF7234",
+   "#B27A60",
+   "#682C46"
+  ]
+ },
+ "text": null,
+ "speech": {
+  "language": "en",
+  "words": 220,
+  "first_word_at": 0.0,
+  "words_first_3s": 10,
+  "opening_words": "He saw it gaps into a railroad every 39 feet. You see, two companies are racing to build a railroad along a canyon so deep",
+  "wpm_while_talking": 206,
+  "wpm_overall": 202,
+  "wpm_span": 203,
+  "talk_coverage_pct": 98.3,
+  "wpm_by_tenth": [
+   202.0,
+   211.0,
+   202.0,
+   193.0,
+   221.0,
+   175.0,
+   211.0,
+   202.0,
+   211.0,
+   193.0
+  ],
+  "pauses_025": 7,
+  "pauses_per_min": 6.4,
+  "pause_median": 0.28,
+  "pause_p90": 0.32,
+  "pauses_over_07": 0,
+  "longest_pause": 0.32,
+  "sentences": 18,
+  "words_per_sentence": 12.2,
+  "questions": 1,
+  "you_per_100": 2.7,
+  "i_per_100": 0.5,
+  "we_per_100": 0.0,
+  "numbers": 1,
+  "low_confidence_words": 8
+ },
+ "loudness": {
+  "lufs": -14.1,
+  "lra": 3.2,
+  "true_peak": -2.2
+ },
+ "audio": {},
+ "sfx": null,
+ "voice": {
+  "low_63_200_vs_1k_db": 9.3,
+  "presence_2_5k_vs_1k_db": -0.4,
+  "air_5_8k_vs_1k_db": -1.3,
+  "centroid_hz": 589,
+  "crest_db": 9.3,
+  "note": "crest under ~10 dB = heavily compressed; low end above 0 dB = boomy/close mic"
+ },
+ "retention": null,
+ "text_events": [],
+ "files": {
+  "shot_boards": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\shots_01.jpg"
+  ],
+  "contact_sheets": [
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_01.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_02.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_03.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_04.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_05.jpg",
+   "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\sheet_06.jpg"
+  ],
+  "hook_sheet": "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\hook_5s.jpg",
+  "palette": "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\palette.jpg",
+  "text_crops": null,
+  "pacing_map": "C:\\StoryVerse\\_research\\references\\analysis\\REF-05\\img\\pacing_map.png"
+ },
+ "errors": [],
+ "settings": {
+  "frames_fps": 4,
+  "analysis": "160px every frame; 540x960 frames",
+  "whisper": "tiny",
+  "stems": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hi_pirate_captain",
+ "name": "Captain Morwenna",
+ "story": "History",
+ "age": "adult",
+ "period": "1700s",
+ "profession": "pirate captain",
+ "body": "B06",
+ "head": "H06",
+ "height": 1.72,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_longcurls",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_tricorne"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_piratecoat",
+  "colours": {
+   "c1": "#8a1f2e",
+   "c2": "#3a2a20",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_ridingboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_eyepatch"
+  },
+  {
+   "id": "AC_swordbelt"
+  },
+  {
+   "id": "AC_bighoops"
+  }
+ ],
+ "expression": "grin",
+ "seed": 170
+}

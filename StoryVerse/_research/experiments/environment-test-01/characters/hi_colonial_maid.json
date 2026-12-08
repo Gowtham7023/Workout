@@ -1,0 +1,36 @@
+{
+ "id": "hi_colonial_maid",
+ "name": "Maid Prudence",
+ "story": "History",
+ "age": "adult",
+ "period": "18th-century",
+ "profession": "housemaid",
+ "body": "B11",
+ "head": "H02",
+ "height": 1.6,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_bun",
+  "colour": "auburn"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_mobcap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_pinafore_solid",
+  "colours": {
+   "c1": "#6a5a48",
+   "c2": "#f2efe6",
+   "c3": "#8fb3e8",
+   "c4": "#c9a26a"
+  }
+ },
+ "footwear": {
+  "id": "FW_clogs"
+ },
+ "accessories": [],
+ "expression": "worried",
+ "seed": 172
+}

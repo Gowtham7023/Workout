@@ -1,0 +1,29 @@
+{
+ "id": "proto_builder",
+ "name": "Construction worker",
+ "age": "adult",
+ "period": "modern",
+ "profession": "builder",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.8,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_hardhat"
+ },
+ "outfit": {
+  "id": "O_overalls",
+  "colours": {
+   "c1": "#e07a2c",
+   "c2": "#5f7fa8"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "seed": 17
+}

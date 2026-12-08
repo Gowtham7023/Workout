@@ -1,0 +1,5 @@
+{
+  "base": {},
+  "S5_pcss6_cards":  {"pcss": true, "sunDeg": 6,  "cardProxy": true, "shadowSnap": true},
+  "S6_pcss10_cards": {"pcss": true, "sunDeg": 10, "cardProxy": true, "shadowSnap": true}
+}

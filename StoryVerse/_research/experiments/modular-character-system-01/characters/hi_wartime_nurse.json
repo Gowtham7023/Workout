@@ -1,0 +1,40 @@
+{
+ "id": "hi_wartime_nurse",
+ "name": "Nurse Ellie (1940s)",
+ "story": "History",
+ "age": "adult",
+ "period": "1940s",
+ "profession": "nurse",
+ "body": "B11",
+ "head": "H02",
+ "height": 1.62,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_victoryrolls",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_nurse"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_dress_solid",
+  "colours": {
+   "c1": "#5a7fa8",
+   "c2": "#f2efe6",
+   "c3": "#c0353a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_badge"
+  }
+ ],
+ "expression": "hopeful",
+ "seed": 181
+}

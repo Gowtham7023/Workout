@@ -1,0 +1,40 @@
+{
+ "id": "sp_cowgirl",
+ "name": "Rodeo rider Dolly",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "western",
+ "profession": "rodeo rider",
+ "body": "B06",
+ "head": "H07",
+ "height": 1.66,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_sidebraid",
+  "colour": "strawberry"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_cowboy"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_shirt_trim_gingham",
+  "colours": {
+   "c1": "#c0353a",
+   "c2": "#f2e6cc",
+   "c3": "#3a2a20",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_cowboy"
+ },
+ "accessories": [
+  {
+   "id": "AC_neckbandana"
+  }
+ ],
+ "expression": "grin",
+ "seed": 209
+}

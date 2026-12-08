@@ -1,0 +1,43 @@
+{
+ "id": "jb_mechanic",
+ "name": "Mechanic Big Al",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "mechanic",
+ "body": "B12",
+ "head": "H10",
+ "height": 1.88,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_mullet",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_bushy",
+  "colour": "brown"
+ },
+ "hat": {
+  "id": "HT_cap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_overalls_solid",
+  "colours": {
+   "c1": "#2f5a6a",
+   "c2": "#e8e2d0",
+   "c3": "#2e2a33",
+   "c4": "#f0a030"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_toolbelt"
+  }
+ ],
+ "expression": "grin",
+ "seed": 149
+}

@@ -1,0 +1,43 @@
+{
+ "id": "jb_scientist",
+ "name": "Professor Quill",
+ "story": "Modern jobs",
+ "age": "elder",
+ "period": "modern",
+ "profession": "scientist",
+ "body": "B13",
+ "head": "H13",
+ "height": 1.7,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_madscientist",
+  "colour": "white"
+ },
+ "facialHair": {
+  "id": "FH_droop",
+  "colour": "white"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_safety"
+ },
+ "outfit": {
+  "id": "O_labcoat",
+  "colours": {
+   "c1": "#6d597a",
+   "c2": "#eaac8b",
+   "c3": "#f2efe6",
+   "c4": "#e56b6f"
+  }
+ },
+ "footwear": {
+  "id": "FW_loafers"
+ },
+ "accessories": [
+  {
+   "id": "AC_pencilear"
+  }
+ ],
+ "expression": "excited",
+ "seed": 147
+}

@@ -1,0 +1,40 @@
+{
+ "id": "fa_unicorn_kid",
+ "name": "Unicorn fan Lulu",
+ "story": "Fantasy and sci-fi",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H09",
+ "height": 1.2,
+ "skin": "deep_brown",
+ "hair": {
+  "id": "HR_highpigtails",
+  "colour": "dyed_purple"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_unicorn"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_dress_trim_hearts_bowtie",
+  "colours": {
+   "c1": "#2f6a4f",
+   "c2": "#e2b64a",
+   "c3": "#f0ead8",
+   "c4": "#8a3a9a"
+  }
+ },
+ "footwear": {
+  "id": "FW_bunny"
+ },
+ "accessories": [
+  {
+   "id": "AC_heartsticker"
+  }
+ ],
+ "expression": "lovestruck",
+ "seed": 193
+}

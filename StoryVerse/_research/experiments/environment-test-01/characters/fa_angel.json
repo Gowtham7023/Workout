@@ -1,0 +1,36 @@
+{
+ "id": "fa_angel",
+ "name": "Angel Seraphine",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "guardian angel",
+ "body": "B11",
+ "head": "H09",
+ "height": 1.66,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_longwavy",
+  "colour": "golden_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_halo"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_solid",
+  "colours": {
+   "c1": "#f2efe6",
+   "c2": "#e2b64a",
+   "c3": "#e6eef6",
+   "c4": "#9fc8e8"
+  }
+ },
+ "footwear": {
+  "id": "FW_sandals"
+ },
+ "accessories": [],
+ "expression": "relieved",
+ "seed": 191
+}

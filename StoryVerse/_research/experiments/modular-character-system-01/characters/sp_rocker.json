@@ -1,0 +1,46 @@
+{
+ "id": "sp_rocker",
+ "name": "Rocker Slade",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "1980s",
+ "profession": "musician",
+ "body": "B14",
+ "head": "H08",
+ "height": 1.82,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_rocker",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_stubble",
+  "colour": "jet_black"
+ },
+ "hat": null,
+ "glasses": {
+  "id": "GL_sun"
+ },
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#e07a2a",
+   "c2": "#2f5a6a",
+   "c3": "#f2e6cc",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_choker"
+  },
+  {
+   "id": "AC_goldchain"
+  }
+ ],
+ "expression": "cheeky",
+ "seed": 213
+}

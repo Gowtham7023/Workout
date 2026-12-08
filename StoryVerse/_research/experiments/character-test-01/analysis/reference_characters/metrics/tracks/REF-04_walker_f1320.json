@@ -1,0 +1,15 @@
+{
+ "video": "REF-04",
+ "start": 1320,
+ "frames": 60,
+ "tracked": 60,
+ "head_w_px": 261.5,
+ "bob_pp_over_HW": 0.0825,
+ "sway_pp_over_HW": 0.0037,
+ "bob_period_frames": 17,
+ "bob_autocorr_peak": 0.248,
+ "head_w_range": [
+  226,
+  305
+ ]
+}

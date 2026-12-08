@@ -1,0 +1,15 @@
+{
+ "video": "V2",
+ "start": 545,
+ "frames": 30,
+ "tracked": 25,
+ "head_w_px": 176.0,
+ "bob_pp_over_HW": 0.0427,
+ "sway_pp_over_HW": 0.0693,
+ "bob_period_frames": 18,
+ "bob_autocorr_peak": 0.221,
+ "head_w_range": [
+  169,
+  178
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "wrong_mom",
+ "name": "Mom",
+ "story": "The Wrong School",
+ "age": "adult",
+ "body": "B06",
+ "head": "H02",
+ "height": 1.62,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_bun",
+  "colour": "soft_black"
+ },
+ "outfit": {
+  "id": "O_dress"
+ },
+ "footwear": {
+  "id": "FW_redshoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_scarf",
+   "colours": {
+    "c1": "#d9a441"
+   }
+  }
+ ],
+ "seed": 8
+}

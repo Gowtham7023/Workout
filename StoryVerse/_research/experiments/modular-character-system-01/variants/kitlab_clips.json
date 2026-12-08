@@ -1,0 +1,8 @@
+[ {"scene": "k_lineup", "design": "R1", "clip": true, "range": [0, 119]},
+  {"scene": "k_walk", "design": "R1", "clip": true, "range": [0, 179]},
+  {"scene": "k_turnjump", "design": "R1", "clip": true, "range": [0, 149]},
+  {"scene": "k_talk", "design": "R1", "clip": true, "range": [0, 209]},
+  {"scene": "k_object", "design": "R1", "clip": true, "range": [0, 239]},
+  {"scene": "k_door", "design": "R1", "clip": true, "range": [0, 179]},
+  {"scene": "k_sit", "design": "R1", "clip": true, "range": [0, 179]},
+  {"scene": "k_pushup", "design": "R1", "clip": true, "range": [0, 119]} ]

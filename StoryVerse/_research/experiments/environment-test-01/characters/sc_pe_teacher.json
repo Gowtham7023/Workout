@@ -1,0 +1,43 @@
+{
+ "id": "sc_pe_teacher",
+ "name": "Coach Brannigan",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "PE teacher",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.82,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "salt_pepper"
+ },
+ "facialHair": {
+  "id": "FH_horseshoe",
+  "colour": "salt_pepper"
+ },
+ "hat": {
+  "id": "HT_cap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_track_solid",
+  "colours": {
+   "c1": "#7a2f3a",
+   "c2": "#e8d9b0",
+   "c3": "#2f3a4a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_whistle"
+  }
+ ],
+ "expression": "stern",
+ "seed": 108
+}

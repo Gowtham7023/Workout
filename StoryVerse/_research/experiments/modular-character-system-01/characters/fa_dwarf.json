@@ -1,0 +1,43 @@
+{
+ "id": "fa_dwarf",
+ "name": "Dwarf Brokkr",
+ "story": "Fantasy and sci-fi",
+ "age": "adult",
+ "period": "fantasy",
+ "profession": "miner",
+ "body": "B15",
+ "head": "H04",
+ "height": 1.3,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_braids",
+  "colour": "copper"
+ },
+ "facialHair": {
+  "id": "FH_braided",
+  "colour": "copper"
+ },
+ "hat": {
+  "id": "HT_viking"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tunic_chestband",
+  "colours": {
+   "c1": "#8a2f5a",
+   "c2": "#f2d24b",
+   "c3": "#f6e8f0",
+   "c4": "#3fa7d6"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_toolbelt"
+  }
+ ],
+ "expression": "grin",
+ "seed": 187
+}

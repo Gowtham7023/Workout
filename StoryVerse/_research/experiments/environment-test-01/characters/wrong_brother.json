@@ -1,0 +1,27 @@
+{
+ "id": "wrong_brother",
+ "name": "Brother",
+ "story": "The Wrong School",
+ "age": "child",
+ "body": "B04",
+ "head": "H05",
+ "height": 1.4,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_spiky",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_beanie"
+ },
+ "outfit": {
+  "id": "O_hoodie"
+ },
+ "footwear": {
+  "id": "FW_sneakers",
+  "colours": {
+   "c1": "#4a3426"
+  }
+ },
+ "seed": 2
+}

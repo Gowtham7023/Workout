@@ -1,0 +1,41 @@
+{
+ "id": "nb_teen_sister",
+ "name": "Big sister Jo",
+ "story": "Family and neighbourhood",
+ "age": "teen",
+ "period": "modern",
+ "profession": "student",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.62,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_curtains",
+  "colour": "strawberry"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_ziphoodie_open_stripes_badge",
+  "colours": {
+   "c1": "#f2cc8f",
+   "c2": "#3d405b",
+   "c3": "#e07a5f",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_platforms"
+ },
+ "accessories": [
+  {
+   "id": "AC_studs"
+  },
+  {
+   "id": "AC_scrunchie"
+  }
+ ],
+ "expression": "annoyed",
+ "seed": 118
+}

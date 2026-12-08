@@ -1,0 +1,44 @@
+{
+ "id": "hi_knight",
+ "name": "Sir Aldric",
+ "story": "History",
+ "age": "adult",
+ "period": "medieval",
+ "profession": "knight",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.84,
+ "skin": "ivory",
+ "hair": {
+  "id": "HR_pageboy",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_shortbeard",
+  "colour": "brown"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_knight",
+  "colours": {
+   "c1": "#f2ead8",
+   "c2": "#b0283a",
+   "c3": "#f2ead8",
+   "c4": "#9aa3ad"
+  }
+ },
+ "footwear": {
+  "id": "FW_sabatons"
+ },
+ "accessories": [
+  {
+   "id": "AC_swordbelt"
+  },
+  {
+   "id": "AC_cape"
+  }
+ ],
+ "expression": "determined",
+ "seed": 163
+}

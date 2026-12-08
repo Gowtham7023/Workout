@@ -1,0 +1,41 @@
+{
+ "id": "jb_reporter",
+ "name": "Reporter Fitz",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "TV reporter",
+ "body": "B01",
+ "head": "H01",
+ "height": 1.76,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_pompadour",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_patchblazer_solid",
+  "colours": {
+   "c1": "#4a3a40",
+   "c2": "#ede6d8",
+   "c3": "#6a8a6a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_loafers"
+ },
+ "accessories": [
+  {
+   "id": "AC_lanyard"
+  },
+  {
+   "id": "AC_camera"
+  }
+ ],
+ "expression": "excited",
+ "seed": 153
+}

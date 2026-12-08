@@ -1,0 +1,34 @@
+{
+ "id": "proto_captain",
+ "name": "Sea captain (1700s)",
+ "age": "adult",
+ "period": "1700s",
+ "profession": "sea captain",
+ "body": "B05",
+ "head": "H06",
+ "height": 1.78,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_longcurls",
+  "colour": "soft_black"
+ },
+ "hat": {
+  "id": "HT_tricorne"
+ },
+ "facialHair": {
+  "id": "FH_fullbeard",
+  "colour": "soft_black"
+ },
+ "outfit": {
+  "id": "O_seacoat"
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_earring"
+  }
+ ],
+ "seed": 11
+}

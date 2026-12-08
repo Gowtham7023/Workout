@@ -1,0 +1,37 @@
+{
+ "id": "jb_waiter",
+ "name": "Waiter Anton",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "waiter",
+ "body": "B02",
+ "head": "H15",
+ "height": 1.84,
+ "skin": "very_fair",
+ "hair": {
+  "id": "HR_slicked",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_pencil",
+  "colour": "jet_black"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_waistcoat_plaid_bowtie",
+  "colours": {
+   "c1": "#2a2f3a",
+   "c2": "#f2efe6",
+   "c3": "#7a2f3a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [],
+ "expression": "skeptical",
+ "seed": 144
+}

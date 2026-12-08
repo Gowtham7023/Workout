@@ -1,0 +1,41 @@
+{
+ "id": "fa_sidekick",
+ "name": "Sidekick Pebble",
+ "story": "Fantasy and sci-fi",
+ "age": "teen",
+ "period": "modern",
+ "profession": "sidekick",
+ "body": "B04",
+ "head": "H05",
+ "height": 1.48,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_cowlick",
+  "colour": "honey"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_track_solid",
+  "colours": {
+   "c1": "#e0a030",
+   "c2": "#2f6a4f",
+   "c3": "#f2efe6",
+   "c4": "#c8443c"
+  }
+ },
+ "footwear": {
+  "id": "FW_hightops"
+ },
+ "accessories": [
+  {
+   "id": "AC_cape"
+  },
+  {
+   "id": "AC_dominomask"
+  }
+ ],
+ "expression": "excited",
+ "seed": 197
+}

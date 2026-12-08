@@ -1,0 +1,9 @@
+{
+  "base": {},
+  "B2_ao":       {"ao": 1.0, "aoGain": 3.6, "aoTint": [0.62, 0.56, 0.66]},
+  "C2_cloud":    {"cookie": 0.55, "cookieScale": 0.045},
+  "G1_look":     {"look": 1, "shadeNeutral": 1, "fogFarK": 1.6, "fogSat": 0.5},
+  "F1_face":     {"faceGrad": 1.6},
+  "P1_combined": {"pcss": true, "sunDeg": 6, "cardProxy": true, "shadowSnap": true, "ao": 1.0, "aoGain": 3.6, "aoTint": [0.62, 0.56, 0.66],
+                  "look": 1, "shadeNeutral": 1, "fogFarK": 1.6, "fogSat": 0.5}
+}

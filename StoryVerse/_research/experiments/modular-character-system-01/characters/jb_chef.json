@@ -1,0 +1,37 @@
+{
+ "id": "jb_chef",
+ "name": "Chef Marchetti",
+ "story": "Modern jobs",
+ "age": "adult",
+ "period": "modern",
+ "profession": "head chef",
+ "body": "B03",
+ "head": "H10",
+ "height": 1.74,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_slicked",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_imperial",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_chef"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_chefcoat_solid"
+ },
+ "footwear": {
+  "id": "FW_clogs"
+ },
+ "accessories": [
+  {
+   "id": "AC_neckbandana"
+  }
+ ],
+ "expression": "furious",
+ "seed": 142
+}

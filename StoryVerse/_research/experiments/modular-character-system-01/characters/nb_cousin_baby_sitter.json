@@ -1,0 +1,38 @@
+{
+ "id": "nb_cousin_baby_sitter",
+ "name": "Cousin Ana",
+ "story": "Family and neighbourhood",
+ "age": "teen",
+ "period": "modern",
+ "profession": "babysitter",
+ "body": "B06",
+ "head": "H02",
+ "height": 1.6,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_halfup",
+  "colour": "chestnut"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_longtee_trim_stripes_emblem",
+  "colours": {
+   "c1": "#bc6c25",
+   "c2": "#fefae0",
+   "c3": "#283618",
+   "c4": "#dda15e"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_hairclips"
+  }
+ ],
+ "expression": "tearful-smile",
+ "seed": 131
+}

@@ -1,0 +1,40 @@
+{
+ "id": "od_reindeer_kid",
+ "name": "Reindeer kid Ola",
+ "story": "Comedy, kids and odd ones",
+ "age": "child",
+ "period": "modern",
+ "profession": "student",
+ "body": "B04",
+ "head": "H14",
+ "height": 1.18,
+ "skin": "tan",
+ "hair": {
+  "id": "HR_fringe",
+  "colour": "golden_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_antlers"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_sweater_solid",
+  "colours": {
+   "c1": "#5f9ed6",
+   "c2": "#f2efe6",
+   "c3": "#2f4a7c",
+   "c4": "#f28f4b"
+  }
+ },
+ "footwear": {
+  "id": "FW_snowboots"
+ },
+ "accessories": [
+  {
+   "id": "AC_scarf"
+  }
+ ],
+ "expression": "giggle",
+ "seed": 225
+}

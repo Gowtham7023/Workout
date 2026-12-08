@@ -1,0 +1,40 @@
+{
+ "id": "jb_fisher",
+ "name": "Fisherman Ned",
+ "story": "Modern jobs",
+ "age": "elder",
+ "period": "modern",
+ "profession": "fisherman",
+ "body": "B03",
+ "head": "H04",
+ "height": 1.72,
+ "skin": "light_brown",
+ "hair": null,
+ "facialHair": {
+  "id": "FH_mountainman",
+  "colour": "grey"
+ },
+ "hat": {
+  "id": "HT_bucket"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_peacoat_solid",
+  "colours": {
+   "c1": "#4a4e5a",
+   "c2": "#e0dcd2",
+   "c3": "#2f6db0",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_wellies"
+ },
+ "accessories": [
+  {
+   "id": "AC_lifevest"
+  }
+ ],
+ "expression": "sleepy",
+ "seed": 151
+}

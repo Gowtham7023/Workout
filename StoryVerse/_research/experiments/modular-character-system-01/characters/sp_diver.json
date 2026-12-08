@@ -1,0 +1,36 @@
+{
+ "id": "sp_diver",
+ "name": "Diver Marisol",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "diver",
+ "body": "B11",
+ "head": "H09",
+ "height": 1.64,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_bob",
+  "colour": "dark_brown"
+ },
+ "facialHair": null,
+ "hat": null,
+ "glasses": {
+  "id": "GL_skigoggles"
+ },
+ "outfit": {
+  "id": "O_ziphoodie_trim_raglan",
+  "colours": {
+   "c1": "#e07a5f",
+   "c2": "#f4f1de",
+   "c3": "#3d405b",
+   "c4": "#81b29a"
+  }
+ },
+ "footwear": {
+  "id": "FW_flippers"
+ },
+ "accessories": [],
+ "expression": "curious",
+ "seed": 206
+}

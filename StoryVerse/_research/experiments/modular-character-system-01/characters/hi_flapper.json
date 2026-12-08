@@ -1,0 +1,40 @@
+{
+ "id": "hi_flapper",
+ "name": "Flapper Dottie",
+ "story": "History",
+ "age": "adult",
+ "period": "1920s",
+ "profession": "dancer",
+ "body": "B11",
+ "head": "H07",
+ "height": 1.62,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_fingerwave",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_flapper"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_dress_trim_stripes",
+  "colours": {
+   "c1": "#2a2a30",
+   "c2": "#e2b64a",
+   "c3": "#f2efe6",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_heels"
+ },
+ "accessories": [
+  {
+   "id": "AC_pearls"
+  }
+ ],
+ "expression": "delighted",
+ "seed": 178
+}

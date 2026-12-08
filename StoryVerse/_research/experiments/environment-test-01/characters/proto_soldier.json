@@ -1,0 +1,22 @@
+{
+ "id": "proto_soldier",
+ "name": "1940s soldier",
+ "age": "adult",
+ "period": "1940s",
+ "profession": "soldier",
+ "body": "B01",
+ "head": "H06",
+ "height": 1.75,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_buzz",
+  "colour": "golden_blond"
+ },
+ "outfit": {
+  "id": "O_uniform"
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "seed": 20
+}

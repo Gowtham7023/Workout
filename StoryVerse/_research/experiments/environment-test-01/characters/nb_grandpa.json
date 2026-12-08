@@ -1,0 +1,45 @@
+{
+ "id": "nb_grandpa",
+ "name": "Grandpa Olu",
+ "story": "Family and neighbourhood",
+ "age": "elder",
+ "period": "modern",
+ "profession": "retired",
+ "body": "B07",
+ "head": "H10",
+ "height": 1.68,
+ "skin": "medium_brown",
+ "hair": {
+  "id": "HR_combover",
+  "colour": "white"
+ },
+ "facialHair": {
+  "id": "FH_moustache_classic",
+  "colour": "white"
+ },
+ "hat": {
+  "id": "HT_flatcap"
+ },
+ "glasses": {
+  "id": "GL_round"
+ },
+ "outfit": {
+  "id": "O_sweater_trim_stripes_emblem",
+  "colours": {
+   "c1": "#9c6644",
+   "c2": "#ede0d4",
+   "c3": "#7f5539",
+   "c4": "#b08968"
+  }
+ },
+ "footwear": {
+  "id": "FW_slippers"
+ },
+ "accessories": [
+  {
+   "id": "AC_hearingaid"
+  }
+ ],
+ "expression": "smug",
+ "seed": 121
+}

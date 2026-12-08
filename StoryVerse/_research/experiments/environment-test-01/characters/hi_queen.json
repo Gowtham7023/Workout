@@ -1,0 +1,43 @@
+{
+ "id": "hi_queen",
+ "name": "Queen Matilde",
+ "story": "History",
+ "age": "adult",
+ "period": "16th-century",
+ "profession": "queen",
+ "body": "B06",
+ "head": "H08",
+ "height": 1.7,
+ "skin": "olive",
+ "hair": {
+  "id": "HR_victorian",
+  "colour": "copper"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_crown"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_royalgown",
+  "colours": {
+   "c1": "#7a2045",
+   "c2": "#e2b64a",
+   "c3": "#f2ead8",
+   "c4": "#2f6db0"
+  }
+ },
+ "footwear": {
+  "id": "FW_balletflats"
+ },
+ "accessories": [
+  {
+   "id": "AC_ruff"
+  },
+  {
+   "id": "AC_pearls"
+  }
+ ],
+ "expression": "smug",
+ "seed": 167
+}

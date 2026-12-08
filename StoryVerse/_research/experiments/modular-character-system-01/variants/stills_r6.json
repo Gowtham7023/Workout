@@ -1,0 +1,4 @@
+[ {"scene": "talk", "design": "S1", "frames": [60, 110, 200]},
+  {"scene": "object", "design": "S1", "frames": [100, 150]},
+  {"scene": "sit", "design": "S1", "frames": [200]},
+  {"scene": "door", "design": "S1", "frames": [190]} ]

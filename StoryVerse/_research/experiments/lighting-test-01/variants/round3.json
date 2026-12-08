@@ -1,0 +1,7 @@
+{
+  "base": {},
+  "S1_pcss4":        {"pcss": true, "sunDeg": 4},
+  "S2_pcss4_noise":  {"pcss": true, "sunDeg": 4, "pcssNoise": 1},
+  "S3_pcss8":        {"pcss": true, "sunDeg": 8},
+  "S4_pcss4_cards":  {"pcss": true, "sunDeg": 4, "cardProxy": true}
+}

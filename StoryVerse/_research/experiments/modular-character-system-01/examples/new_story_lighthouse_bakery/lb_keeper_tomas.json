@@ -1,0 +1,41 @@
+{
+ "id": "lb_keeper_tomas",
+ "name": "Lighthouse keeper Tomas",
+ "story": "The Lighthouse Bakery",
+ "age": "adult",
+ "period": "modern",
+ "profession": "lighthouse keeper",
+ "personality": "proud, gruff",
+ "body": "B03",
+ "head": "H06",
+ "height": 1.82,
+ "skin": "#8a5a3c:warm",
+ "hair": {
+  "id": "HR_locs",
+  "colour": "soft_black"
+ },
+ "facialHair": {
+  "id": "FH_fullbeard",
+  "colour": "soft_black"
+ },
+ "hat": {
+  "id": "HT_sailor"
+ },
+ "outfit": {
+  "id": "O_seacoat",
+  "colours": {
+   "c1": "#1f2a44",
+   "c2": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [
+  {
+   "id": "AC_scarf"
+  }
+ ],
+ "expression": "stern",
+ "seed": 902
+}

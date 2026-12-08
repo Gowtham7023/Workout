@@ -1,0 +1,40 @@
+{
+ "id": "nb_dog_walker",
+ "name": "Dog walker Priya",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "dog walker",
+ "body": "B11",
+ "head": "H05",
+ "height": 1.6,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_longwavy",
+  "colour": "jet_black"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_beanie"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_puffer_solid",
+  "colours": {
+   "c1": "#457b9d",
+   "c2": "#f1faee",
+   "c3": "#1d3557",
+   "c4": "#e63946"
+  }
+ },
+ "footwear": {
+  "id": "FW_hiking"
+ },
+ "accessories": [
+  {
+   "id": "AC_fannypack"
+  }
+ ],
+ "expression": "happy",
+ "seed": 124
+}

@@ -1,0 +1,7 @@
+[ {"name": "R2story", "comp": "SchoolShort", "props": {"cast9": {"design": "R2"}}, "frames": [450, 480, 870, 1000, 1180, 1300, 1375, 1395, 1500, 1760, 1875]},
+  {"name": "R1story", "comp": "SchoolShort", "props": {"cast9": {"design": "R1"}}, "frames": [450, 480, 870, 1000, 1180, 1300, 1500, 1760, 1875]},
+  {"name": "R2faces", "scene": "faces", "design": "R2", "frames": [10, 40, 110, 200]},
+  {"name": "R2talk", "scene": "talk", "design": "R2", "frames": [60, 110]},
+  {"name": "R2wide", "scene": "wide", "design": "R2", "frames": [60]},
+  {"name": "R2door", "scene": "door", "design": "R2", "frames": [80, 190]},
+  {"name": "R2turn", "scene": "turn", "design": "R2", "frames": [60, 150, 190]} ]

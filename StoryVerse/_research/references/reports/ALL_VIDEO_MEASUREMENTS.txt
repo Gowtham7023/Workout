@@ -1,0 +1,210 @@
+﻿
+========================================
+VIDEO: validation-v1
+========================================
+# Measurements: baseline-v1
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1440x2560 (9:16), 30.0 fps (real ~29.4), 69.5s |
+| Shots / cuts | 32 shots, 31 cuts, **26.8 cuts/min** |
+| Shot length | mean **2.17s**, median 1.88s, p10 1.14s, p90 3.25s, range 0.1-7.03s |
+| Short / long shots | 9.4% under 1s, 6.2% over 4s |
+| Shot length by quarter | Q1 1.46s (13), Q2 2.05s (8), Q3 3.24s (7), Q4 2.85s (4) |
+| Opening | first cut at 3.1s, 1 cuts in the first 5s |
+| Cut types | new 18, punch 3, transition 9, jump 1, 1 flash frames |
+| Punch-in scales | x1.38, x0.87, x1.58 |
+| Cuts vs speech | 48.4% on a word start (±0.12s), 9.7% mid-word, 41.9% in a pause or with no speech |
+| Camera (share of time) | push in 76.0%, handheld push/pull 19.8%, locked 2.1%, handheld 2.1%, too short 0.1% |
+| Zooms | push rate median 7.58%/s, 0 snap zooms inside shots |
+| Face | on screen 54.7%, typical medium close-up, centre x 0.506, eyeline y 0.458 (0 top, 1 bottom) |
+| Palette | `#D9DDD8` 27% `#BF7F33` 14% `#EAD098` 14% `#8A8A89` 11% `#5E9D1B` 9% `#5DA3D5` 9% |
+| Look | brightness 0.63, black 0.213, white 0.908, saturation 0.441, warmth +0.214, dark frames 0.0%, light frames 45.0% |
+| Speech | 214 words, **214 wpm while talking** (185 overall), talking 86.4% of the time, first word at 0.0s, 11 words in 3s |
+| Pace by tenth (wpm) | 173 199 173 224 164 173 199 181 181 181 |
+| Pauses | 20.7/min over 0.25s, median 0.43s, 1 over 0.7s, longest 0.76s |
+| Sentences | 22 sentences, 9.7 words each, 0 questions |
+| Address | you 0.0 / I 0.0 / we 0.0 per 100 words, 4 numbers |
+| Loudness | -15.3 LUFS integrated, LRA 3.2 LU, true peak -1.2 dBFS |
+| Under the voice | something plays under the pauses (bed or room tone) |
+| Voice tone | low +4.7 dB, presence -3.1 dB, air -7.2 dB re 1 kHz, crest 9.9 dB |
+
+
+
+========================================
+VIDEO: REF-01
+========================================
+# Measurements: REF-01
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1080x1920 (9:16), 30.0 fps (real ~29.3), 39.2s |
+| Shots / cuts | 9 shots, 8 cuts, **12.3 cuts/min** |
+| Shot length | mean **4.35s**, median 4.03s, p10 2.56s, p90 7.05s, range 1.63-8.33s |
+| Short / long shots | 0.0% under 1s, 55.6% over 4s |
+| Shot length by quarter | Q1 5.38s (2), Q2 4.98s (2), Q3 3.62s (3), Q4 3.78s (2) |
+| Opening | first cut at 4.033s, 1 cuts in the first 5s |
+| Cut types | transition 8 |
+| Cuts vs speech | 100.0% on a word start (±0.12s), 0.0% mid-word, 0.0% in a pause or with no speech |
+| Camera (share of time) | handheld push/pull 91.8%, snap zoom 8.2% |
+| Zooms | push rate median None%/s, 8 snap zooms inside shots |
+| Face | on screen 41.7%, typical medium close-up, centre x 0.502, eyeline y 0.329 (0 top, 1 bottom) |
+| Palette | `#151111` 26% `#371E15` 15% `#342F26` 14% `#67412C` 13% `#9D6B43` 10% `#668E9F` 8% |
+| Look | brightness 0.255, black 0.044, white 0.753, saturation 0.425, warmth +0.081, dark frames 62.2%, light frames 0.0% |
+| Speech | 145 words, **228 wpm while talking** (222 overall), talking 97.2% of the time, first word at 0.0s, 11 words in 3s |
+| Pace by tenth (wpm) | 215 245 230 215 230 230 199 184 230 245 |
+| Pauses | 6.1/min over 0.25s, median 0.3s, 0 over 0.7s, longest 0.36s |
+| Sentences | 10 sentences, 14.5 words each, 0 questions |
+| Address | you 9.7 / I 0.0 / we 0.0 per 100 words, 0 numbers |
+| Loudness | -15.6 LUFS integrated, LRA 3.5 LU, true peak -3.1 dBFS |
+| Voice tone | low +8.6 dB, presence -0.4 dB, air -0.2 dB re 1 kHz, crest 9.5 dB |
+
+
+
+========================================
+VIDEO: REF-02
+========================================
+# Measurements: REF-02
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1080x1920 (9:16), 30.0 fps (real ~29.9), 64.7s |
+| Shots / cuts | 21 shots, 20 cuts, **18.6 cuts/min** |
+| Shot length | mean **3.08s**, median 1.33s, p10 0.23s, p90 6.87s, range 0.1-16.5s |
+| Short / long shots | 33.3% under 1s, 23.8% over 4s |
+| Shot length by quarter | Q1 6.27s (3), Q2 2.96s (6), Q3 1.68s (8), Q4 3.67s (4) |
+| Opening | first cut at 1.333s, 2 cuts in the first 5s |
+| Cut types | jump 10, new 4, transition 4, punch 2 |
+| Punch-in scales | x0.93, x0.92 |
+| Cuts vs speech | 90.0% on a word start (±0.12s), 5.0% mid-word, 5.0% in a pause or with no speech |
+| Camera (share of time) | handheld push/pull 86.3%, push in 4.6%, snap zoom 4.0%, pan/slide 2.0%, too short 1.6%, handheld 1.5% |
+| Zooms | push rate median 4.92%/s, 11 snap zooms inside shots |
+| Face | on screen 6.6%, typical wide, centre x 0.603, eyeline y 0.345 (0 top, 1 bottom) |
+| Palette | `#303FBB` 32% `#E2AC54` 13% `#312024` 12% `#7F4B30` 12% `#D6D9D7` 11% `#343261` 9% |
+| Look | brightness 0.395, black 0.083, white 0.932, saturation 0.588, warmth -0.001, dark frames 5.8%, light frames 3.9% |
+| Speech | 247 words, **235 wpm while talking** (229 overall), talking 97.5% of the time, first word at 0.0s, 12 words in 3s |
+| Pace by tenth (wpm) | 232 251 223 251 223 232 204 213 251 213 |
+| Pauses | 5.6/min over 0.25s, median 0.33s, 0 over 0.7s, longest 0.4s |
+| Sentences | 14 sentences, 17.6 words each, 1 questions |
+| Address | you 1.2 / I 0.0 / we 0.4 per 100 words, 1 numbers |
+| Loudness | -14.0 LUFS integrated, LRA 2.4 LU, true peak -2.1 dBFS |
+| Voice tone | low +9.2 dB, presence -0.7 dB, air -1.5 dB re 1 kHz, crest 9.2 dB |
+
+
+
+========================================
+VIDEO: REF-03
+========================================
+# Measurements: REF-03
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1080x1920 (9:16), 30.0 fps (real ~29.8), 60.6s |
+| Shots / cuts | 23 shots, 22 cuts, **21.8 cuts/min** |
+| Shot length | mean **2.63s**, median 2.4s, p10 0.78s, p90 4.79s, range 0.1-6.49s |
+| Short / long shots | 21.7% under 1s, 26.1% over 4s |
+| Shot length by quarter | Q1 2.02s (8), Q2 2.16s (8), Q3 3.56s (4), Q4 4.31s (3) |
+| Opening | first cut at 0.167s, 5 cuts in the first 5s |
+| Cut types | transition 16, new 4, jump 1, punch 1 |
+| Punch-in scales | x0.90 |
+| Cuts vs speech | 86.4% on a word start (±0.12s), 9.1% mid-word, 4.5% in a pause or with no speech |
+| Split-layout changes | top half alone 0x, bottom half alone 4x |
+| Camera (share of time) | handheld push/pull 83.1%, snap zoom 9.1%, push in 6.1%, untracked 1.3%, too short 0.4% |
+| Zooms | push rate median 15.73%/s, 15 snap zooms inside shots |
+| Face | on screen 13.6%, typical medium, centre x 0.568, eyeline y 0.448 (0 top, 1 bottom) |
+| Palette | `#DCD2CD` 22% `#8792B5` 18% `#4554A0` 12% `#2238B5` 12% `#72AE83` 12% `#383241` 11% |
+| Look | brightness 0.52, black 0.147, white 0.812, saturation 0.388, warmth -0.129, dark frames 0.4%, light frames 14.5% |
+| Speech | 224 words, **231 wpm while talking** (222 overall), talking 96.1% of the time, first word at 0.0s, 10 words in 3s |
+| Pace by tenth (wpm) | 198 238 218 188 218 277 257 218 218 188 |
+| Pauses | 6.9/min over 0.25s, median 0.32s, 0 over 0.7s, longest 0.46s |
+| Sentences | 17 sentences, 13.2 words each, 1 questions |
+| Address | you 8.9 / I 0.4 / we 0.0 per 100 words, 1 numbers |
+| Loudness | -14.1 LUFS integrated, LRA 1.8 LU, true peak -2.1 dBFS |
+| Voice tone | low +9.4 dB, presence -1.0 dB, air -1.5 dB re 1 kHz, crest 9.1 dB |
+
+
+
+========================================
+VIDEO: REF-04
+========================================
+# Measurements: REF-04
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1080x1920 (9:16), 30.0 fps (real ~29.4), 64.9s |
+| Shots / cuts | 18 shots, 17 cuts, **15.7 cuts/min** |
+| Shot length | mean **3.61s**, median 2.17s, p10 0.76s, p90 8.23s, range 0.37-13.0s |
+| Short / long shots | 22.2% under 1s, 27.8% over 4s |
+| Shot length by quarter | Q1 2.98s (6), Q2 3.82s (4), Q3 3.7s (6), Q4 4.78s (2) |
+| Opening | first cut at 0.867s, 5 cuts in the first 5s |
+| Cut types | transition 13, new 2, jump 2 |
+| Cuts vs speech | 94.1% on a word start (±0.12s), 5.9% mid-word, 0.0% in a pause or with no speech |
+| Camera (share of time) | handheld push/pull 76.4%, push in 13.1%, pull out 9.1%, too short 1.3% |
+| Zooms | push rate median 5.99%/s, 0 snap zooms inside shots |
+| Face | on screen 8.9%, typical wide, centre x 0.528, eyeline y 0.509 (0 top, 1 bottom) |
+| Palette | `#3C2E3C` 20% `#73605F` 18% `#987955` 14% `#E7B381` 13% `#514D85` 12% `#C0BCC0` 10% |
+| Look | brightness 0.43, black 0.149, white 0.809, saturation 0.389, warmth +0.126, dark frames 0.4%, light frames 3.9% |
+| Speech | 235 words, **220 wpm while talking** (217 overall), talking 98.8% of the time, first word at 0.0s, 13 words in 3s |
+| Pace by tenth (wpm) | 213 203 240 213 240 194 222 231 203 213 |
+| Pauses | 10.2/min over 0.25s, median 0.26s, 0 over 0.7s, longest 0.38s |
+| Sentences | 21 sentences, 11.2 words each, 1 questions |
+| Address | you 0.9 / I 0.0 / we 0.0 per 100 words, 0 numbers |
+| Loudness | -14.1 LUFS integrated, LRA 2.1 LU, true peak -2.2 dBFS |
+| Voice tone | low +8.6 dB, presence -2.0 dB, air -3.0 dB re 1 kHz, crest 9.0 dB |
+
+
+
+========================================
+VIDEO: REF-05
+========================================
+# Measurements: REF-05
+
+file ·  · views None · likes None · comments None
+
+## Hard numbers
+
+| Metric | Measured |
+|---|---|
+| Format | 1080x1920 (9:16), 30.0 fps (real ~29.7), 65.3s |
+| Shots / cuts | 7 shots, 6 cuts, **5.5 cuts/min** |
+| Shot length | mean **9.32s**, median 3.93s, p10 0.55s, p90 22.71s, range 0.23-32.37s |
+| Short / long shots | 28.6% under 1s, 42.9% over 4s |
+| Shot length by quarter | Q1 14.69s (3), Q2 Nones (0), Q3 10.1s (2), Q4 0.5s (2) |
+| Opening | first cut at 3.767s, 1 cuts in the first 5s |
+| Cut types | new 4, transition 2 |
+| Cuts vs speech | 100.0% on a word start (±0.12s), 0.0% mid-word, 0.0% in a pause or with no speech |
+| Split-layout changes | top half alone 1x, bottom half alone 7x |
+| Camera (share of time) | handheld push/pull 98.5%, snap zoom 1.2%, too short 0.4% |
+| Zooms | push rate median None%/s, 3 snap zooms inside shots |
+| Face | on screen 11.9%, typical medium close-up, centre x 0.516, eyeline y 0.42 (0 top, 1 bottom) |
+| Palette | `#97736D` 18% `#3F2C3E` 18% `#763236` 14% `#7C98D3` 14% `#D3CBC7` 12% `#C54E2D` 10% |
+| Look | brightness 0.438, black 0.141, white 0.793, saturation 0.46, warmth +0.105, dark frames 6.9%, light frames 2.3% |
+| Speech | 220 words, **206 wpm while talking** (202 overall), talking 98.3% of the time, first word at 0.0s, 10 words in 3s |
+| Pace by tenth (wpm) | 202 211 202 193 221 175 211 202 211 193 |
+| Pauses | 6.4/min over 0.25s, median 0.28s, 0 over 0.7s, longest 0.32s |
+| Sentences | 18 sentences, 12.2 words each, 1 questions |
+| Address | you 2.7 / I 0.5 / we 0.0 per 100 words, 1 numbers |
+| Loudness | -14.1 LUFS integrated, LRA 3.2 LU, true peak -2.2 dBFS |
+| Voice tone | low +9.3 dB, presence -0.4 dB, air -1.3 dB re 1 kHz, crest 9.3 dB |
+
+

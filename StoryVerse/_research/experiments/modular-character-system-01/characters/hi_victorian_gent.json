@@ -1,0 +1,45 @@
+{
+ "id": "hi_victorian_gent",
+ "name": "Mr Blackwood",
+ "story": "History",
+ "age": "adult",
+ "period": "victorian",
+ "profession": "banker",
+ "body": "B02",
+ "head": "H08",
+ "height": 1.86,
+ "skin": "beige",
+ "hair": {
+  "id": "HR_sidepart",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_friendlychops",
+  "colour": "jet_black"
+ },
+ "hat": {
+  "id": "HT_tophat"
+ },
+ "glasses": {
+  "id": "GL_monocle"
+ },
+ "outfit": {
+  "id": "O_waistcoat_trim_pinstripe_tie",
+  "colours": {
+   "c1": "#2e2a33",
+   "c2": "#e8e2d4",
+   "c3": "#6a2a3a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_shoes"
+ },
+ "accessories": [
+  {
+   "id": "AC_pocketwatch"
+  }
+ ],
+ "expression": "stern",
+ "seed": 175
+}

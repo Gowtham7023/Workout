@@ -1,0 +1,38 @@
+{
+ "id": "sp_skier",
+ "name": "Skier Annika",
+ "story": "Sports, hobbies and around the world",
+ "age": "adult",
+ "period": "modern",
+ "profession": "ski instructor",
+ "body": "B11",
+ "head": "H03",
+ "height": 1.68,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_braids",
+  "colour": "ash_blond"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_chullo"
+ },
+ "glasses": {
+  "id": "GL_skigoggles"
+ },
+ "outfit": {
+  "id": "O_puffer_open_chestband",
+  "colours": {
+   "c1": "#9c6644",
+   "c2": "#ede0d4",
+   "c3": "#7f5539",
+   "c4": "#b08968"
+  }
+ },
+ "footwear": {
+  "id": "FW_skiboots"
+ },
+ "accessories": [],
+ "expression": "delighted",
+ "seed": 202
+}

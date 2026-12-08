@@ -1,0 +1,6 @@
+[ {"name": "R1story", "comp": "SchoolShort", "props": {"cast9": {"design": "R1"}}, "frames": [60, 450, 480, 545, 870, 1000, 1180, 1300, 1500, 1760, 1875]},
+  {"scene": "talk", "design": "R1", "frames": [110]},
+  {"scene": "object", "design": "R1", "frames": [100]},
+  {"scene": "faces", "design": "R1", "frames": [40]},
+  {"scene": "wide", "design": "R1", "frames": [60]},
+  {"scene": "walk", "design": "R1", "frames": [75]} ]

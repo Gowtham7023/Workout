@@ -1,0 +1,37 @@
+{
+ "id": "hi_rockabilly",
+ "name": "Rockabilly Vince",
+ "story": "History",
+ "age": "adult",
+ "period": "1950s",
+ "profession": "mechanic",
+ "body": "B14",
+ "head": "H01",
+ "height": 1.8,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_ducktail",
+  "colour": "jet_black"
+ },
+ "facialHair": {
+  "id": "FH_longsideburns",
+  "colour": "jet_black"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_tee_solid",
+  "colours": {
+   "c1": "#6a4a2e",
+   "c2": "#e8d4b0",
+   "c3": "#2e2a33",
+   "c4": "#c0353a"
+  }
+ },
+ "footwear": {
+  "id": "FW_boots"
+ },
+ "accessories": [],
+ "expression": "smirk",
+ "seed": 183
+}

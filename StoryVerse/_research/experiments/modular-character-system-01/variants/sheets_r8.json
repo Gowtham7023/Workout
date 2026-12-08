@@ -1,0 +1,5 @@
+[ {"name": "r8_compare_jen", "sheet": {"kind": "compare", "designs": ["R1", "S1"], "cast": "jen", "title": "R1 reference style (round 8) | S1 (previous)"}},
+  {"name": "r8_R1_jen_turn", "sheet": {"kind": "turn", "design": "R1", "cast": "jen"}},
+  {"name": "r8_R1_cast", "sheet": {"kind": "cast", "design": "R1", "casts": ["jen","bro","uncle","head","roomie","dad","mom","teen","j93","p1","p2","tough0","tough1","tough2","tough3","tough4","girl0","girl1","girl2"]}},
+  {"name": "r8_R1_jen_faces", "sheet": {"kind": "faces", "design": "R1", "cast": "jen"}},
+  {"name": "r8_R1_jen_poses", "sheet": {"kind": "poses", "design": "R1", "cast": "jen"}} ]

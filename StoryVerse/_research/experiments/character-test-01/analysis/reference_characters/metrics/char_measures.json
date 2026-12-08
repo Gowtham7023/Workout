@@ -1,0 +1,3305 @@
+[
+ {
+  "id": "R1_f00090_boy_smirk",
+  "ref": "REF-01",
+  "frame": "..\\frames\\REF-01_f00090.png",
+  "view": "front",
+  "kind": "upper",
+  "notes": "",
+  "face_bbox": [
+   320,
+   593,
+   769,
+   967
+  ],
+  "head_bbox": [
+   320,
+   488,
+   769,
+   967
+  ],
+  "head_w": 450,
+  "head_h": 480,
+  "face_w": 450,
+  "face_h": 375,
+  "head_aspect_h_over_w": 1.067,
+  "face_features": [
+   {
+    "bbox": [
+     459,
+     812,
+     623,
+     862
+    ],
+    "w": 165,
+    "h": 51,
+    "area": 4752,
+    "w_over_HW": 0.367,
+    "h_over_HW": 0.113,
+    "cy_rel": 0.727
+   },
+   {
+    "bbox": [
+     556,
+     609,
+     643,
+     634
+    ],
+    "w": 88,
+    "h": 26,
+    "area": 1539,
+    "w_over_HW": 0.196,
+    "h_over_HW": 0.058,
+    "cy_rel": 0.278
+   },
+   {
+    "bbox": [
+     428,
+     727,
+     516,
+     743
+    ],
+    "w": 89,
+    "h": 17,
+    "area": 1402,
+    "w_over_HW": 0.198,
+    "h_over_HW": 0.038,
+    "cy_rel": 0.515
+   },
+   {
+    "bbox": [
+     563,
+     726,
+     650,
+     742
+    ],
+    "w": 88,
+    "h": 17,
+    "area": 1385,
+    "w_over_HW": 0.196,
+    "h_over_HW": 0.038,
+    "cy_rel": 0.512
+   }
+  ],
+  "torso_fill_bbox": [
+   383,
+   972,
+   694,
+   1350
+  ],
+  "torso_fill_shoulder_w": 269,
+  "torso_bbox": [
+   383,
+   972,
+   694,
+   1350
+  ],
+  "torso_w_max": 312,
+  "torso_h": 379,
+  "torso_wmax_over_HW": 0.693,
+  "torso_h_over_HW": 0.842,
+  "shoulder_w": 269,
+  "shoulder_over_HW": 0.598,
+  "torso_bottom_y": 1350,
+  "limbs": [],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 0,
+  "outline_px": null,
+  "outline_over_HW": null,
+  "overlay": "overlays\\R1_f00090_boy_smirk.jpg"
+ },
+ {
+  "id": "R1_f00270_boy",
+  "ref": "REF-01",
+  "frame": "..\\frames\\REF-01_f00270.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "dark scene; legs end in rounded tips, no shoes; right-leg profile dropped (leg merges with dark floor ring, 52 px reading invalid)",
+  "face_bbox": [
+   340,
+   446,
+   754,
+   770
+  ],
+  "head_bbox": [
+   340,
+   347,
+   754,
+   770
+  ],
+  "head_w": 415,
+  "head_h": 424,
+  "face_w": 415,
+  "face_h": 325,
+  "head_aspect_h_over_w": 1.022,
+  "face_features": [
+   {
+    "bbox": [
+     436,
+     522,
+     651,
+     722
+    ],
+    "w": 216,
+    "h": 201,
+    "area": 31318,
+    "w_over_HW": 0.52,
+    "h_over_HW": 0.484,
+    "cy_rel": 0.649
+   },
+   {
+    "bbox": [
+     551,
+     479,
+     631,
+     511
+    ],
+    "w": 81,
+    "h": 33,
+    "area": 1296,
+    "w_over_HW": 0.195,
+    "h_over_HW": 0.08,
+    "cy_rel": 0.349
+   },
+   {
+    "bbox": [
+     443,
+     466,
+     523,
+     494
+    ],
+    "w": 81,
+    "h": 29,
+    "area": 1281,
+    "w_over_HW": 0.195,
+    "h_over_HW": 0.07,
+    "cy_rel": 0.314
+   }
+  ],
+  "torso_fill_bbox": [
+   404,
+   776,
+   685,
+   1180
+  ],
+  "torso_fill_shoulder_w": 244,
+  "torso_bbox": [
+   404,
+   776,
+   685,
+   1180
+  ],
+  "torso_w_max": 282,
+  "torso_h": 405,
+  "torso_wmax_over_HW": 0.68,
+  "torso_h_over_HW": 0.976,
+  "shoulder_w": 244,
+  "shoulder_over_HW": 0.588,
+  "torso_bottom_y": 1180,
+  "total_h": 1374,
+  "head_to_height": 0.309,
+  "heads_tall": 3.24,
+  "leg_len": 540,
+  "leg_over_TH": 0.393,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     385,
+     1500
+    ],
+    "px": 27,
+    "over_HW": 0.0651,
+    "min_lum": 35,
+    "bg_lum": 147
+   }
+  ],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 0,
+  "outline_px": null,
+  "outline_over_HW": null,
+  "overlay": "overlays\\R1_f00270_boy.jpg"
+ },
+ {
+  "id": "R1_f00570_boy_face",
+  "ref": "REF-01",
+  "frame": "..\\frames\\REF-01_f00570.png",
+  "view": "front",
+  "kind": "face",
+  "notes": "",
+  "face_bbox": [
+   253,
+   739,
+   847,
+   1177
+  ],
+  "head_bbox": [
+   253,
+   560,
+   847,
+   1177
+  ],
+  "head_w": 595,
+  "head_h": 618,
+  "face_w": 595,
+  "face_h": 439,
+  "head_aspect_h_over_w": 1.039,
+  "face_features": [
+   {
+    "bbox": [
+     515,
+     811,
+     663,
+     959
+    ],
+    "w": 149,
+    "h": 149,
+    "area": 17572,
+    "w_over_HW": 0.25,
+    "h_over_HW": 0.25,
+    "cy_rel": 0.526
+   },
+   {
+    "bbox": [
+     370,
+     822,
+     509,
+     961
+    ],
+    "w": 140,
+    "h": 140,
+    "area": 15347,
+    "w_over_HW": 0.235,
+    "h_over_HW": 0.235,
+    "cy_rel": 0.536
+   },
+   {
+    "bbox": [
+     439,
+     986,
+     607,
+     1050
+    ],
+    "w": 169,
+    "h": 65,
+    "area": 4302,
+    "w_over_HW": 0.284,
+    "h_over_HW": 0.109,
+    "cy_rel": 0.741
+   }
+  ],
+  "torso_fill_bbox": [
+   395,
+   1379,
+   691,
+   1710
+  ],
+  "torso_fill_shoulder_w": 275,
+  "torso_bbox": [
+   395,
+   1379,
+   691,
+   1710
+  ],
+  "torso_w_max": 297,
+  "torso_h": 332,
+  "torso_wmax_over_HW": 0.499,
+  "torso_h_over_HW": 0.558,
+  "shoulder_w": 275,
+  "shoulder_over_HW": 0.462,
+  "torso_bottom_y": 1710,
+  "limbs": [],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 0,
+  "outline_px": null,
+  "outline_over_HW": null,
+  "overlay": "overlays\\R1_f00570_boy_face.jpg"
+ },
+ {
+  "id": "R1_f01140_boy_grin",
+  "ref": "REF-01",
+  "frame": "..\\frames\\REF-01_f01140.png",
+  "view": "front",
+  "kind": "upper",
+  "notes": "",
+  "face_bbox": [
+   173,
+   519,
+   654,
+   907
+  ],
+  "head_bbox": [
+   173,
+   410,
+   654,
+   907
+  ],
+  "head_w": 482,
+  "head_h": 498,
+  "face_w": 482,
+  "face_h": 389,
+  "head_aspect_h_over_w": 1.033,
+  "face_features": [
+   {
+    "bbox": [
+     299,
+     741,
+     518,
+     811
+    ],
+    "w": 220,
+    "h": 71,
+    "area": 8665,
+    "w_over_HW": 0.456,
+    "h_over_HW": 0.147,
+    "cy_rel": 0.735
+   },
+   {
+    "bbox": [
+     314,
+     630,
+     363,
+     699
+    ],
+    "w": 50,
+    "h": 70,
+    "area": 2784,
+    "w_over_HW": 0.104,
+    "h_over_HW": 0.145,
+    "cy_rel": 0.511
+   },
+   {
+    "bbox": [
+     458,
+     637,
+     508,
+     706
+    ],
+    "w": 51,
+    "h": 70,
+    "area": 2780,
+    "w_over_HW": 0.106,
+    "h_over_HW": 0.145,
+    "cy_rel": 0.525
+   },
+   {
+    "bbox": [
+     436,
+     554,
+     530,
+     586
+    ],
+    "w": 95,
+    "h": 33,
+    "area": 1742,
+    "w_over_HW": 0.197,
+    "h_over_HW": 0.068,
+    "cy_rel": 0.321
+   },
+   {
+    "bbox": [
+     305,
+     548,
+     399,
+     576
+    ],
+    "w": 95,
+    "h": 29,
+    "area": 1740,
+    "w_over_HW": 0.197,
+    "h_over_HW": 0.06,
+    "cy_rel": 0.305
+   }
+  ],
+  "torso_fill_bbox": [
+   245,
+   916,
+   571,
+   1359
+  ],
+  "torso_fill_shoulder_w": 289,
+  "torso_bbox": [
+   245,
+   916,
+   571,
+   1359
+  ],
+  "torso_w_max": 327,
+  "torso_h": 444,
+  "torso_wmax_over_HW": 0.678,
+  "torso_h_over_HW": 0.921,
+  "shoulder_w": 289,
+  "shoulder_over_HW": 0.6,
+  "torso_bottom_y": 1359,
+  "limbs": [],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 0,
+  "outline_px": null,
+  "outline_over_HW": null,
+  "overlay": "overlays\\R1_f01140_boy_grin.jpg"
+ },
+ {
+  "id": "R2_f00510_chef",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00510.png",
+  "view": "front",
+  "kind": "upper",
+  "notes": "",
+  "face_bbox": [
+   430,
+   747,
+   691,
+   945
+  ],
+  "head_bbox": [
+   430,
+   747,
+   691,
+   945
+  ],
+  "head_w": 262,
+  "head_h": 262,
+  "face_w": 262,
+  "face_h": 199,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   414,
+   475,
+   722,
+   600
+  ],
+  "hat_h_over_HW": 0.481,
+  "hat_w_over_HW": 1.179,
+  "face_features": [
+   {
+    "bbox": [
+     511,
+     809,
+     562,
+     843
+    ],
+    "w": 52,
+    "h": 35,
+    "area": 1018,
+    "w_over_HW": 0.198,
+    "h_over_HW": 0.134,
+    "cy_rel": 0.302
+   },
+   {
+    "bbox": [
+     580,
+     812,
+     630,
+     844
+    ],
+    "w": 51,
+    "h": 33,
+    "area": 959,
+    "w_over_HW": 0.195,
+    "h_over_HW": 0.126,
+    "cy_rel": 0.309
+   },
+   {
+    "bbox": [
+     517,
+     775,
+     564,
+     788
+    ],
+    "w": 48,
+    "h": 14,
+    "area": 475,
+    "w_over_HW": 0.183,
+    "h_over_HW": 0.053,
+    "cy_rel": 0.132
+   },
+   {
+    "bbox": [
+     580,
+     770,
+     626,
+     782
+    ],
+    "w": 47,
+    "h": 13,
+    "area": 448,
+    "w_over_HW": 0.179,
+    "h_over_HW": 0.05,
+    "cy_rel": 0.111
+   },
+   {
+    "bbox": [
+     556,
+     866,
+     581,
+     878
+    ],
+    "w": 26,
+    "h": 13,
+    "area": 237,
+    "w_over_HW": 0.099,
+    "h_over_HW": 0.05,
+    "cy_rel": 0.477
+   }
+  ],
+  "torso_fill_bbox": [
+   468,
+   982,
+   628,
+   1196
+  ],
+  "torso_fill_shoulder_w": 113,
+  "torso_bbox": [
+   449,
+   945,
+   648,
+   1190
+  ],
+  "torso_w_max": 200,
+  "torso_h": 246,
+  "torso_wmax_over_HW": 0.763,
+  "torso_h_over_HW": 0.939,
+  "torso_bottom_y": 1190,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     515,
+     1260
+    ],
+    "px": 16,
+    "over_HW": 0.0611,
+    "min_lum": 28,
+    "bg_lum": 157
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     585,
+     1260
+    ],
+    "px": 17,
+    "over_HW": 0.0649,
+    "min_lum": 28,
+    "bg_lum": 156
+   }
+  ],
+  "outline_px_head": [
+   17,
+   21,
+   79,
+   22,
+   41,
+   14,
+   10,
+   9,
+   7,
+   7,
+   14,
+   9,
+   8,
+   9,
+   14,
+   15
+  ],
+  "outline_valid_n": 15,
+  "outline_px": 9.0,
+  "outline_over_HW": 0.0344,
+  "overlay": "overlays\\R2_f00510_chef.jpg"
+ },
+ {
+  "id": "R2_f00690_blackcoat",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00690.png",
+  "view": "3/4",
+  "kind": "upper",
+  "notes": "",
+  "face_bbox": [
+   686,
+   906,
+   919,
+   1056
+  ],
+  "head_bbox": [
+   686,
+   906,
+   919,
+   1056
+  ],
+  "head_w": 234,
+  "head_h": 234,
+  "face_w": 234,
+  "face_h": 151,
+  "head_aspect_h_over_w": 1.0,
+  "face_features": [
+   {
+    "bbox": [
+     754,
+     975,
+     831,
+     1008
+    ],
+    "w": 78,
+    "h": 34,
+    "area": 2074,
+    "w_over_HW": 0.333,
+    "h_over_HW": 0.145,
+    "cy_rel": 0.365
+   },
+   {
+    "bbox": [
+     801,
+     934,
+     846,
+     952
+    ],
+    "w": 46,
+    "h": 19,
+    "area": 430,
+    "w_over_HW": 0.197,
+    "h_over_HW": 0.081,
+    "cy_rel": 0.158
+   },
+   {
+    "bbox": [
+     742,
+     932,
+     784,
+     951
+    ],
+    "w": 43,
+    "h": 20,
+    "area": 408,
+    "w_over_HW": 0.184,
+    "h_over_HW": 0.085,
+    "cy_rel": 0.152
+   }
+  ],
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     760,
+     1450
+    ],
+    "px": 15,
+    "over_HW": 0.0641,
+    "min_lum": 25,
+    "bg_lum": 76
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     820,
+     1450
+    ],
+    "px": 15,
+    "over_HW": 0.0641,
+    "min_lum": 20,
+    "bg_lum": 107
+   }
+  ],
+  "outline_px_head": [
+   79,
+   79,
+   20,
+   79,
+   19,
+   79,
+   10,
+   9,
+   79,
+   50,
+   37,
+   61,
+   79,
+   79,
+   79,
+   7
+  ],
+  "outline_valid_n": 7,
+  "outline_px": 9.8,
+  "outline_over_HW": 0.0419,
+  "overlay": "overlays\\R2_f00690_blackcoat.jpg"
+ },
+ {
+  "id": "R2_f00690_captain_bg",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00690.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   407,
+   793,
+   510,
+   870
+  ],
+  "head_bbox": [
+   407,
+   793,
+   510,
+   870
+  ],
+  "head_w": 104,
+  "head_h": 104,
+  "face_w": 104,
+  "face_h": 78,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   407,
+   793,
+   471,
+   833
+  ],
+  "hat_h_over_HW": 0.394,
+  "hat_w_over_HW": 0.625,
+  "face_features": [
+   {
+    "bbox": [
+     440,
+     818,
+     490,
+     845
+    ],
+    "w": 51,
+    "h": 28,
+    "area": 520,
+    "w_over_HW": 0.49,
+    "h_over_HW": 0.269,
+    "cy_rel": 0.37
+   },
+   {
+    "bbox": [
+     447,
+     801,
+     463,
+     807
+    ],
+    "w": 17,
+    "h": 7,
+    "area": 85,
+    "w_over_HW": 0.163,
+    "h_over_HW": 0.067,
+    "cy_rel": 0.106
+   }
+  ],
+  "total_h": 346,
+  "head_to_height": 0.301,
+  "heads_tall": 3.33,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     438,
+     1050
+    ],
+    "px": 7,
+    "over_HW": 0.0673,
+    "min_lum": 17,
+    "bg_lum": 108
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     470,
+     1050
+    ],
+    "px": 6,
+    "over_HW": 0.0577,
+    "min_lum": 35,
+    "bg_lum": 154
+   }
+  ],
+  "outline_px_head": [
+   8,
+   66,
+   38,
+   11,
+   10,
+   64,
+   4,
+   79,
+   3,
+   3,
+   36,
+   79,
+   35,
+   8,
+   31,
+   6
+  ],
+  "outline_valid_n": 12,
+  "outline_px": 6.6,
+  "outline_over_HW": 0.0635,
+  "overlay": "overlays\\R2_f00690_captain_bg.jpg"
+ },
+ {
+  "id": "R2_f00690_orange",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00690.png",
+  "view": "3/4",
+  "kind": "upper",
+  "notes": "",
+  "face_bbox": [
+   143,
+   1002,
+   348,
+   1150
+  ],
+  "head_bbox": [
+   143,
+   1002,
+   348,
+   1150
+  ],
+  "head_w": 206,
+  "head_h": 206,
+  "face_w": 206,
+  "face_h": 149,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   245,
+   935,
+   279,
+   995
+  ],
+  "hat_h_over_HW": 0.296,
+  "hat_w_over_HW": 0.17,
+  "face_features": [
+   {
+    "bbox": [
+     236,
+     1071,
+     308,
+     1103
+    ],
+    "w": 73,
+    "h": 33,
+    "area": 1867,
+    "w_over_HW": 0.354,
+    "h_over_HW": 0.16,
+    "cy_rel": 0.413
+   },
+   {
+    "bbox": [
+     278,
+     1030,
+     318,
+     1048
+    ],
+    "w": 41,
+    "h": 19,
+    "area": 383,
+    "w_over_HW": 0.199,
+    "h_over_HW": 0.092,
+    "cy_rel": 0.18
+   },
+   {
+    "bbox": [
+     221,
+     1035,
+     261,
+     1053
+    ],
+    "w": 41,
+    "h": 19,
+    "area": 374,
+    "w_over_HW": 0.199,
+    "h_over_HW": 0.092,
+    "cy_rel": 0.204
+   }
+  ],
+  "torso_fill_bbox": [
+   180,
+   1151,
+   321,
+   1321
+  ],
+  "torso_fill_shoulder_w": 126,
+  "torso_bbox": [
+   150,
+   1150,
+   385,
+   1360
+  ],
+  "torso_w_max": 236,
+  "torso_h": 211,
+  "torso_wmax_over_HW": 1.146,
+  "torso_h_over_HW": 1.024,
+  "torso_bottom_y": 1360,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     240,
+     1450
+    ],
+    "px": 14,
+    "over_HW": 0.068,
+    "min_lum": 20,
+    "bg_lum": 131
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     310,
+     1450
+    ],
+    "px": 14,
+    "over_HW": 0.068,
+    "min_lum": 21,
+    "bg_lum": 120
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     320,
+     1210
+    ],
+    "px": 14,
+    "over_HW": 0.068,
+    "min_lum": 26,
+    "bg_lum": 128
+   }
+  ],
+  "outline_px_head": [
+   35,
+   31,
+   20,
+   20,
+   16,
+   11,
+   9,
+   8,
+   7,
+   11,
+   21,
+   79,
+   30,
+   32,
+   12,
+   79
+  ],
+  "outline_valid_n": 14,
+  "outline_px": 11.0,
+  "outline_over_HW": 0.0534,
+  "overlay": "overlays\\R2_f00690_orange.jpg"
+ },
+ {
+  "id": "R2_f00720_brownvest",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00720.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   710,
+   702,
+   821,
+   805
+  ],
+  "head_bbox": [
+   710,
+   702,
+   821,
+   805
+  ],
+  "head_w": 112,
+  "head_h": 112,
+  "face_w": 112,
+  "face_h": 104,
+  "head_aspect_h_over_w": 1.0,
+  "face_features": [],
+  "torso_fill_bbox": [
+   707,
+   808,
+   799,
+   946
+  ],
+  "torso_fill_shoulder_w": 36,
+  "torso_bbox": [
+   695,
+   805,
+   805,
+   970
+  ],
+  "torso_w_max": 111,
+  "torso_h": 166,
+  "torso_wmax_over_HW": 0.991,
+  "torso_h_over_HW": 1.482,
+  "torso_bottom_y": 970,
+  "total_h": 450,
+  "head_to_height": 0.249,
+  "heads_tall": 4.02,
+  "leg_len": 173,
+  "leg_over_TH": 0.384,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     737,
+     1060
+    ],
+    "px": 9,
+    "over_HW": 0.0804,
+    "min_lum": 21,
+    "bg_lum": 124
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     770,
+     1060
+    ],
+    "px": 9,
+    "over_HW": 0.0804,
+    "min_lum": 21,
+    "bg_lum": 141
+   }
+  ],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   30,
+   79,
+   13,
+   33,
+   26,
+   36,
+   25,
+   55,
+   52,
+   31,
+   37
+  ],
+  "outline_valid_n": 10,
+  "outline_px": 28.799999999999997,
+  "outline_over_HW": 0.2571,
+  "overlay": "overlays\\R2_f00720_brownvest.jpg"
+ },
+ {
+  "id": "R2_f00720_captain",
+  "ref": "REF-02",
+  "frame": "..\\frames\\REF-02_f00720.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   318,
+   647,
+   511,
+   798
+  ],
+  "head_bbox": [
+   318,
+   647,
+   511,
+   798
+  ],
+  "head_w": 194,
+  "head_h": 194,
+  "face_w": 194,
+  "face_h": 152,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   440,
+   602,
+   481,
+   634
+  ],
+  "hat_h_over_HW": 0.17,
+  "hat_w_over_HW": 0.216,
+  "face_features": [
+   {
+    "bbox": [
+     382,
+     695,
+     475,
+     749
+    ],
+    "w": 94,
+    "h": 55,
+    "area": 1635,
+    "w_over_HW": 0.485,
+    "h_over_HW": 0.284,
+    "cy_rel": 0.387
+   },
+   {
+    "bbox": [
+     386,
+     695,
+     424,
+     718
+    ],
+    "w": 39,
+    "h": 24,
+    "area": 511,
+    "w_over_HW": 0.201,
+    "h_over_HW": 0.124,
+    "cy_rel": 0.307
+   },
+   {
+    "bbox": [
+     390,
+     670,
+     425,
+     679
+    ],
+    "w": 36,
+    "h": 10,
+    "area": 256,
+    "w_over_HW": 0.186,
+    "h_over_HW": 0.052,
+    "cy_rel": 0.142
+   }
+  ],
+  "torso_fill_bbox": [
+   335,
+   820,
+   383,
+   911
+  ],
+  "torso_fill_shoulder_w": 37,
+  "torso_bbox": [
+   318,
+   790,
+   490,
+   990
+  ],
+  "torso_w_max": 173,
+  "torso_h": 201,
+  "torso_wmax_over_HW": 0.892,
+  "torso_h_over_HW": 1.036,
+  "torso_bottom_y": 990,
+  "total_h": 644,
+  "head_to_height": 0.301,
+  "heads_tall": 3.32,
+  "leg_len": 258,
+  "leg_over_TH": 0.401,
+  "arm_len": 144.9,
+  "arm_over_TH": 0.225,
+  "arm_over_HW": 0.747,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     377,
+     1120
+    ],
+    "px": 12,
+    "over_HW": 0.0619,
+    "min_lum": 24,
+    "bg_lum": 81
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     430,
+     1120
+    ],
+    "px": null,
+    "over_HW": null,
+    "min_lum": 26,
+    "bg_lum": 28
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     285,
+     860
+    ],
+    "px": 13,
+    "over_HW": 0.067,
+    "min_lum": 36,
+    "bg_lum": 94
+   }
+  ],
+  "outline_px_head": [
+   14,
+   40,
+   43,
+   16,
+   17,
+   79,
+   79,
+   79,
+   79,
+   5,
+   38,
+   71,
+   7,
+   16,
+   10,
+   15
+  ],
+  "outline_valid_n": 11,
+  "outline_px": 14.0,
+  "outline_over_HW": 0.0722,
+  "overlay": "overlays\\R2_f00720_captain.jpg"
+ },
+ {
+  "id": "R3_f00195_boss_walk",
+  "ref": "REF-03",
+  "frame": "..\\frames\\REF-03_f00195.png",
+  "view": "3/4",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   439,
+   767,
+   641,
+   931
+  ],
+  "head_bbox": [
+   439,
+   767,
+   641,
+   931
+  ],
+  "head_w": 203,
+  "head_h": 193,
+  "face_w": 203,
+  "face_h": 165,
+  "head_aspect_h_over_w": 0.951,
+  "face_features": [
+   {
+    "bbox": [
+     500,
+     858,
+     544,
+     892
+    ],
+    "w": 45,
+    "h": 35,
+    "area": 1453,
+    "w_over_HW": 0.222,
+    "h_over_HW": 0.172,
+    "cy_rel": 0.56
+   },
+   {
+    "bbox": [
+     521,
+     785,
+     558,
+     796
+    ],
+    "w": 38,
+    "h": 12,
+    "area": 292,
+    "w_over_HW": 0.187,
+    "h_over_HW": 0.059,
+    "cy_rel": 0.122
+   },
+   {
+    "bbox": [
+     524,
+     826,
+     561,
+     841
+    ],
+    "w": 38,
+    "h": 16,
+    "area": 286,
+    "w_over_HW": 0.187,
+    "h_over_HW": 0.079,
+    "cy_rel": 0.345
+   },
+   {
+    "bbox": [
+     480,
+     827,
+     514,
+     842
+    ],
+    "w": 35,
+    "h": 16,
+    "area": 264,
+    "w_over_HW": 0.172,
+    "h_over_HW": 0.079,
+    "cy_rel": 0.35
+   },
+   {
+    "bbox": [
+     483,
+     786,
+     515,
+     797
+    ],
+    "w": 33,
+    "h": 12,
+    "area": 250,
+    "w_over_HW": 0.163,
+    "h_over_HW": 0.059,
+    "cy_rel": 0.127
+   }
+  ],
+  "torso_fill_bbox": [
+   522,
+   1035,
+   525,
+   1047
+  ],
+  "torso_fill_shoulder_w": 2,
+  "torso_bbox": [
+   470,
+   929,
+   638,
+   1139
+  ],
+  "torso_w_max": 169,
+  "torso_h": 211,
+  "torso_wmax_over_HW": 0.833,
+  "torso_h_over_HW": 1.039,
+  "torso_bottom_y": 1139,
+  "total_h": 622,
+  "head_to_height": 0.31,
+  "heads_tall": 3.22,
+  "leg_len": 221,
+  "leg_over_TH": 0.355,
+  "limbs": [
+   {
+    "kind": "leg-near",
+    "pt": [
+     535,
+     1234
+    ],
+    "px": 13,
+    "over_HW": 0.064,
+    "min_lum": 32,
+    "bg_lum": 234
+   },
+   {
+    "kind": "leg-far",
+    "pt": [
+     585,
+     1234
+    ],
+    "px": null,
+    "over_HW": null,
+    "min_lum": 234,
+    "bg_lum": 234
+   }
+  ],
+  "outline_px_head": [
+   44,
+   15,
+   19,
+   37,
+   19,
+   79,
+   44,
+   15,
+   51,
+   42,
+   7,
+   29,
+   8,
+   9,
+   12,
+   9
+  ],
+  "outline_valid_n": 15,
+  "outline_px": 12.600000000000001,
+  "outline_over_HW": 0.0621,
+  "sil_area_over_HW2": 1.791,
+  "sil_solidity": 0.536,
+  "sil_compactness_P2_over_A": 154.5,
+  "sil_bbox": [
+   439,
+   734,
+   688,
+   1374
+  ],
+  "sil_poly_vertices": 94,
+  "overlay": "overlays\\R3_f00195_boss_walk.jpg"
+ },
+ {
+  "id": "R3_f00840_worker",
+  "ref": "REF-03",
+  "frame": "..\\frames\\REF-03_f00840.png",
+  "view": "3/4",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   68,
+   752,
+   271,
+   896
+  ],
+  "head_bbox": [
+   64,
+   731,
+   271,
+   896
+  ],
+  "head_w": 208,
+  "head_h": 203,
+  "face_w": 204,
+  "face_h": 145,
+  "head_aspect_h_over_w": 0.976,
+  "face_features": [
+   {
+    "bbox": [
+     159,
+     833,
+     224,
+     851
+    ],
+    "w": 66,
+    "h": 19,
+    "area": 802,
+    "w_over_HW": 0.317,
+    "h_over_HW": 0.091,
+    "cy_rel": 0.547
+   },
+   {
+    "bbox": [
+     154,
+     793,
+     191,
+     800
+    ],
+    "w": 38,
+    "h": 8,
+    "area": 254,
+    "w_over_HW": 0.183,
+    "h_over_HW": 0.038,
+    "cy_rel": 0.323
+   },
+   {
+    "bbox": [
+     200,
+     795,
+     233,
+     802
+    ],
+    "w": 34,
+    "h": 8,
+    "area": 227,
+    "w_over_HW": 0.163,
+    "h_over_HW": 0.038,
+    "cy_rel": 0.333
+   }
+  ],
+  "torso_fill_bbox": [
+   99,
+   900,
+   186,
+   1099
+  ],
+  "torso_fill_shoulder_w": 55,
+  "torso_bbox": [
+   89,
+   900,
+   259,
+   1114
+  ],
+  "torso_w_max": 171,
+  "torso_h": 215,
+  "torso_wmax_over_HW": 0.822,
+  "torso_h_over_HW": 1.034,
+  "torso_bottom_y": 1114,
+  "total_h": 697,
+  "head_to_height": 0.291,
+  "heads_tall": 3.43,
+  "leg_len": 276,
+  "leg_over_TH": 0.396,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     144,
+     1284
+    ],
+    "px": 11,
+    "over_HW": 0.0529,
+    "min_lum": 77,
+    "bg_lum": 90
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     184,
+     1284
+    ],
+    "px": 13,
+    "over_HW": 0.0625,
+    "min_lum": 33,
+    "bg_lum": 89
+   }
+  ],
+  "outline_px_head": [
+   15,
+   24,
+   16,
+   17,
+   43,
+   15,
+   31,
+   14,
+   6,
+   79,
+   72,
+   67,
+   41,
+   26,
+   21,
+   11
+  ],
+  "outline_valid_n": 13,
+  "outline_px": 15.0,
+  "outline_over_HW": 0.0721,
+  "sil_area_over_HW2": 1.948,
+  "sil_solidity": 0.571,
+  "sil_compactness_P2_over_A": 62.5,
+  "sil_bbox": [
+   40,
+   695,
+   283,
+   1399
+  ],
+  "sil_poly_vertices": 53,
+  "overlay": "overlays\\R3_f00840_worker.jpg"
+ },
+ {
+  "id": "R4_f00840_bluerobe",
+  "ref": "REF-04",
+  "frame": "..\\frames\\REF-04_f00840.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "long robe hides legs; torso_box = whole robe to hem",
+  "face_bbox": [
+   791,
+   1025,
+   903,
+   1113
+  ],
+  "head_bbox": [
+   791,
+   1025,
+   903,
+   1113
+  ],
+  "head_w": 113,
+  "head_h": 113,
+  "face_w": 113,
+  "face_h": 89,
+  "head_aspect_h_over_w": 1.0,
+  "face_features": [
+   {
+    "bbox": [
+     810,
+     1046,
+     861,
+     1073
+    ],
+    "w": 52,
+    "h": 28,
+    "area": 1133,
+    "w_over_HW": 0.46,
+    "h_over_HW": 0.248,
+    "cy_rel": 0.305
+   },
+   {
+    "bbox": [
+     816,
+     1030,
+     832,
+     1037
+    ],
+    "w": 17,
+    "h": 8,
+    "area": 77,
+    "w_over_HW": 0.15,
+    "h_over_HW": 0.071,
+    "cy_rel": 0.075
+   },
+   {
+    "bbox": [
+     830,
+     1079,
+     841,
+     1083
+    ],
+    "w": 12,
+    "h": 5,
+    "area": 50,
+    "w_over_HW": 0.106,
+    "h_over_HW": 0.044,
+    "cy_rel": 0.496
+   },
+   {
+    "bbox": [
+     801,
+     1031,
+     807,
+     1045
+    ],
+    "w": 7,
+    "h": 15,
+    "area": 42,
+    "w_over_HW": 0.062,
+    "h_over_HW": 0.133,
+    "cy_rel": 0.115
+   }
+  ],
+  "torso_fill_bbox": [
+   802,
+   1219,
+   889,
+   1349
+  ],
+  "torso_fill_shoulder_w": 79,
+  "torso_bbox": [
+   794,
+   1115,
+   895,
+   1359
+  ],
+  "torso_w_max": 102,
+  "torso_h": 245,
+  "torso_wmax_over_HW": 0.903,
+  "torso_h_over_HW": 2.168,
+  "shoulder_w": 79,
+  "shoulder_over_HW": 0.699,
+  "torso_bottom_y": 1359,
+  "total_h": 359,
+  "head_to_height": 0.315,
+  "heads_tall": 3.18,
+  "leg_len": 0,
+  "leg_over_TH": 0.0,
+  "limbs": [],
+  "outline_px_head": [
+   7,
+   11,
+   13,
+   64,
+   12,
+   7,
+   14,
+   9,
+   38,
+   9,
+   16,
+   26,
+   5,
+   40,
+   36,
+   13
+  ],
+  "outline_valid_n": 15,
+  "outline_px": 9.4,
+  "outline_over_HW": 0.0832,
+  "sil_area_over_HW2": 2.214,
+  "sil_solidity": 0.731,
+  "sil_compactness_P2_over_A": 66.2,
+  "sil_bbox": [
+   790,
+   1025,
+   909,
+   1369
+  ],
+  "sil_poly_vertices": 44,
+  "overlay": "overlays\\R4_f00840_bluerobe.jpg"
+ },
+ {
+  "id": "R4_f01230_guard_bg",
+  "ref": "REF-04",
+  "frame": "..\\frames\\REF-04_f01230.png",
+  "view": "3/4",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   345,
+   857,
+   469,
+   947
+  ],
+  "head_bbox": [
+   345,
+   857,
+   469,
+   947
+  ],
+  "head_w": 125,
+  "head_h": 125,
+  "face_w": 125,
+  "face_h": 91,
+  "head_aspect_h_over_w": 1.0,
+  "face_features": [
+   {
+    "bbox": [
+     399,
+     870,
+     427,
+     890
+    ],
+    "w": 29,
+    "h": 21,
+    "area": 344,
+    "w_over_HW": 0.232,
+    "h_over_HW": 0.168,
+    "cy_rel": 0.184
+   },
+   {
+    "bbox": [
+     417,
+     901,
+     434,
+     912
+    ],
+    "w": 18,
+    "h": 12,
+    "area": 106,
+    "w_over_HW": 0.144,
+    "h_over_HW": 0.096,
+    "cy_rel": 0.396
+   }
+  ],
+  "total_h": 442,
+  "head_to_height": 0.283,
+  "heads_tall": 3.54,
+  "limbs": [],
+  "outline_px_head": [
+   32,
+   31,
+   26,
+   79,
+   79,
+   14,
+   13,
+   48,
+   29,
+   48,
+   26,
+   79,
+   3,
+   4,
+   47,
+   79
+  ],
+  "outline_valid_n": 12,
+  "outline_px": 17.599999999999998,
+  "outline_over_HW": 0.1408,
+  "overlay": "overlays\\R4_f01230_guard_bg.jpg"
+ },
+ {
+  "id": "R4_f01320_walker",
+  "ref": "REF-04",
+  "frame": "..\\frames\\REF-04_f01320.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "long robe hides legs; torso_box = whole robe to hem; head_top excludes hair bun",
+  "face_bbox": [
+   439,
+   879,
+   664,
+   1061
+  ],
+  "head_bbox": [
+   439,
+   879,
+   664,
+   1061
+  ],
+  "head_w": 226,
+  "head_h": 222,
+  "face_w": 226,
+  "face_h": 183,
+  "head_aspect_h_over_w": 0.982,
+  "face_features": [
+   {
+    "bbox": [
+     484,
+     979,
+     553,
+     1014
+    ],
+    "w": 70,
+    "h": 36,
+    "area": 779,
+    "w_over_HW": 0.31,
+    "h_over_HW": 0.159,
+    "cy_rel": 0.529
+   },
+   {
+    "bbox": [
+     522,
+     901,
+     562,
+     928
+    ],
+    "w": 41,
+    "h": 28,
+    "area": 388,
+    "w_over_HW": 0.181,
+    "h_over_HW": 0.124,
+    "cy_rel": 0.16
+   },
+   {
+    "bbox": [
+     484,
+     910,
+     520,
+     933
+    ],
+    "w": 37,
+    "h": 24,
+    "area": 346,
+    "w_over_HW": 0.164,
+    "h_over_HW": 0.106,
+    "cy_rel": 0.191
+   },
+   {
+    "bbox": [
+     521,
+     958,
+     563,
+     966
+    ],
+    "w": 43,
+    "h": 9,
+    "area": 318,
+    "w_over_HW": 0.19,
+    "h_over_HW": 0.04,
+    "cy_rel": 0.374
+   },
+   {
+    "bbox": [
+     479,
+     955,
+     514,
+     964
+    ],
+    "w": 36,
+    "h": 10,
+    "area": 269,
+    "w_over_HW": 0.159,
+    "h_over_HW": 0.044,
+    "cy_rel": 0.363
+   }
+  ],
+  "torso_fill_bbox": [
+   482,
+   1068,
+   631,
+   1209
+  ],
+  "torso_fill_shoulder_w": 40,
+  "torso_bbox": [
+   480,
+   1064,
+   645,
+   1514
+  ],
+  "torso_w_max": 166,
+  "torso_h": 451,
+  "torso_wmax_over_HW": 0.735,
+  "torso_h_over_HW": 1.996,
+  "shoulder_w": 40,
+  "shoulder_over_HW": 0.177,
+  "torso_bottom_y": 1514,
+  "total_h": 691,
+  "head_to_height": 0.321,
+  "heads_tall": 3.11,
+  "leg_len": 16,
+  "leg_over_TH": 0.023,
+  "limbs": [],
+  "outline_px_head": [
+   22,
+   17,
+   36,
+   79,
+   33,
+   17,
+   17,
+   7,
+   23,
+   37,
+   6,
+   43,
+   51,
+   50,
+   20,
+   24
+  ],
+  "outline_valid_n": 15,
+  "outline_px": 17.6,
+  "outline_over_HW": 0.0779,
+  "overlay": "overlays\\R4_f01320_walker.jpg"
+ },
+ {
+  "id": "R5_f00480_vestboss",
+  "ref": "REF-05",
+  "frame": "..\\frames\\REF-05_f00480.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   398,
+   704,
+   660,
+   899
+  ],
+  "head_bbox": [
+   398,
+   704,
+   660,
+   899
+  ],
+  "head_w": 263,
+  "head_h": 263,
+  "face_w": 263,
+  "face_h": 196,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   470,
+   597,
+   596,
+   654
+  ],
+  "hat_h_over_HW": 0.221,
+  "hat_w_over_HW": 0.483,
+  "face_features": [
+   {
+    "bbox": [
+     466,
+     738,
+     518,
+     768
+    ],
+    "w": 53,
+    "h": 31,
+    "area": 917,
+    "w_over_HW": 0.202,
+    "h_over_HW": 0.118,
+    "cy_rel": 0.186
+   },
+   {
+    "bbox": [
+     540,
+     739,
+     592,
+     768
+    ],
+    "w": 53,
+    "h": 30,
+    "area": 901,
+    "w_over_HW": 0.202,
+    "h_over_HW": 0.114,
+    "cy_rel": 0.188
+   },
+   {
+    "bbox": [
+     510,
+     799,
+     547,
+     811
+    ],
+    "w": 38,
+    "h": 13,
+    "area": 344,
+    "w_over_HW": 0.144,
+    "h_over_HW": 0.049,
+    "cy_rel": 0.384
+   }
+  ],
+  "torso_fill_bbox": [
+   501,
+   905,
+   659,
+   1126
+  ],
+  "torso_fill_shoulder_w": 88,
+  "torso_bbox": [
+   395,
+   900,
+   675,
+   1134
+  ],
+  "torso_w_max": 281,
+  "torso_h": 235,
+  "torso_wmax_over_HW": 1.068,
+  "torso_h_over_HW": 0.894,
+  "torso_bottom_y": 1134,
+  "total_h": 924,
+  "head_to_height": 0.285,
+  "heads_tall": 3.51,
+  "leg_len": 426,
+  "leg_over_TH": 0.461,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     475,
+     1234
+    ],
+    "px": 21,
+    "over_HW": 0.0798,
+    "min_lum": 45,
+    "bg_lum": 93
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     535,
+     1234
+    ],
+    "px": 21,
+    "over_HW": 0.0798,
+    "min_lum": 45,
+    "bg_lum": 99
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     695,
+     954
+    ],
+    "px": 24,
+    "over_HW": 0.0913,
+    "min_lum": 43,
+    "bg_lum": 156
+   }
+  ],
+  "outline_px_head": [
+   13,
+   17,
+   70,
+   79,
+   26,
+   37,
+   13,
+   11,
+   8,
+   11,
+   47,
+   79,
+   79,
+   79,
+   74,
+   16
+  ],
+  "outline_valid_n": 10,
+  "outline_px": 12.399999999999999,
+  "outline_over_HW": 0.0471,
+  "overlay": "overlays\\R5_f00480_vestboss.jpg"
+ },
+ {
+  "id": "R5_f01650_worker",
+  "ref": "REF-05",
+  "frame": "..\\frames\\REF-05_f01650.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   269,
+   338,
+   736,
+   699
+  ],
+  "head_bbox": [
+   267,
+   338,
+   736,
+   699
+  ],
+  "head_w": 470,
+  "head_h": 470,
+  "face_w": 468,
+  "face_h": 362,
+  "head_aspect_h_over_w": 1.0,
+  "face_features": [
+   {
+    "bbox": [
+     380,
+     403,
+     495,
+     521
+    ],
+    "w": 116,
+    "h": 119,
+    "area": 10881,
+    "w_over_HW": 0.247,
+    "h_over_HW": 0.253,
+    "cy_rel": 0.264
+   },
+   {
+    "bbox": [
+     512,
+     410,
+     627,
+     527
+    ],
+    "w": 116,
+    "h": 118,
+    "area": 10827,
+    "w_over_HW": 0.247,
+    "h_over_HW": 0.251,
+    "cy_rel": 0.278
+   },
+   {
+    "bbox": [
+     418,
+     539,
+     581,
+     604
+    ],
+    "w": 164,
+    "h": 66,
+    "area": 6438,
+    "w_over_HW": 0.349,
+    "h_over_HW": 0.14,
+    "cy_rel": 0.497
+   }
+  ],
+  "torso_fill_bbox": [
+   539,
+   727,
+   596,
+   1035
+  ],
+  "torso_fill_shoulder_w": 20,
+  "torso_bbox": [
+   344,
+   714,
+   594,
+   1104
+  ],
+  "torso_w_max": 251,
+  "torso_h": 391,
+  "torso_wmax_over_HW": 0.534,
+  "torso_h_over_HW": 0.832,
+  "torso_bottom_y": 1104,
+  "total_h": 1071,
+  "head_to_height": 0.439,
+  "heads_tall": 2.28,
+  "leg_len": 196,
+  "leg_over_TH": 0.183,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     389,
+     1194
+    ],
+    "px": 22,
+    "over_HW": 0.0468,
+    "min_lum": 46,
+    "bg_lum": 187
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     444,
+     1164
+    ],
+    "px": null,
+    "over_HW": null,
+    "min_lum": 182,
+    "bg_lum": 48
+   }
+  ],
+  "outline_px_head": [
+   79,
+   29,
+   33,
+   40,
+   51,
+   77,
+   27,
+   23,
+   18,
+   79,
+   79,
+   48,
+   34,
+   39,
+   79,
+   79
+  ],
+  "outline_valid_n": 10,
+  "outline_px": 28.4,
+  "outline_over_HW": 0.0604,
+  "sil_area_over_HW2": 1.594,
+  "sil_solidity": 0.718,
+  "sil_compactness_P2_over_A": 57.6,
+  "sil_bbox": [
+   240,
+   230,
+   779,
+   1309
+  ],
+  "sil_poly_vertices": 55,
+  "overlay": "overlays\\R5_f01650_worker.jpg"
+ },
+ {
+  "id": "V2_f00285_boy",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f00285.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   584,
+   1356,
+   870,
+   1518
+  ],
+  "head_bbox": [
+   584,
+   1356,
+   870,
+   1518
+  ],
+  "head_w": 287,
+  "head_h": 293,
+  "face_w": 287,
+  "face_h": 163,
+  "head_aspect_h_over_w": 1.021,
+  "face_features": [
+   {
+    "bbox": [
+     708,
+     1438,
+     848,
+     1505
+    ],
+    "w": 141,
+    "h": 68,
+    "area": 5480,
+    "w_over_HW": 0.491,
+    "h_over_HW": 0.237,
+    "cy_rel": 0.394
+   },
+   {
+    "bbox": [
+     714,
+     1429,
+     765,
+     1450
+    ],
+    "w": 52,
+    "h": 22,
+    "area": 685,
+    "w_over_HW": 0.181,
+    "h_over_HW": 0.077,
+    "cy_rel": 0.285
+   },
+   {
+    "bbox": [
+     764,
+     1365,
+     787,
+     1395
+    ],
+    "w": 24,
+    "h": 31,
+    "area": 591,
+    "w_over_HW": 0.084,
+    "h_over_HW": 0.108,
+    "cy_rel": 0.082
+   }
+  ],
+  "torso_fill_bbox": [
+   643,
+   1521,
+   833,
+   1764
+  ],
+  "torso_fill_shoulder_w": 173,
+  "torso_bbox": [
+   627,
+   1515,
+   875,
+   1785
+  ],
+  "torso_w_max": 249,
+  "torso_h": 271,
+  "torso_wmax_over_HW": 0.868,
+  "torso_h_over_HW": 0.944,
+  "torso_bottom_y": 1785,
+  "total_h": 825,
+  "head_to_height": 0.355,
+  "heads_tall": 2.82,
+  "leg_len": 265,
+  "leg_over_TH": 0.321,
+  "arm_len": 257.8,
+  "arm_over_TH": 0.313,
+  "arm_over_HW": 0.898,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     677,
+     1941
+    ],
+    "px": 13,
+    "over_HW": 0.0453,
+    "min_lum": 63,
+    "bg_lum": 211
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     800,
+     1941
+    ],
+    "px": 13,
+    "over_HW": 0.0453,
+    "min_lum": 70,
+    "bg_lum": 174
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     612,
+     1706
+    ],
+    "px": null,
+    "over_HW": null,
+    "min_lum": 89,
+    "bg_lum": 159
+   }
+  ],
+  "outline_px_head": [
+   15,
+   14,
+   19,
+   20,
+   21,
+   24,
+   21,
+   22,
+   25,
+   62,
+   79,
+   79,
+   79,
+   79,
+   79,
+   15
+  ],
+  "outline_valid_n": 10,
+  "outline_px": 17.799999999999997,
+  "outline_over_HW": 0.062,
+  "sil_area_over_HW2": 1.555,
+  "sil_solidity": 0.729,
+  "sil_compactness_P2_over_A": 49.3,
+  "sil_bbox": [
+   565,
+   1225,
+   882,
+   2035
+  ],
+  "sil_poly_vertices": 29,
+  "overlay": "overlays\\V2_f00285_boy.jpg"
+ },
+ {
+  "id": "V2_f00510_greenkid_bg",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f00510.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "",
+  "face_bbox": [
+   828,
+   997,
+   989,
+   1098
+  ],
+  "head_bbox": [
+   828,
+   997,
+   989,
+   1098
+  ],
+  "head_w": 162,
+  "head_h": 160,
+  "face_w": 162,
+  "face_h": 102,
+  "head_aspect_h_over_w": 0.988,
+  "face_features": [
+   {
+    "bbox": [
+     868,
+     1045,
+     901,
+     1059
+    ],
+    "w": 34,
+    "h": 15,
+    "area": 364,
+    "w_over_HW": 0.21,
+    "h_over_HW": 0.093,
+    "cy_rel": 0.344
+   }
+  ],
+  "torso_fill_bbox": [
+   827,
+   1106,
+   964,
+   1311
+  ],
+  "torso_fill_shoulder_w": 123,
+  "torso_bbox": [
+   812,
+   1096,
+   985,
+   1321
+  ],
+  "torso_w_max": 174,
+  "torso_h": 226,
+  "torso_wmax_over_HW": 1.074,
+  "torso_h_over_HW": 1.395,
+  "torso_bottom_y": 1321,
+  "total_h": 645,
+  "head_to_height": 0.248,
+  "heads_tall": 4.03,
+  "leg_len": 262,
+  "leg_over_TH": 0.406,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     865,
+     1456
+    ],
+    "px": 11,
+    "over_HW": 0.0679,
+    "min_lum": 15,
+    "bg_lum": 86
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     932,
+     1456
+    ],
+    "px": 10,
+    "over_HW": 0.0617,
+    "min_lum": 20,
+    "bg_lum": 87
+   }
+  ],
+  "outline_px_head": [
+   11,
+   11,
+   13,
+   16,
+   17,
+   21,
+   70,
+   79,
+   79,
+   31,
+   79,
+   79,
+   15,
+   77,
+   62,
+   10
+  ],
+  "outline_valid_n": 9,
+  "outline_px": 11.8,
+  "outline_over_HW": 0.0728,
+  "overlay": "overlays\\V2_f00510_greenkid_bg.jpg"
+ },
+ {
+  "id": "V2_f00510_greykid",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f00510.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   493,
+   1225,
+   746,
+   1370
+  ],
+  "head_bbox": [
+   493,
+   1112,
+   768,
+   1370
+  ],
+  "head_w": 276,
+  "head_h": 259,
+  "face_w": 254,
+  "face_h": 146,
+  "head_aspect_h_over_w": 0.938,
+  "face_features": [
+   {
+    "bbox": [
+     574,
+     1229,
+     603,
+     1234
+    ],
+    "w": 30,
+    "h": 6,
+    "area": 110,
+    "w_over_HW": 0.109,
+    "h_over_HW": 0.022,
+    "cy_rel": 0.461
+   }
+  ],
+  "torso_bbox": [
+   497,
+   1373,
+   775,
+   1696
+  ],
+  "torso_w_max": 279,
+  "torso_h": 324,
+  "torso_wmax_over_HW": 1.011,
+  "torso_h_over_HW": 1.174,
+  "torso_bottom_y": 1696,
+  "total_h": 919,
+  "head_to_height": 0.282,
+  "heads_tall": 3.55,
+  "leg_len": 334,
+  "leg_over_TH": 0.363,
+  "arm_len": 240.6,
+  "arm_over_TH": 0.262,
+  "arm_over_HW": 0.872,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     583,
+     1876
+    ],
+    "px": 15,
+    "over_HW": 0.0543,
+    "min_lum": 8,
+    "bg_lum": 96
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     692,
+     1876
+    ],
+    "px": 15,
+    "over_HW": 0.0543,
+    "min_lum": 11,
+    "bg_lum": 58
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     490,
+     1576
+    ],
+    "px": 11,
+    "over_HW": 0.0399,
+    "min_lum": 13,
+    "bg_lum": 82
+   }
+  ],
+  "outline_px_head": [
+   79,
+   79,
+   79,
+   79,
+   79,
+   79,
+   20,
+   69,
+   21,
+   18,
+   71,
+   7,
+   13,
+   29,
+   43,
+   79
+  ],
+  "outline_valid_n": 7,
+  "outline_px": 17.0,
+  "outline_over_HW": 0.0616,
+  "overlay": "overlays\\V2_f00510_greykid.jpg"
+ },
+ {
+  "id": "V2_f00545_profile",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f00545.png",
+  "view": "side",
+  "kind": "full",
+  "notes": "side-view walk at max stride; red cap excluded",
+  "face_bbox": [
+   499,
+   1169,
+   671,
+   1295
+  ],
+  "head_bbox": [
+   499,
+   1169,
+   671,
+   1295
+  ],
+  "head_w": 173,
+  "head_h": 173,
+  "face_w": 173,
+  "face_h": 127,
+  "head_aspect_h_over_w": 1.0,
+  "hat_bbox": [
+   516,
+   1126,
+   659,
+   1173
+  ],
+  "hat_h_over_HW": 0.277,
+  "hat_w_over_HW": 0.832,
+  "face_features": [
+   {
+    "bbox": [
+     614,
+     1253,
+     639,
+     1264
+    ],
+    "w": 26,
+    "h": 12,
+    "area": 215,
+    "w_over_HW": 0.15,
+    "h_over_HW": 0.069,
+    "cy_rel": 0.517
+   },
+   {
+    "bbox": [
+     635,
+     1248,
+     643,
+     1252
+    ],
+    "w": 9,
+    "h": 5,
+    "area": 36,
+    "w_over_HW": 0.052,
+    "h_over_HW": 0.029,
+    "cy_rel": 0.468
+   }
+  ],
+  "torso_fill_bbox": [
+   512,
+   1297,
+   608,
+   1472
+  ],
+  "torso_fill_shoulder_w": 90,
+  "torso_bbox": [
+   490,
+   1294,
+   615,
+   1499
+  ],
+  "torso_w_max": 126,
+  "torso_h": 206,
+  "torso_wmax_over_HW": 0.728,
+  "torso_h_over_HW": 1.191,
+  "torso_bottom_y": 1499,
+  "total_h": 598,
+  "head_to_height": 0.289,
+  "heads_tall": 3.46,
+  "leg_len": 221,
+  "leg_over_TH": 0.37,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     473,
+     1600
+    ],
+    "px": 10,
+    "over_HW": 0.0578,
+    "min_lum": 7,
+    "bg_lum": 144
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     573,
+     1600
+    ],
+    "px": 12,
+    "over_HW": 0.0694,
+    "min_lum": 17,
+    "bg_lum": 145
+   }
+  ],
+  "outline_px_head": [
+   22,
+   11,
+   21,
+   11,
+   79,
+   79,
+   27,
+   22,
+   13,
+   35,
+   20,
+   79,
+   79,
+   79,
+   7,
+   32
+  ],
+  "outline_valid_n": 11,
+  "outline_px": 13.0,
+  "outline_over_HW": 0.0751,
+  "sil_area_over_HW2": 2.439,
+  "sil_solidity": 0.384,
+  "sil_compactness_P2_over_A": 443.1,
+  "sil_bbox": [
+   380,
+   1100,
+   719,
+   1725
+  ],
+  "sil_poly_vertices": 103,
+  "overlay": "overlays\\V2_f00545_profile.jpg"
+ },
+ {
+  "id": "V2_f00870_boy_walk",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f00870.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged)",
+  "face_bbox": [
+   501,
+   1216,
+   941,
+   1502
+  ],
+  "head_bbox": [
+   501,
+   1216,
+   941,
+   1502
+  ],
+  "head_w": 441,
+  "head_h": 461,
+  "face_w": 441,
+  "face_h": 287,
+  "head_aspect_h_over_w": 1.045,
+  "face_features": [
+   {
+    "bbox": [
+     608,
+     1272,
+     937,
+     1497
+    ],
+    "w": 330,
+    "h": 226,
+    "area": 53212,
+    "w_over_HW": 0.748,
+    "h_over_HW": 0.512,
+    "cy_rel": 0.366
+   },
+   {
+    "bbox": [
+     625,
+     1242,
+     674,
+     1256
+    ],
+    "w": 50,
+    "h": 15,
+    "area": 243,
+    "w_over_HW": 0.113,
+    "h_over_HW": 0.034,
+    "cy_rel": 0.072
+   }
+  ],
+  "torso_fill_bbox": [
+   496,
+   1485,
+   802,
+   1869
+  ],
+  "torso_fill_shoulder_w": 262,
+  "torso_bbox": [
+   484,
+   1477,
+   817,
+   1876
+  ],
+  "torso_w_max": 334,
+  "torso_h": 400,
+  "torso_wmax_over_HW": 0.757,
+  "torso_h_over_HW": 0.907,
+  "shoulder_w": 262,
+  "shoulder_over_HW": 0.594,
+  "torso_bottom_y": 1876,
+  "total_h": 1291,
+  "head_to_height": 0.357,
+  "heads_tall": 2.8,
+  "leg_len": 456,
+  "leg_over_TH": 0.353,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     433,
+     2078
+    ],
+    "px": 24,
+    "over_HW": 0.0544,
+    "min_lum": 8,
+    "bg_lum": 130
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     646,
+     2078
+    ],
+    "px": 24,
+    "over_HW": 0.0544,
+    "min_lum": 14,
+    "bg_lum": 146
+   }
+  ],
+  "outline_px_head": [
+   18,
+   22,
+   26,
+   29,
+   31,
+   35,
+   79,
+   34,
+   32,
+   29,
+   79,
+   79,
+   79,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 9,
+  "outline_px": 27.2,
+  "outline_over_HW": 0.0617,
+  "overlay": "overlays\\V2_f00870_boy_walk.jpg"
+ },
+ {
+  "id": "V2_f01110_scarboy",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f01110.png",
+  "view": "front",
+  "kind": "upper",
+  "notes": "prop crosses torso box",
+  "face_bbox": [
+   338,
+   945,
+   825,
+   1209
+  ],
+  "head_bbox": [
+   338,
+   739,
+   825,
+   1209
+  ],
+  "head_w": 488,
+  "head_h": 471,
+  "face_w": 488,
+  "face_h": 265,
+  "head_aspect_h_over_w": 0.965,
+  "face_features": [
+   {
+    "bbox": [
+     712,
+     966,
+     817,
+     1039
+    ],
+    "w": 106,
+    "h": 74,
+    "area": 5334,
+    "w_over_HW": 0.217,
+    "h_over_HW": 0.152,
+    "cy_rel": 0.559
+   },
+   {
+    "bbox": [
+     549,
+     1068,
+     655,
+     1099
+    ],
+    "w": 107,
+    "h": 32,
+    "area": 2278,
+    "w_over_HW": 0.219,
+    "h_over_HW": 0.066,
+    "cy_rel": 0.731
+   },
+   {
+    "bbox": [
+     673,
+     1018,
+     745,
+     1093
+    ],
+    "w": 73,
+    "h": 76,
+    "area": 1115,
+    "w_over_HW": 0.15,
+    "h_over_HW": 0.156,
+    "cy_rel": 0.672
+   },
+   {
+    "bbox": [
+     588,
+     968,
+     627,
+     1007
+    ],
+    "w": 40,
+    "h": 40,
+    "area": 969,
+    "w_over_HW": 0.082,
+    "h_over_HW": 0.082,
+    "cy_rel": 0.528
+   },
+   {
+    "bbox": [
+     664,
+     1072,
+     671,
+     1092
+    ],
+    "w": 8,
+    "h": 21,
+    "area": 126,
+    "w_over_HW": 0.016,
+    "h_over_HW": 0.043,
+    "cy_rel": 0.728
+   },
+   {
+    "bbox": [
+     744,
+     1056,
+     751,
+     1072
+    ],
+    "w": 8,
+    "h": 17,
+    "area": 95,
+    "w_over_HW": 0.016,
+    "h_over_HW": 0.035,
+    "cy_rel": 0.69
+   },
+   {
+    "bbox": [
+     704,
+     1000,
+     711,
+     1005
+    ],
+    "w": 8,
+    "h": 6,
+    "area": 38,
+    "w_over_HW": 0.016,
+    "h_over_HW": 0.012,
+    "cy_rel": 0.559
+   },
+   {
+    "bbox": [
+     688,
+     1060,
+     696,
+     1063
+    ],
+    "w": 9,
+    "h": 4,
+    "area": 31,
+    "w_over_HW": 0.018,
+    "h_over_HW": 0.008,
+    "cy_rel": 0.685
+   }
+  ],
+  "torso_fill_bbox": [
+   397,
+   1219,
+   748,
+   1559
+  ],
+  "torso_fill_shoulder_w": 296,
+  "torso_bbox": [
+   357,
+   1208,
+   814,
+   1748
+  ],
+  "torso_w_max": 458,
+  "torso_h": 541,
+  "torso_wmax_over_HW": 0.939,
+  "torso_h_over_HW": 1.109,
+  "torso_bottom_y": 1748,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     452,
+     2054
+    ],
+    "px": 23,
+    "over_HW": 0.0471,
+    "min_lum": 23,
+    "bg_lum": 190
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     632,
+     2054
+    ],
+    "px": 23,
+    "over_HW": 0.0471,
+    "min_lum": 29,
+    "bg_lum": 161
+   }
+  ],
+  "outline_px_head": [
+   24,
+   28,
+   31,
+   33,
+   33,
+   35,
+   34,
+   79,
+   79,
+   53,
+   72,
+   23,
+   79,
+   79,
+   14,
+   77
+  ],
+  "outline_valid_n": 10,
+  "outline_px": 26.799999999999997,
+  "outline_over_HW": 0.0549,
+  "overlay": "overlays\\V2_f01110_scarboy.jpg"
+ },
+ {
+  "id": "V2_f01290_boy_dumbbell",
+  "ref": "V2",
+  "frame": "..\\frames\\V2_f01290.png",
+  "view": "front",
+  "kind": "full",
+  "notes": "silhouette rejected on visual check (background/props merged); prop crosses torso box",
+  "face_bbox": [
+   442,
+   1150,
+   933,
+   1416
+  ],
+  "head_bbox": [
+   442,
+   1150,
+   933,
+   1416
+  ],
+  "head_w": 492,
+  "head_h": 501,
+  "face_w": 492,
+  "face_h": 267,
+  "head_aspect_h_over_w": 1.018,
+  "face_features": [
+   {
+    "bbox": [
+     718,
+     1172,
+     832,
+     1216
+    ],
+    "w": 115,
+    "h": 45,
+    "area": 3446,
+    "w_over_HW": 0.234,
+    "h_over_HW": 0.091,
+    "cy_rel": 0.088
+   },
+   {
+    "bbox": [
+     661,
+     1278,
+     746,
+     1312
+    ],
+    "w": 86,
+    "h": 35,
+    "area": 1993,
+    "w_over_HW": 0.175,
+    "h_over_HW": 0.071,
+    "cy_rel": 0.289
+   }
+  ],
+  "torso_fill_bbox": [
+   529,
+   1596,
+   855,
+   1837
+  ],
+  "torso_fill_shoulder_w": 327,
+  "torso_bbox": [
+   501,
+   1418,
+   861,
+   1846
+  ],
+  "torso_w_max": 361,
+  "torso_h": 429,
+  "torso_wmax_over_HW": 0.734,
+  "torso_h_over_HW": 0.872,
+  "shoulder_w": 327,
+  "shoulder_over_HW": 0.665,
+  "torso_bottom_y": 1846,
+  "total_h": 1420,
+  "head_to_height": 0.353,
+  "heads_tall": 2.83,
+  "leg_len": 489,
+  "leg_over_TH": 0.344,
+  "limbs": [
+   {
+    "kind": "leg",
+    "pt": [
+     591,
+     2100
+    ],
+    "px": 29,
+    "over_HW": 0.0589,
+    "min_lum": 13,
+    "bg_lum": 96
+   },
+   {
+    "kind": "leg",
+    "pt": [
+     763,
+     2100
+    ],
+    "px": 28,
+    "over_HW": 0.0569,
+    "min_lum": 12,
+    "bg_lum": 112
+   },
+   {
+    "kind": "arm",
+    "pt": [
+     501,
+     1516
+    ],
+    "px": 43,
+    "over_HW": 0.0874,
+    "min_lum": 64,
+    "bg_lum": 123
+   }
+  ],
+  "outline_px_head": [
+   79,
+   35,
+   41,
+   41,
+   42,
+   42,
+   40,
+   39,
+   33,
+   63,
+   79,
+   79,
+   23,
+   79,
+   79,
+   79
+  ],
+  "outline_valid_n": 9,
+  "outline_px": 36.6,
+  "outline_over_HW": 0.0744,
+  "overlay": "overlays\\V2_f01290_boy_dumbbell.jpg"
+ }
+]

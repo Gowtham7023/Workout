@@ -1,0 +1,41 @@
+{
+ "id": "sc_music_teacher",
+ "name": "Mr Lindqvist (music)",
+ "story": "School life",
+ "age": "adult",
+ "period": "modern",
+ "profession": "music teacher",
+ "body": "B14",
+ "head": "H03",
+ "height": 1.84,
+ "skin": "fair",
+ "hair": {
+  "id": "HR_moptop",
+  "colour": "golden_blond"
+ },
+ "facialHair": {
+  "id": "FH_shortbeard",
+  "colour": "golden_blond"
+ },
+ "hat": null,
+ "glasses": null,
+ "outfit": {
+  "id": "O_turtleneck_solid",
+  "colours": {
+   "c1": "#2f4a7c",
+   "c2": "#c8443c",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_chelsea"
+ },
+ "accessories": [
+  {
+   "id": "AC_featherear"
+  }
+ ],
+ "expression": "delighted",
+ "seed": 114
+}

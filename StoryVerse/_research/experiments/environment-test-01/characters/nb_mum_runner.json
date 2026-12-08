@@ -1,0 +1,40 @@
+{
+ "id": "nb_mum_runner",
+ "name": "Mum in trainers",
+ "story": "Family and neighbourhood",
+ "age": "adult",
+ "period": "modern",
+ "profession": "accountant",
+ "body": "B09",
+ "head": "H03",
+ "height": 1.7,
+ "skin": "light_peach",
+ "hair": {
+  "id": "HR_highpony",
+  "colour": "auburn"
+ },
+ "facialHair": null,
+ "hat": {
+  "id": "HT_visor"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_tank_trim_stripes_emblem",
+  "colours": {
+   "c1": "#1f2a44",
+   "c2": "#f2efe6",
+   "c3": "#a83a3a",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [
+  {
+   "id": "AC_earbuds"
+  }
+ ],
+ "expression": "determined",
+ "seed": 117
+}

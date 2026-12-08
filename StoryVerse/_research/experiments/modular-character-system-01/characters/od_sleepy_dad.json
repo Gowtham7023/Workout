@@ -1,0 +1,39 @@
+{
+ "id": "od_sleepy_dad",
+ "name": "Sleepy dad Rob",
+ "story": "Comedy, kids and odd ones",
+ "age": "adult",
+ "period": "modern",
+ "profession": "night-shift nurse",
+ "body": "B15",
+ "head": "H01",
+ "height": 1.76,
+ "skin": "dark_brown",
+ "hair": {
+  "id": "HR_bedhead",
+  "colour": "brown"
+ },
+ "facialHair": {
+  "id": "FH_heavystubble",
+  "colour": "brown"
+ },
+ "hat": {
+  "id": "HT_nightcap"
+ },
+ "glasses": null,
+ "outfit": {
+  "id": "O_robe_trim_plaid",
+  "colours": {
+   "c1": "#3a5a8a",
+   "c2": "#c8443c",
+   "c3": "#f2efe6",
+   "c4": "#e2b64a"
+  }
+ },
+ "footwear": {
+  "id": "FW_slippers"
+ },
+ "accessories": [],
+ "expression": "yawn",
+ "seed": 223
+}

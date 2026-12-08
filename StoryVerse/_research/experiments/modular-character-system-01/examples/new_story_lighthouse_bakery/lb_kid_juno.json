@@ -1,0 +1,33 @@
+{
+ "id": "lb_kid_juno",
+ "name": "Juno (delivery kid)",
+ "story": "The Lighthouse Bakery",
+ "age": "child",
+ "period": "modern",
+ "profession": "delivery helper",
+ "personality": "eager",
+ "body": "B08",
+ "head": "H02",
+ "height": 1.2,
+ "skin": "light_brown",
+ "hair": {
+  "id": "HR_afro",
+  "colour": "dark_brown"
+ },
+ "hat": {
+  "id": "HT_beanie"
+ },
+ "outfit": {
+  "id": "O_hoodie",
+  "colours": {
+   "c1": "#2a9d8f",
+   "c2": "#f4f1de"
+  }
+ },
+ "footwear": {
+  "id": "FW_sneakers"
+ },
+ "accessories": [],
+ "expression": "excited",
+ "seed": 903
+}
