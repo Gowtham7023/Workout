@@ -1,0 +1,192 @@
+﻿browser: C:/Program Files/Google/Chrome/Application/chrome.exe
+node : [Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+At line:1 char:566
++ ... lyContinue; node scripts\stills.mjs 4 *> (Join-Path (Get-Location) 'm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Tab 0, node_mo....Timer instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base wide 345 repeat 1 9415 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base closeup 450 repeat 1 10380 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base complex 1990 repeat 1 8545 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base porch 480 repeat 1 8526 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base bath 45 repeat 1 7814 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base room 945 repeat 1 7587 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base daywide 1455 repeat 1 8433 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base golden 1875 repeat 1 7940 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards wide 345 repeat 1 8835 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards closeup 450 repeat 1 9274 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards complex 1990 repeat 1 9072 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards porch 480 repeat 1 8719 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards bath 45 repeat 1 3985 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards room 945 repeat 1 4015 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards daywide 1455 repeat 1 3953 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S5_pcss6_cards golden 1875 repeat 1 4261 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards wide 345 repeat 1 4028 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards closeup 450 repeat 1 4714 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards complex 1990 repeat 1 4211 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards porch 480 repeat 1 4135 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards bath 45 repeat 1 4104 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards room 945 repeat 1 4200 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards daywide 1455 repeat 1 4235 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+S6_pcss10_cards golden 1875 repeat 1 4247 ms
+done -> stills/round4

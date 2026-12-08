@@ -1,0 +1,16 @@
+variant,range,frames,scale,wall_ms,ms_per_frame,out
+base,300-419,120,0.6667,22356,186,out\clips\base_f300-419_s667.mp4
+base,480-599,120,0.6667,23230,194,out\clips\base_f480-599_s667.mp4
+base,945-1064,120,0.6667,21736,181,out\clips\base_f945-1064_s667.mp4
+base,1440-1531,92,0.6667,21505,234,out\clips\base_f1440-1531_s667.mp4
+base,1875-1994,120,0.6667,23124,193,out\clips\base_f1875-1994_s667.mp4
+P3_premium,300-419,120,0.6667,24176,201,out\clips\P3_premium_f300-419_s667.mp4
+P3_premium,480-599,120,0.6667,26238,219,out\clips\P3_premium_f480-599_s667.mp4
+P3_premium,945-1064,120,0.6667,26126,218,out\clips\P3_premium_f945-1064_s667.mp4
+P3_premium,1440-1531,92,0.6667,26042,283,out\clips\P3_premium_f1440-1531_s667.mp4
+P3_premium,1875-1994,120,0.6667,25576,213,out\clips\P3_premium_f1875-1994_s667.mp4
+P3_premium,480-599,120,1.3333,62134,518,out\clips_final\P3_premium_f480-599_s1333.mp4
+P3_premium,1875-1994,120,1.3333,62884,524,out\clips_final\P3_premium_f1875-1994_s1333.mp4
+base,480-599,120,1.3333,51642,430,out\clips_final\base_f480-599_s1333.mp4
+base,1875-1994,120,1.3333,52885,441,out\clips_final\base_f1875-1994_s1333.mp4
+P3_premium,0-2084,2085,1.3333,935219,449,out\full\P3_premium_f0-2084_s1333.mp4

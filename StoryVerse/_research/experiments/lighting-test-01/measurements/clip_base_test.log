@@ -1,0 +1,24 @@
+﻿node : [Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+At line:1 char:613
++ ... system-ca"; node scripts\clip.mjs variants\round8.json base 300-419,4 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Tab 0, node_mo....Timer instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base 300-419 22356 ms 186 ms/frame out\clips\base_f300-419_s667.mp4
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base 480-599 23230 ms 194 ms/frame out\clips\base_f480-599_s667.mp4

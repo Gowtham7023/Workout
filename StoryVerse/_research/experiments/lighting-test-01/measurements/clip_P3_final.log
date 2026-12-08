@@ -1,0 +1,20 @@
+﻿node : [Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+At line:1 char:396
++ ... system-ca"; node scripts\clip.mjs variants\round8.json P3_premium 480 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Tab 0, node_mo....Timer instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+P3_premium 480-599 62134 ms 518 ms/frame out\clips_final\P3_premium_f480-599_s1333.mp4
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+P3_premium 1875-1994 62884 ms 524 ms/frame out\clips_final\P3_premium_f1875-1994_s1333.mp4

@@ -1,0 +1,16 @@
+variant,id,frame,repeat,render_ms
+base,wide,345,1,13640
+base,closeup,450,1,11930
+base,complex,1990,1,12023
+S1_pcss4,wide,345,1,14347
+S1_pcss4,closeup,450,1,10466
+S1_pcss4,complex,1990,1,9022
+S2_pcss4_noise,wide,345,1,10176
+S2_pcss4_noise,closeup,450,1,8375
+S2_pcss4_noise,complex,1990,1,8201
+S3_pcss8,wide,345,1,9305
+S3_pcss8,closeup,450,1,9045
+S3_pcss8,complex,1990,1,8012
+S4_pcss4_cards,wide,345,1,8465
+S4_pcss4_cards,closeup,450,1,9393
+S4_pcss4_cards,complex,1990,1,9932

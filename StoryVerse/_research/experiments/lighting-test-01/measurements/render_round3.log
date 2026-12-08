@@ -1,0 +1,82 @@
+﻿browser: C:/Program Files/Google/Chrome/Application/chrome.exe
+node : [Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+At line:1 char:545
++ ... lyContinue; node scripts\stills.mjs 3 *> (Join-Path (Get-Location) 'm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([Tab 0, node_mo....Timer instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base wide 345 repeat 1 13640 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base closeup 450 repeat 1 11930 ms
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use 
+THREE.Timer instead.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already 
+non-indexed.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using 
+PCFShadowMap instead.
+base complex 1990 repeat 1 12023 ms
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+SymbolicateableError: softshadow.ts: three shadowmap_pars_fragment changed
+    at installSoftShadows (http://localhost:3000/bundle.js:113860:38)
+    at 4393 (http://localhost:3000/bundle.js:113938:16)
+    at __webpack_require__ (http://localhost:3000/bundle.js:157726:42)
+    at http://localhost:3000/bundle.js:157998:11
+    at http://localhost:3000/bundle.js:158002:12 {
+  stackFrame: [
+    {
+      columnNumber: 37,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: 'installSoftShadows',
+      lineNumber: 113859
+    },
+    {
+      columnNumber: 15,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '4393',
+      lineNumber: 113937
+    },
+    {
+      columnNumber: 41,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '__webpack_require__',
+      lineNumber: 157725
+    },
+    {
+      columnNumber: 10,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '',
+      lineNumber: 157997
+    },
+    {
+      columnNumber: 11,
+      fileName: 'http://localhost:3000/bundle.js',
+      functionName: '',
+      lineNumber: 158001
+    }
+  ],
+  delayRenderCall: null,
+  frame: null,
+  chunk: null
+}
+
+Node.js v24.21.0

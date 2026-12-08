@@ -1,0 +1,13 @@
+variant,id,frame,repeat,render_ms
+base,wide,345,1,4021
+base,wide,345,2,4218
+base,closeup,450,1,4665
+base,closeup,450,2,4336
+base,complex,1990,1,3988
+base,complex,1990,2,4156
+A_shadow,wide,345,1,9883
+A_shadow,wide,345,2,8886
+A_shadow,closeup,450,1,9118
+A_shadow,closeup,450,2,9785
+A_shadow,complex,1990,1,9064
+A_shadow,complex,1990,2,9043

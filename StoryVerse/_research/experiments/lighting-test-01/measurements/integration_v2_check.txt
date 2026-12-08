@@ -1,0 +1,8 @@
+wide_f345      v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.000
+closeup_f450   v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.004
+complex_f1990  v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.004
+porch_f480     v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.000
+bath_f45       v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.000
+room_f945      v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.000
+daywide_f1455  v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.004
+golden_f1875   v2default vs sandbox P3: MAE 0.00000 max 0.000 | v2off vs sandbox base: MAE 0.00000 max 0.000
